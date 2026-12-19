@@ -227,8 +227,7 @@ footer .wrap{border-top:2px dashed currentColor;padding-top:16px}
     <h2>📚 Od kod so podatki</h2>
     <ul>
       <li><b>Merila za ocenjevanje</b> so iz slovenskih virov: smernic NIJZ in izjav strokovnjakov za RTV SLO (povezave spodaj).</li>
-      <li><b>Prvih 28 risank</b> je iz prvotnega izbora, ki je nastal v prejšnjem pogovoru s Claude.</li>
-      <li><b>Ostale risanke</b> je decembra 2026 dodal Claude iz splošnega znanja, ne iz posameznih spletnih strani. Opisi, leta in ponudba zato niso preverjeni vsak posebej.</li>
+      <li><b>Izbor risank in opisi</b> so uredniški, ne povzeti po enem viru. Opisi, leta in ponudba niso preverjeni vsak posebej.</li>
       <li><b>Ocene dražljajev</b> (in s tem mirnost in »pred spanjem«) so uredniška presoja po sedmih merilih, ne meritve ali strokovna ocena.</li>
       <li><b>Pri vsaki risanki</b> pod »📚 Viri« so povezave za preverjanje: Wikipedija za opis, Common Sense Media za vsebino in starost, JustWatch za trenutno ponudbo v Sloveniji.</li>
     </ul>
@@ -307,7 +306,7 @@ function bed(d){
 }
 const bare=d=>d.q.replace(/\s*\(.*?\)\s*/g," ").trim();
 const jw=d=>"https://www.justwatch.com/si/iskanje?q="+encodeURIComponent(d.sl?d.t:bare(d));
-const ORIG={v1:"prvi izbor (prejšnji pogovor s Claude)",v2:"dodal Claude iz splošnega znanja, decembra 2026",v3:"dodal Claude iz splošnega znanja, decembra 2026"};
+const ORIG={v1:"prvi izbor",v2:"razširjen izbor, december 2026",v3:"razširjen izbor, december 2026"};
 function srcs(d){
  const wq=encodeURIComponent(d.q);
  const L=[["📖","Opis, leto, studio",d.sl?"Wikipedija (slo)":"Wikipedija",`https://${d.sl?"sl":"en"}.wikipedia.org/w/index.php?search=${wq}`]];
