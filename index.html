@@ -370,7 +370,7 @@ if(location.hash.startsWith("#prog-"))setTimeout(()=>document.querySelector(loca
 $("plist").addEventListener("click",e=>{
  const r=e.target.closest(".rl"),sh=e.target.closest(".pshow");
  if(r){$("q").value=r.dataset.t;draw();$("list").scrollIntoView({behavior:"smooth"})}
- if(sh){setMode("p");on.clear();on.add(sh.dataset.k);document.querySelectorAll("#plats .chip").forEach(c=>c.setAttribute("aria-pressed",on.has(c.dataset.k)));$("q").value="";draw();$("list").scrollIntoView({behavior:"smooth"})}
+ if(sh){setMode("p");on.clear();on.add(sh.dataset.k);if(!P[sh.dataset.k].free)$("free").checked=false;document.querySelectorAll("#plats .chip").forEach(c=>c.setAttribute("aria-pressed",on.has(c.dataset.k)));$("q").value="";draw();$("list").scrollIntoView({behavior:"smooth"})}
 });
 const yrs=n=>n==0?"do 1 leta":n==1?"1 leto":n==2?"2 leti":n<5?n+" leta":n+" let";
 const link=(d,k)=>k=="yt"?(d.u||yt(d.ytq||d.t)):P[k].u;
