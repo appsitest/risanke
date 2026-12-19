@@ -12,3 +12,13 @@ python3 -m http.server
 ```
 
 in obišči http://localhost:8000.
+
+## Zrcaljenje na GitLab
+
+Vsak push na GitHub se samodejno prenese na GitLab (`.github/workflows/gitlab-mirror.yml`). Za vklop v nastavitvah GitHub repozitorija (Settings → Secrets and variables → Actions) dodaj:
+
+- **Secret** `GITLAB_TOKEN`: GitLab Project Access Token z vlogo *Maintainer* in pravico `write_repository`
+- **Variable** `GITLAB_REPO`: pot projekta na GitLabu, npr. `uporabnik/risanke`
+- (neobvezno) **Variable** `GITLAB_HOST`, če ne uporabljaš `gitlab.com`
+
+Brez teh nastavitev se korak preskoči z opozorilom.

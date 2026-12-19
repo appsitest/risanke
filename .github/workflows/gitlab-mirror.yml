@@ -1,0 +1,45 @@
+name: Mirror to GitLab
+
+on:
+  push:
+    branches: ["**"]
+    tags: ["**"]
+  workflow_dispatch:
+
+concurrency:
+  group: gitlab-mirror
+  cancel-in-progress: false
+
+jobs:
+  mirror:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check settings
+        id: cfg
+        env:
+          TOKEN: ${{ secrets.GITLAB_TOKEN }}
+          REPO: ${{ vars.GITLAB_REPO }}
+        run: |
+          if [ -z "$TOKEN" ] || [ -z "$REPO" ]; then
+            echo "::warning::Set the GITLAB_TOKEN secret and GITLAB_REPO variable to enable mirroring."
+            echo "skip=true" >> "$GITHUB_OUTPUT"
+          fi
+
+      - uses: actions/checkout@v4
+        if: steps.cfg.outputs.skip != 'true'
+        with:
+          fetch-depth: 0
+
+      - name: Push to GitLab
+        if: steps.cfg.outputs.skip != 'true'
+        env:
+          TOKEN: ${{ secrets.GITLAB_TOKEN }}
+          REPO: ${{ vars.GITLAB_REPO }}
+          HOST: ${{ vars.GITLAB_HOST || 'gitlab.com' }}
+        run: |
+          url="https://oauth2:${TOKEN}@${HOST}/${REPO}.git"
+          if [ "${GITHUB_REF_TYPE}" = "tag" ]; then
+            git push --force "$url" "refs/tags/${GITHUB_REF_NAME}"
+          else
+            git push --force "$url" "HEAD:refs/heads/${GITHUB_REF_NAME}"
+          fi
