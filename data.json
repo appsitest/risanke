@@ -1,6 +1,7 @@
 {
  "updated": "2026-12-19",
  "changes": [
+  "Dodanih 38 risank (Pokémon, Spužva Bob, Tom in Jerry, Bluey …) ter TV kanali, Netflix in HBO Max.",
   "Prva različica: 28 risank, ocene po sedmih dražljajih."
  ],
  "platforms": {
@@ -52,6 +53,34 @@
    "free": 0,
    "pr": "od 6 €/mes.",
    "u": "https://www.disneyplus.com/"
+  },
+  "netflix": {
+   "n": "Netflix",
+   "c": "#b20710",
+   "free": 0,
+   "pr": "naročnina",
+   "u": "https://www.netflix.com/si/"
+  },
+  "max": {
+   "n": "HBO Max",
+   "c": "#5a2ee0",
+   "free": 0,
+   "pr": "naročnina",
+   "u": "https://www.hbomax.com/"
+  },
+  "nick": {
+   "n": "Nickelodeon / Nick Jr.",
+   "c": "#ff7a00",
+   "free": 0,
+   "pr": "v TV paketu",
+   "u": "https://www.nickelodeon.si/"
+  },
+  "cn": {
+   "n": "Cartoon Network / Cartoonito",
+   "c": "#111",
+   "free": 0,
+   "pr": "v TV paketu",
+   "u": "https://www.cartoonnetwork.si/"
   }
  },
  "priceNotes": [
@@ -82,6 +111,22 @@
   [
    "disney",
    "Od 6 €/mesec (paket z oglasi)."
+  ],
+  [
+   "netflix",
+   "Mesečna naročnina, cena po paketu; veliko risank ima slovenske podnapise ali sinhronizacijo."
+  ],
+  [
+   "max",
+   "Mesečna naročnina; klasike Warner Bros. (Tom in Jerry, Looney Tunes, Scooby-Doo)."
+  ],
+  [
+   "nick",
+   "Otroška TV kanala v paketih operaterjev (Telemach, A1, Telekom); spored se menja."
+  ],
+  [
+   "cn",
+   "Otroška TV kanala v paketih operaterjev; Cartoonito je za mlajše, Cartoon Network za šolarje."
   ]
  ],
  "cartoons": [
@@ -107,7 +152,8 @@
    ],
    "lang": "slo",
    "audio": 1,
-   "y": "Ena najstarejših oddaj otroškega programa. Brez zaslona — idealen večerni ritual, tudi za najmlajše."
+   "y": "Ena najstarejših oddaj otroškega programa. Brez zaslona — idealen večerni ritual, tudi za najmlajše.",
+   "e": "🌙"
   },
   {
    "t": "Zverinice",
@@ -130,7 +176,8 @@
    ],
    "lang": "slo",
    "audio": 1,
-   "y": "Podkast o manj znanih živalih. Tudi v aplikaciji RTV Živ žav."
+   "y": "Podkast o manj znanih živalih. Tudi v aplikaciji RTV Živ žav.",
+   "e": "🦔"
   },
   {
    "t": "Zvezdica Zaspanka",
@@ -155,7 +202,8 @@
    ],
    "lang": "slo",
    "y": "Prvi slovenski celovečerni lutkovni film, po radijski igri Franeta Milčinskega Ježka. Nežna pravljica o odgovornosti.",
-   "w": "Traja 55 minut — za malčke razdeli na dva večera."
+   "w": "Traja 55 minut — za malčke razdeli na dva večera.",
+   "e": "⭐"
   },
   {
    "t": "Mali krt",
@@ -181,7 +229,8 @@
    ],
    "lang": "brez",
    "y": "Brez dialoga, krt pomaga živalim in raziskuje svet. Kratke epizode, mehka glasba.",
-   "w": "Na YouTubu je veliko neuradnih nalaganj — gledaj skupaj in preskoči oglase."
+   "w": "Na YouTubu je veliko neuradnih nalaganj — gledaj skupaj in preskoči oglase.",
+   "e": "🐾"
   },
   {
    "t": "Pingu",
@@ -207,7 +256,8 @@
    ],
    "lang": "brez",
    "y": "Izmišljen »pingvinski« jezik, zato razume vsak otrok. Družina, igra, prepiri in sprave.",
-   "w": "Pingu včasih trmari in kriči — dober povod za pogovor o čustvih."
+   "w": "Pingu včasih trmari in kriči — dober povod za pogovor o čustvih.",
+   "e": "🐧"
   },
   {
    "t": "Pat in Mat",
@@ -233,7 +283,8 @@
    ],
    "lang": "brez",
    "y": "Dva nerodna mojstra in vztrajnost: vsak problem rešita, le ne tako, kot bi pričakoval. Brez besed, uradni kanal.",
-   "w": "Slapstick z orodjem in elektriko — povej, da tega doma ne posnemamo."
+   "w": "Slapstick z orodjem in elektriko — povej, da tega doma ne posnemamo.",
+   "e": "🔨"
   },
   {
    "t": "Bolek in Lolek",
@@ -259,7 +310,8 @@
    ],
    "lang": "tuje",
    "y": "Brata, ki se igrata po knjigah in filmih. Studio je celotno zbirko brezplačno objavil na YouTubu.",
-   "w": "Starejše serije so brez besed, novejše v poljščini; v seriji Divji zahod so pištole."
+   "w": "Starejše serije so brez besed, novejše v poljščini; v seriji Divji zahod so pištole.",
+   "e": "🧢"
   },
   {
    "t": "Ovčka Shaun",
@@ -284,7 +336,8 @@
     1
    ],
    "lang": "brez",
-   "y": "Plastelinska komedija brez dialoga na kmetiji. Uradni kanal ima cele epizode."
+   "y": "Plastelinska komedija brez dialoga na kmetiji. Uradni kanal ima cele epizode.",
+   "e": "🐑"
   },
   {
    "t": "Barbapapa",
@@ -310,7 +363,8 @@
     1
    ],
    "lang": "sinh",
-   "y": "Počasna, ponavljajoča klasika o družini, ki se spreminja v karkoli. Na OTO sinhronizirano, na YouTubu uradno v angleščini."
+   "y": "Počasna, ponavljajoča klasika o družini, ki se spreminja v karkoli. Na OTO sinhronizirano, na YouTubu uradno v angleščini.",
+   "e": "🫧"
   },
   {
    "t": "Čebelica Maja",
@@ -334,7 +388,8 @@
    ],
    "lang": "sinh",
    "y": "Prijateljstvo, narava in naravni cikli. Sinhronizirano.",
-   "w": "Občasno nevarnosti (pajki, ose) — za občutljive malčke gledaj zraven."
+   "w": "Občasno nevarnosti (pajki, ose) — za občutljive malčke gledaj zraven.",
+   "e": "🐝"
   },
   {
    "t": "Smrkci",
@@ -358,7 +413,8 @@
    ],
    "lang": "sinh",
    "y": "Skupnost in sodelovanje, vsak ima svojo vlogo.",
-   "w": "Gargamel zna prestrašiti mlajše."
+   "w": "Gargamel zna prestrašiti mlajše.",
+   "e": "🍄"
   },
   {
    "t": "Koyaa",
@@ -381,7 +437,8 @@
     1
    ],
    "lang": "brez",
-   "y": "Epizode po 2 minuti 45 sekund, brez besed: nagajivi predmeti in mirno reševanje težav. Priporočeno od 3. leta."
+   "y": "Epizode po 2 minuti 45 sekund, brez besed: nagajivi predmeti in mirno reševanje težav. Priporočeno od 3. leta.",
+   "e": "🐦"
   },
   {
    "t": "Egon in Ajda",
@@ -403,7 +460,8 @@
     1
    ],
    "lang": "sinh",
-   "y": "Odraščata kot brat in sestra v kostanjevem drevesu; narava, letni časi, sorojenski odnos."
+   "y": "Odraščata kot brat in sestra v kostanjevem drevesu; narava, letni časi, sorojenski odnos.",
+   "e": "🐿️"
   },
   {
    "t": "Tjaša Maša",
@@ -425,7 +483,8 @@
     1
    ],
    "lang": "sinh",
-   "y": "Domišljija in igra s pravljicami — npr. kaj, če princesa ne potrebuje rešitve."
+   "y": "Domišljija in igra s pravljicami — npr. kaj, če princesa ne potrebuje rešitve.",
+   "e": "👑"
   },
   {
    "t": "Živ žav",
@@ -448,7 +507,8 @@
     1
    ],
    "lang": "slo",
-   "y": "Uredniško izbran blok na TV SLO 1, z nasveti za starše v seriji Digitalno pametni."
+   "y": "Uredniško izbran blok na TV SLO 1, z nasveti za starše v seriji Digitalno pametni.",
+   "e": "📺"
   },
   {
    "t": "Lov na medveda",
@@ -471,7 +531,8 @@
    ],
    "lang": "sinh",
    "y": "Film po znani slikanici; pet otrok na pustolovščini.",
-   "w": "Srečanje z medvedom v votlini je za najmlajše napeto."
+   "w": "Srečanje z medvedom v votlini je za najmlajše napeto.",
+   "e": "🐻"
   },
   {
    "t": "Zverinice iz gozda Hokipoki",
@@ -494,7 +555,8 @@
    ],
    "lang": "slo",
    "y": "Prijateljstvo in pravila v gozdu, s pripovedjo v slovenščini. Na sporedu občasno.",
-   "w": "Lisjak Zmikavt je plenilec — rahla napetost."
+   "w": "Lisjak Zmikavt je plenilec — rahla napetost.",
+   "e": "🦊"
   },
   {
    "t": "Wissper – šepetalka živalim",
@@ -516,7 +578,8 @@
     1
    ],
    "lang": "sinh",
-   "y": "Deklica, ki govori z živalmi in jim pomaga — empatija, umirjen ton."
+   "y": "Deklica, ki govori z živalmi in jim pomaga — empatija, umirjen ton.",
+   "e": "🐘"
   },
   {
    "t": "Tri mucke",
@@ -539,7 +602,8 @@
    ],
    "lang": "sinh",
    "y": "Kratke zgodbe o vsakdanjih situacijah in sodelovanju med sorojenci.",
-   "w": "Svetle barve, pesmice in hitro menjavanje prizorov — za malčke odmerjaj."
+   "w": "Svetle barve, pesmice in hitro menjavanje prizorov — za malčke odmerjaj.",
+   "e": "🐱"
   },
   {
    "t": "Pujsa Pepa",
@@ -563,7 +627,8 @@
    ],
    "lang": "sinh",
    "y": "Epizode po 5 minut, družinsko življenje, ponavljanje.",
-   "w": "Pepa je včasih nesramna do staršev — dober povod za pogovor."
+   "w": "Pepa je včasih nesramna do staršev — dober povod za pogovor.",
+   "e": "🐷"
   },
   {
    "t": "Raziskovalka Dora",
@@ -587,7 +652,8 @@
    ],
    "lang": "sinh",
    "y": "Vabi k odgovarjanju in reševanju ugank; spodbuja radovednost.",
-   "w": "Kričanje v ekran in ponavljajoči se pozivi; za nekatere otroke naporno."
+   "w": "Kričanje v ekran in ponavljajoči se pozivi; za nekatere otroke naporno.",
+   "e": "🗺️"
   },
   {
    "t": "Robocar Poli",
@@ -611,7 +677,8 @@
    ],
    "lang": "sinh",
    "y": "Prometna varnost in pomoč drugim na otroku razumljiv način.",
-   "w": "Sirene, hitra vozila in reševalne akcije — bolj živahno, kot je videti."
+   "w": "Sirene, hitra vozila in reševalne akcije — bolj živahno, kot je videti.",
+   "e": "🚓"
   },
   {
    "t": "Živalski preiskovalci",
@@ -633,7 +700,8 @@
     1
    ],
    "lang": "sinh",
-   "y": "Dovolj napeto, da pritegne, a nežno; spodbuja vprašanja in opazovanje."
+   "y": "Dovolj napeto, da pritegne, a nežno; spodbuja vprašanja in opazovanje.",
+   "e": "🔍"
   },
   {
    "t": "Bluey",
@@ -655,7 +723,8 @@
     1
    ],
    "lang": "preveri",
-   "y": "Igra, domišljija in čustva v družini; pogosto omenjena kot zgled kakovostne otroške serije."
+   "y": "Igra, domišljija in čustva v družini; pogosto omenjena kot zgled kakovostne otroške serije.",
+   "e": "🐶"
   },
   {
    "t": "Maša in medved",
@@ -679,7 +748,8 @@
    ],
    "lang": "sinh",
    "y": "Prijateljstvo in humor, zelo priljubljena.",
-   "w": "Zelo hiter tempo, kričanje in nagajivo vedenje brez posledic — otroka prej navije kot umiri."
+   "w": "Zelo hiter tempo, kričanje in nagajivo vedenje brez posledic — otroka prej navije kot umiri.",
+   "e": "🧸"
   },
   {
    "t": "Tačke na patrulji",
@@ -703,7 +773,8 @@
    ],
    "lang": "sinh",
    "y": "Pomoč drugim in timsko delo.",
-   "w": "Visoko stimulativna: hitri rezi, glasna glasba, nenehna akcija in reševanje vsega s pripomočki — narejena tudi za prodajo igrač. Le kratko, nikoli pred spanjem."
+   "w": "Visoko stimulativna: hitri rezi, glasna glasba, nenehna akcija in reševanje vsega s pripomočki — narejena tudi za prodajo igrač. Le kratko, nikoli pred spanjem.",
+   "e": "🐕"
   },
   {
    "t": "Pižamarji",
@@ -726,7 +797,8 @@
    ],
    "lang": "sinh",
    "y": "Superjunaki, ki se učijo sodelovanja.",
-   "w": "Akcija, spopadi z zlikovci in nočna napetost — kljub imenu ni za pred spanjem."
+   "w": "Akcija, spopadi z zlikovci in nočna napetost — kljub imenu ni za pred spanjem.",
+   "e": "🦸"
   },
   {
    "t": "Mia in jaz",
@@ -749,7 +821,1000 @@
    ],
    "lang": "sinh",
    "y": "Fantazijski svet, pogum in prijateljstvo za starejše.",
-   "w": "Akcijski prizori; za mlajše od 6 let prehitro."
+   "w": "Akcijski prizori; za mlajše od 6 let prehitro.",
+   "e": "🦄"
+  },
+  {
+   "t": "Medvedek Pu",
+   "o": "Winnie the Pooh, Disney",
+   "e": "🍯",
+   "a": [
+    2,
+    6
+   ],
+   "p": [
+    "disney"
+   ],
+   "r": [
+    2,
+    2,
+    3,
+    2,
+    1,
+    1,
+    1
+   ],
+   "lang": "sinh",
+   "y": "Nežne zgodbe o prijateljstvu v Stoterem gozdu; počasen tempo in topel pripovedovalec.",
+   "old": 1,
+   "yr": 1977
+  },
+  {
+   "t": "Mumini",
+   "o": "Moomins / Moominvalley",
+   "e": "🏞️",
+   "a": [
+    4,
+    10
+   ],
+   "p": [
+    "yt"
+   ],
+   "r": [
+    2,
+    2,
+    3,
+    2,
+    2,
+    2,
+    2
+   ],
+   "lang": "preveri",
+   "y": "Družina trolov iz Muminske doline: radovednost, strpnost, sprejemanje drugačnih. Mirna, poetična.",
+   "old": 1,
+   "yr": 1990,
+   "w": "Nekatere epizode (Mrkulja) so za malčke strašljive.",
+   "ytq": "Moomin official"
+  },
+  {
+   "t": "Sneženi mož",
+   "o": "The Snowman, Raymond Briggs, 1982",
+   "e": "☃️",
+   "a": [
+    3,
+    10
+   ],
+   "p": [
+    "yt"
+   ],
+   "r": [
+    1,
+    2,
+    1,
+    2,
+    1,
+    1,
+    1
+   ],
+   "lang": "brez",
+   "y": "Božična klasika brez besed, samo glasba in risba s svinčnikom. 26 minut čarobnega miru.",
+   "old": 1,
+   "yr": 1982,
+   "w": "Konec je žalosten — sneženi mož se stopi. Bodi zraven za pogovor.",
+   "ytq": "The Snowman 1982"
+  },
+  {
+   "t": "Rožnati panter",
+   "o": "The Pink Panther",
+   "e": "🐆",
+   "a": [
+    4,
+    10
+   ],
+   "p": [
+    "yt"
+   ],
+   "r": [
+    3,
+    3,
+    1,
+    2,
+    2,
+    3,
+    2
+   ],
+   "lang": "brez",
+   "y": "Elegantna slapstick klasika brez besed z znamenito jazz melodijo.",
+   "old": 1,
+   "yr": 1969,
+   "w": "Pretepanje in padci brez posledic.",
+   "ytq": "Pink Panther official"
+  },
+  {
+   "t": "Tom in Jerry",
+   "o": "Tom and Jerry, Hanna-Barbera",
+   "e": "🐭",
+   "a": [
+    5,
+    10
+   ],
+   "p": [
+    "max",
+    "cn",
+    "yt"
+   ],
+   "r": [
+    5,
+    4,
+    1,
+    3,
+    3,
+    4,
+    4
+   ],
+   "lang": "brez",
+   "y": "Najbolj znan mačka-miš dvoboj; skoraj brez besed, zato razumljiv vsem.",
+   "old": 1,
+   "yr": 1940,
+   "w": "Nenehno nasilje kot šala (kladiva, eksplozije, pasti) — gledaj zraven in povej, da pri ljudeh to boli.",
+   "ytq": "Tom and Jerry official"
+  },
+  {
+   "t": "Looney Tunes",
+   "o": "Zajec Dolgouhec, Hitri Gonzales, Daffy",
+   "e": "🐰",
+   "a": [
+    6,
+    10
+   ],
+   "p": [
+    "max",
+    "cn"
+   ],
+   "r": [
+    5,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4
+   ],
+   "lang": "sinh",
+   "y": "Klasični humor Warner Bros. z besednimi igrami in absurdom.",
+   "old": 1,
+   "yr": 1930,
+   "w": "Dinamit, pasti in padci s pečine; zelo hiter tempo."
+  },
+  {
+   "t": "Scooby-Doo",
+   "o": "Hanna-Barbera, 1969–",
+   "e": "🐕‍🦺",
+   "a": [
+    6,
+    10
+   ],
+   "p": [
+    "max",
+    "cn"
+   ],
+   "r": [
+    4,
+    4,
+    4,
+    3,
+    3,
+    3,
+    4
+   ],
+   "lang": "sinh",
+   "y": "Druščina razkriva »duhove«, ki so na koncu vedno preoblečeni ljudje — dobro za razbijanje strahu pred pošastmi.",
+   "old": 1,
+   "yr": 1969,
+   "w": "Pošasti in temni prizori lahko mlajše prestrašijo."
+  },
+  {
+   "t": "Flintstonovi",
+   "o": "The Flintstones",
+   "e": "🦕",
+   "a": [
+    6,
+    10
+   ],
+   "p": [
+    "max"
+   ],
+   "r": [
+    3,
+    3,
+    4,
+    3,
+    2,
+    3,
+    2
+   ],
+   "lang": "sinh",
+   "y": "Družinska komedija iz kamene dobe; prva animirana TV-nanizanka v udarnem terminu.",
+   "old": 1,
+   "yr": 1960,
+   "w": "Pisana za odrasle gledalce šestdesetih: nekaj šal in vedenja je zastarelih."
+  },
+  {
+   "t": "Heidi",
+   "o": "Heidi, 1974 / 2015",
+   "e": "🏔️",
+   "a": [
+    4,
+    10
+   ],
+   "p": [
+    "yt"
+   ],
+   "r": [
+    1,
+    2,
+    3,
+    2,
+    1,
+    1,
+    2
+   ],
+   "lang": "preveri",
+   "y": "Deklica v švicarskih Alpah: narava, dedek, prijateljstvo. Počasna in topla.",
+   "old": 1,
+   "yr": 1974,
+   "w": "Zgodbe o ločitvi od doma in bolezni prijateljice znajo razžalostiti.",
+   "ytq": "Heidi cartoon"
+  },
+  {
+   "t": "Pika Nogavička",
+   "o": "Pippi Longstocking, 1997",
+   "e": "🧦",
+   "a": [
+    4,
+    9
+   ],
+   "p": [
+    "yt"
+   ],
+   "r": [
+    3,
+    3,
+    4,
+    3,
+    2,
+    3,
+    2
+   ],
+   "lang": "preveri",
+   "y": "Najmočnejša deklica na svetu: samostojnost, domišljija in humor po Astrid Lindgren.",
+   "old": 1,
+   "yr": 1997,
+   "w": "Pika ne uboga odraslih — povod za pogovor, kje so meje.",
+   "ytq": "Pippi Longstocking animated"
+  },
+  {
+   "t": "Garfield",
+   "o": "Garfield in prijatelji",
+   "e": "🐈",
+   "a": [
+    5,
+    10
+   ],
+   "p": [
+    "yt"
+   ],
+   "r": [
+    3,
+    3,
+    4,
+    3,
+    2,
+    3,
+    1
+   ],
+   "lang": "preveri",
+   "y": "Len mačkon, lazanja in suhoparen humor.",
+   "old": 1,
+   "yr": 1988,
+   "w": "Več besednih šal kot dogajanja — za mlajše dolgočasno.",
+   "ytq": "Garfield and Friends"
+  },
+  {
+   "t": "Teletubiji",
+   "o": "Teletubbies",
+   "e": "🌈",
+   "a": [
+    2,
+    4
+   ],
+   "p": [
+    "yt"
+   ],
+   "r": [
+    2,
+    3,
+    2,
+    3,
+    2,
+    1,
+    1
+   ],
+   "lang": "brez",
+   "y": "Zelo počasna, ponavljajoča se serija, narejena posebej za najmlajše.",
+   "old": 1,
+   "yr": 1997,
+   "w": "Do 2. leta zasloni niso priporočeni.",
+   "ytq": "Teletubbies official"
+  },
+  {
+   "t": "Miki Miška",
+   "o": "Mickey Mouse Clubhouse / Funhouse",
+   "e": "🐭",
+   "a": [
+    3,
+    6
+   ],
+   "p": [
+    "disney"
+   ],
+   "r": [
+    3,
+    4,
+    4,
+    4,
+    3,
+    3,
+    1
+   ],
+   "lang": "sinh",
+   "y": "Miki in prijatelji rešujejo preproste uganke in naloge skupaj z otrokom.",
+   "yr": 2006,
+   "w": "Glasne pesmice in nagovarjanje gledalca."
+  },
+  {
+   "t": "Bing",
+   "o": "Bing Bunny",
+   "e": "🐰",
+   "a": [
+    2,
+    5
+   ],
+   "p": [
+    "yt",
+    "netflix"
+   ],
+   "r": [
+    2,
+    2,
+    3,
+    2,
+    1,
+    2,
+    1
+   ],
+   "lang": "preveri",
+   "y": "Zajček Bing in skrbnik Flop: vsakdanje malčkove težave (deljenje, strah, jeza) z mirno razlago.",
+   "yr": 2014,
+   "w": "Bing pogosto joka ali se jezi — kar je pravzaprav namen.",
+   "ytq": "Bing Bunny official"
+  },
+  {
+   "t": "Hej, Duggee",
+   "o": "Hey Duggee, BBC",
+   "e": "🐶",
+   "a": [
+    2,
+    6
+   ],
+   "p": [
+    "yt"
+   ],
+   "r": [
+    3,
+    3,
+    3,
+    3,
+    2,
+    3,
+    1
+   ],
+   "lang": "preveri",
+   "y": "Psiček Duggee in otroci zbirajo značke za nove spretnosti. Duhovita tudi za starše.",
+   "yr": 2014,
+   "w": "Hitrejše montaže in pesmice kot pri drugih za to starost.",
+   "ytq": "Hey Duggee official"
+  },
+  {
+   "t": "Sara in Raca",
+   "o": "Sarah & Duck",
+   "e": "🦆",
+   "a": [
+    2,
+    5
+   ],
+   "p": [
+    "yt"
+   ],
+   "r": [
+    1,
+    2,
+    2,
+    2,
+    1,
+    1,
+    1
+   ],
+   "lang": "preveri",
+   "y": "Ena najbolj umirjenih risank sploh: deklica, raca in čudni, nežni vsakdanji prizori.",
+   "yr": 2013,
+   "ytq": "Sarah and Duck official"
+  },
+  {
+   "t": "Puffin Rock",
+   "o": "Puffin Rock",
+   "e": "🐦",
+   "a": [
+    2,
+    6
+   ],
+   "p": [
+    "netflix"
+   ],
+   "r": [
+    1,
+    2,
+    3,
+    2,
+    1,
+    1,
+    1
+   ],
+   "lang": "preveri",
+   "y": "Mlada morska papiga na irskem otoku; nežna pripoved, prava narava in živali.",
+   "yr": 2015
+  },
+  {
+   "t": "Čarli in Lola",
+   "o": "Charlie and Lola",
+   "e": "🌸",
+   "a": [
+    3,
+    7
+   ],
+   "p": [
+    "yt"
+   ],
+   "r": [
+    2,
+    2,
+    4,
+    3,
+    1,
+    2,
+    1
+   ],
+   "lang": "preveri",
+   "y": "Starejši brat pomaga mlajši sestri, ko je izbirčna, se boji ali ne more zaspati.",
+   "yr": 2005,
+   "ytq": "Charlie and Lola official"
+  },
+  {
+   "t": "Oktonavti",
+   "o": "Octonauts",
+   "e": "🐙",
+   "a": [
+    3,
+    7
+   ],
+   "p": [
+    "netflix",
+    "yt"
+   ],
+   "r": [
+    3,
+    3,
+    4,
+    3,
+    2,
+    3,
+    2
+   ],
+   "lang": "sinh",
+   "y": "Podvodna ekipa reševalcev: prave živali in dejstva o morju.",
+   "yr": 2010,
+   "w": "Reševalne akcije in neurja so napete.",
+   "ytq": "Octonauts official"
+  },
+  {
+   "t": "Gabbyjina hišica za lutke",
+   "o": "Gabby's Dollhouse",
+   "e": "🏠",
+   "a": [
+    3,
+    7
+   ],
+   "p": [
+    "netflix"
+   ],
+   "r": [
+    3,
+    4,
+    4,
+    5,
+    3,
+    3,
+    1
+   ],
+   "lang": "sinh",
+   "y": "Ustvarjanje in igra z mačjimi liki; mešanica igrane in animirane vsebine.",
+   "yr": 2021,
+   "w": "Zelo pisano, veliko pesmic in nagovarjanja — bolj vzburja kot pomirja."
+  },
+  {
+   "t": "Doktorica Plišanka",
+   "o": "Doc McStuffins",
+   "e": "🩺",
+   "a": [
+    3,
+    6
+   ],
+   "p": [
+    "disney"
+   ],
+   "r": [
+    3,
+    3,
+    4,
+    3,
+    2,
+    2,
+    1
+   ],
+   "lang": "sinh",
+   "y": "Deklica »zdravi« igrače: zmanjša strah pred zdravnikom in uči skrbi.",
+   "yr": 2012
+  },
+  {
+   "t": "Spidey in njegovi čudoviti prijatelji",
+   "o": "Spidey and His Amazing Friends",
+   "e": "🕷️",
+   "a": [
+    4,
+    7
+   ],
+   "p": [
+    "disney"
+   ],
+   "r": [
+    5,
+    4,
+    4,
+    5,
+    4,
+    5,
+    3
+   ],
+   "lang": "sinh",
+   "y": "Superjunaki za predšolske; sodelovanje in pomoč.",
+   "yr": 2021,
+   "w": "Hitri spopadi z zlikovci, eksplozije in hrup."
+  },
+  {
+   "t": "CoComelon",
+   "o": "CoComelon",
+   "e": "🍉",
+   "a": [
+    2,
+    4
+   ],
+   "p": [
+    "yt",
+    "netflix"
+   ],
+   "r": [
+    3,
+    5,
+    3,
+    5,
+    3,
+    5,
+    1
+   ],
+   "lang": "sinh",
+   "y": "Pesmice o vsakdanjih rutinah (umivanje, spanje, hrana).",
+   "yr": 2006,
+   "w": "Ena najbolj stimulativnih vsebin za malčke: nenehna glasba, rez vsakih par sekund, nasičene barve. Strokovnjaki odsvetujejo; če že, zelo kratko."
+  },
+  {
+   "t": "Blippi",
+   "o": "Blippi",
+   "e": "🧢",
+   "a": [
+    2,
+    5
+   ],
+   "p": [
+    "yt",
+    "netflix"
+   ],
+   "r": [
+    4,
+    4,
+    5,
+    5,
+    3,
+    4,
+    1
+   ],
+   "lang": "tuje",
+   "y": "Igrana vsebina o vozilih, igriščih in poklicih.",
+   "yr": 2014,
+   "w": "Kričeč, hiperaktiven voditelj in hitra montaža. Le v angleščini."
+  },
+  {
+   "t": "Super Wings",
+   "o": "Super Wings",
+   "e": "✈️",
+   "a": [
+    3,
+    7
+   ],
+   "p": [
+    "netflix",
+    "yt"
+   ],
+   "r": [
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    1
+   ],
+   "lang": "sinh",
+   "y": "Letalo Jett dostavlja pakete po svetu in spoznava države.",
+   "yr": 2015,
+   "w": "Preobrazbe v robote in reševalne akcije — živahna.",
+   "ytq": "Super Wings official"
+  },
+  {
+   "t": "Spužva Bob Kvadratnik",
+   "o": "SpongeBob SquarePants",
+   "e": "🧽",
+   "a": [
+    6,
+    10
+   ],
+   "p": [
+    "nick",
+    "netflix"
+   ],
+   "r": [
+    5,
+    4,
+    5,
+    4,
+    4,
+    5,
+    2
+   ],
+   "lang": "sinh",
+   "y": "Absurden humor iz Bikinijevega dna; kultna serija.",
+   "yr": 1999,
+   "w": "Kričanje, grimase in hiter tempo; nekaj humorja je za starejše."
+  },
+  {
+   "t": "Pokémon",
+   "o": "Pokémon, od 1997 do Horizontov",
+   "e": "⚡",
+   "a": [
+    6,
+    10
+   ],
+   "p": [
+    "netflix",
+    "yt"
+   ],
+   "r": [
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4
+   ],
+   "lang": "sinh",
+   "y": "Ash, Pikachu in pozneje Liko ter Roy: prijateljstvo, trud in skrb za Pokémone. Za mnoge otroke vstop v zbiranje kart.",
+   "yr": 1997,
+   "w": "Spopadi med Pokémoni so jedro vsake epizode, pa tudi bliskajoči napadi. Povezana z nakupom kart in iger.",
+   "ytq": "Pokemon official"
+  },
+  {
+   "t": "Pokémon: Concierge",
+   "o": "Pokémon Concierge, stop-motion",
+   "e": "🏝️",
+   "a": [
+    5,
+    10
+   ],
+   "p": [
+    "netflix"
+   ],
+   "r": [
+    1,
+    2,
+    3,
+    2,
+    1,
+    1,
+    1
+   ],
+   "lang": "preveri",
+   "y": "Mirna plastelinska serija o hotelu za Pokémone na otoku — brez spopadov, o skrbi in prijaznosti. Pokémon za pred spanjem.",
+   "yr": 2023
+  },
+  {
+   "t": "Sonic Prime",
+   "o": "Sonic Prime",
+   "e": "🦔",
+   "a": [
+    7,
+    10
+   ],
+   "p": [
+    "netflix"
+   ],
+   "r": [
+    5,
+    5,
+    4,
+    5,
+    5,
+    5,
+    4
+   ],
+   "lang": "sinh",
+   "y": "Ježek Sonic skozi vzporedne svetove; za ljubitelje iger.",
+   "yr": 2022,
+   "w": "Zelo hitra akcija, bliski in spopadi."
+  },
+  {
+   "t": "Čudežna: Pikapolonica in Črni mačon",
+   "o": "Miraculous: Tales of Ladybug & Cat Noir",
+   "e": "🐞",
+   "a": [
+    7,
+    10
+   ],
+   "p": [
+    "disney",
+    "netflix"
+   ],
+   "r": [
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    3
+   ],
+   "lang": "sinh",
+   "y": "Pariška najstnika kot superjunaka; prijateljstvo in skrivnost.",
+   "yr": 2015,
+   "w": "Zlikovci, ki ljudi spreminjajo v pošasti; najstniške simpatije."
+  },
+  {
+   "t": "Lego Ninjago",
+   "o": "Ninjago",
+   "e": "🥷",
+   "a": [
+    7,
+    10
+   ],
+   "p": [
+    "netflix",
+    "yt"
+   ],
+   "r": [
+    5,
+    4,
+    4,
+    5,
+    4,
+    5,
+    4
+   ],
+   "lang": "sinh",
+   "y": "Ninje, ki trenirajo in rešujejo svet; za ljubitelje kock.",
+   "yr": 2011,
+   "w": "Boji z orožjem v skoraj vsaki epizodi; tesno povezana s prodajo igrač.",
+   "ytq": "LEGO Ninjago official"
+  },
+  {
+   "t": "Ben 10",
+   "o": "Ben 10",
+   "e": "⌚",
+   "a": [
+    7,
+    10
+   ],
+   "p": [
+    "cn"
+   ],
+   "r": [
+    5,
+    4,
+    4,
+    4,
+    4,
+    5,
+    4
+   ],
+   "lang": "sinh",
+   "y": "Deček z uro, ki ga spreminja v nezemljane.",
+   "yr": 2005,
+   "w": "Spopadi in pošasti; precej hrupna."
+  },
+  {
+   "t": "Neverjetni svet Gumballa",
+   "o": "The Amazing World of Gumball",
+   "e": "🐟",
+   "a": [
+    7,
+    10
+   ],
+   "p": [
+    "cn",
+    "max"
+   ],
+   "r": [
+    5,
+    5,
+    5,
+    5,
+    4,
+    5,
+    2
+   ],
+   "lang": "sinh",
+   "y": "Duhovita, ustvarjalna komedija o družini Watterson.",
+   "yr": 2011,
+   "w": "Eden najhitrejših tempov na TV; sarkazem in hrup."
+  },
+  {
+   "t": "Mladi titani, akcija!",
+   "o": "Teen Titans Go!",
+   "e": "🦇",
+   "a": [
+    8,
+    10
+   ],
+   "p": [
+    "cn",
+    "max"
+   ],
+   "r": [
+    5,
+    5,
+    5,
+    5,
+    5,
+    5,
+    3
+   ],
+   "lang": "sinh",
+   "y": "Parodija superjunakov z veliko neumnosti.",
+   "yr": 2013,
+   "w": "Izjemno hiter in glasen; malo vsebine. Le občasno."
+  },
+  {
+   "t": "Želve nindže",
+   "o": "Teenage Mutant Ninja Turtles",
+   "e": "🐢",
+   "a": [
+    7,
+    10
+   ],
+   "p": [
+    "nick",
+    "netflix"
+   ],
+   "r": [
+    5,
+    4,
+    4,
+    4,
+    4,
+    5,
+    4
+   ],
+   "lang": "sinh",
+   "y": "Štiri želve, pica in pravičnost v kanalizaciji New Yorka.",
+   "old": 1,
+   "yr": 1987,
+   "w": "Borilne veščine in orožje v vsaki epizodi."
+  },
+  {
+   "t": "Avatar: Legenda o Aangu",
+   "o": "Avatar: The Last Airbender",
+   "e": "🌀",
+   "a": [
+    8,
+    10
+   ],
+   "p": [
+    "netflix",
+    "nick"
+   ],
+   "r": [
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4
+   ],
+   "lang": "sinh",
+   "y": "Ena najboljših animiranih serij: odgovornost, vojna in mir, odraščanje.",
+   "yr": 2005,
+   "w": "Vojna, izguba in boji; po oceni staršev bolje od 8. leta."
+  },
+  {
+   "t": "Danijel Tiger",
+   "o": "Daniel Tiger's Neighborhood",
+   "e": "🐯",
+   "a": [
+    2,
+    5
+   ],
+   "p": [
+    "yt"
+   ],
+   "r": [
+    2,
+    3,
+    3,
+    3,
+    1,
+    1,
+    1
+   ],
+   "lang": "tuje",
+   "y": "Pesmice-strategije za čustva (»ko se jeziš, globoko vdihni«); razvojno premišljena.",
+   "yr": 2012,
+   "w": "Le v angleščini.",
+   "ytq": "Daniel Tiger official"
+  },
+  {
+   "t": "Paddington",
+   "o": "The Adventures of Paddington",
+   "e": "🧸",
+   "a": [
+    3,
+    7
+   ],
+   "p": [
+    "nick",
+    "yt"
+   ],
+   "r": [
+    3,
+    3,
+    4,
+    3,
+    2,
+    3,
+    1
+   ],
+   "lang": "sinh",
+   "y": "Vljudni medvedek iz Peruja piše pisma teti Lucy o novih izkušnjah.",
+   "yr": 2019,
+   "ytq": "Paddington official"
   }
  ],
  "review": []
