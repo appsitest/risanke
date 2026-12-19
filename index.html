@@ -57,6 +57,11 @@ header p{margin:6px auto 0;max-width:52ch;color:var(--mute);font-weight:600}
 .chip:active{transform:translateY(3px);box-shadow:0 0 0 var(--ink)}
 .chip[aria-pressed=true]{background:var(--mint);color:#1d2340}
 #era .chip[aria-pressed=true]{background:var(--sun)}
+#bedc .chip[data-b=yes][aria-pressed=true]{background:var(--mint)}
+#bedc .chip[data-b=mid][aria-pressed=true]{background:var(--sun)}
+#bedc .chip[data-b=no][aria-pressed=true]{background:var(--hot);color:#fff}
+#bedc{flex-wrap:wrap}
+.glab{flex:none;align-self:center;font-weight:800;font-size:14px;color:var(--mute);padding-right:2px}
 .ftog{display:none}
 @media (max-width:700px){
  .ctl{padding:8px 0}
@@ -183,11 +188,11 @@ footer .wrap{border-top:2px dashed currentColor;padding-top:16px}
     <div class="fp" id="fp">
     <div class="row">
       <div class="age"><label class="tg" style="padding:0 12px"><input id="ageOn" type="checkbox"> 🎂 Starost</label><input id="age" type="range" min="0" max="10" step="1" value="4" aria-label="Starost otroka"><output id="ageOut">vse</output></div>
-      <label class="tg"><input id="calm" type="checkbox"> 🌙 Pred spanjem</label>
       <label class="tg"><input id="free" type="checkbox"> 🎁 Samo brezplačno</label>
       <button class="chip clr" id="clr" hidden>✖ Počisti filtre</button>
     </div>
-    <div class="chips scroll" id="era" role="group" aria-label="Obdobje" style="margin-top:6px"></div>
+    <div class="chips scroll" id="bedc" role="group" aria-label="Pred spanjem" style="margin-top:6px"><span class="glab">Pred spanjem:</span><button class="chip" data-b="yes" aria-pressed="false">🌙 Primerno</button><button class="chip" data-b="mid" aria-pressed="false">☀️ Raje podnevi</button><button class="chip" data-b="no" aria-pressed="false">🚫 Ni primerno</button></div>
+    <div class="chips scroll" id="era" role="group" aria-label="Obdobje"></div>
     <div class="chips scroll" id="plats" role="group" aria-label="Platforme"></div>
     </div>
   </div>
@@ -245,14 +250,15 @@ const DIM=[
  ["Kontrasti in bliskanje","Ostri prehodi svetlo-temno, utripanje, svetlobni učinki. 1 = mehko, 5 = pogosti bliski."],
  ["Dinamičnost animacije","Hitrost rezov in gibanja kamere. 1 = dolgi mirni kadri, 5 = rez vsakih nekaj sekund, nenehna akcija."],
  ["Napetost in nasilje","Strašni liki, spopadi, nevarnost. 1 = brez, 5 = pogosti spopadi ali strah."]];
-D.forEach((d,i)=>{d.id=i;const v=d.r.filter(x=>x>0),av=v.reduce((a,b)=>a+b,0)/v.length;d.m=Math.min(5,Math.max(1,Math.round(5.6-(av-1)*1.4)));d.calm=d.m>=4&&d.r[5]<=2});
+D.forEach((d,i)=>{d.id=i;const v=d.r.filter(x=>x>0),av=v.reduce((a,b)=>a+b,0)/v.length;d.m=Math.min(5,Math.max(1,Math.round(5.6-(av-1)*1.4)));d.calm=d.m>=4&&d.r[5]<=2;d.bed=d.calm?"yes":d.m<=2?"no":"mid"});
 const $=i=>document.getElementById(i);
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const norm=s=>s.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"");
-const on=new Set(),eras=new Set();
+const on=new Set(),eras=new Set(),beds=new Set();
 let st={};try{st=JSON.parse(localStorage.getItem("risanke3")||"{}")}catch(e){}
-if(st.age!=null)$("age").value=st.age;$("ageOn").checked=!!st.ageOn;$("calm").checked=!!st.calm;$("free").checked=!!st.free;
+if(st.age!=null)$("age").value=st.age;$("ageOn").checked=!!st.ageOn;(st.beds||(st.calm?["yes"]:[])).forEach(k=>beds.add(k));$("free").checked=!!st.free;
 (st.on||[]).forEach(k=>k in P&&on.add(k));(st.eras||[]).forEach(k=>eras.add(k));
+document.querySelectorAll("#bedc .chip").forEach(c=>c.setAttribute("aria-pressed",beds.has(c.dataset.b)));
 $("era").innerHTML=ERA.map(([k,n])=>`<button class="chip" data-e="${k}" aria-pressed="${eras.has(k)}">${n}</button>`).join("");
 $("plats").innerHTML=Object.entries(P).map(([k,v])=>`<button class="chip" data-k="${k}" aria-pressed="${on.has(k)}">${esc(v.n)}</button>`).join("");
 $("dl").innerHTML=DIM.map(([n,x])=>`<div><b>${n}</b>${x}</div>`).join("");
@@ -260,12 +266,12 @@ $("plist").innerHTML=PL.map(([k,t])=>`<div class="plr"><b>${esc(P[k].n)} <span c
 const yrs=n=>n==0?"do 1 leta":n==1?"1 leto":n==2?"2 leti":n<5?n+" leta":n+" let";
 const link=(d,k)=>k=="yt"?(d.u||yt(d.ytq||d.t)):P[k].u;
 function rows(){
- const ageOn=$("ageOn").checked,age=+$("age").value,calm=$("calm").checked,free=$("free").checked,q=norm($("q").value.trim());
+ const ageOn=$("ageOn").checked,age=+$("age").value,free=$("free").checked,q=norm($("q").value.trim());
  return D.filter(d=>{
   if(q)return norm(d.t+" "+d.o).includes(q);
   if(ageOn&&age<2&&!d.audio)return false;
   if(ageOn&&(age<d.a[0]||age>d.a[1]))return false;
-  if(calm&&!d.calm)return false;
+  if(beds.size&&!beds.has(d.bed))return false;
   if(eras.size==1&&eras.has("old")!=!!d.old)return false;
   return d.p.some(k=>(!on.size||on.has(k))&&(!free||P[k].free));
  }).sort((x,y)=>y.m-x.m||(y.old|0)-(x.old|0));
@@ -295,22 +301,23 @@ function card(d,i){
 function draw(){
  const ageOn=$("ageOn").checked,age=+$("age").value,q=$("q").value.trim();
  $("ageOut").textContent=ageOn?yrs(age):"vse";
- const any=ageOn||$("calm").checked||$("free").checked||on.size||eras.size||q;
+ const any=ageOn||beds.size||$("free").checked||on.size||eras.size||q;
  $("clr").hidden=!any;
- const nf=(+ageOn+$("calm").checked+$("free").checked+on.size+eras.size+!!q)||"";
+ const nf=(+ageOn+beds.size+$("free").checked+on.size+eras.size+!!q)||"";
  $("fabN").textContent=$("ftogN").textContent=nf;
- $("fsum").textContent=[ageOn&&yrs(age),$("calm").checked&&"pred spanjem",$("free").checked&&"brezplačno",...[...eras].map(e=>e=="old"?"klasike":"novejše"),...[...on].map(k=>P[k].n)].filter(Boolean).join(" · ")||"vse risanke";
+ $("fsum").textContent=[ageOn&&yrs(age),...[...beds].map(b=>({yes:"🌙 primerno",mid:"☀️ raje podnevi",no:"🚫 ni primerno"})[b]),$("free").checked&&"brezplačno",...[...eras].map(e=>e=="old"?"klasike":"novejše"),...[...on].map(k=>P[k].n)].filter(Boolean).join(" · ")||"vse risanke";
  $("banner").innerHTML=!q&&ageOn&&age<2?`<div class="banner">👶 Do 2. leta slovenska priporočila svetujejo brez zaslonov — tudi brez risank. Spodaj so samo zvočne vsebine.</div>`:"";
  const r=rows(),n=r.length;
  $("cnt").textContent=n?(q?`Iskanje »${q}«: `:"")+`${n} ${n==1?"predlog":n==2?"predloga":n<5?"predlogi":"predlogov"}, najmirnejši najprej 👇`:"";
  $("list").innerHTML=n?r.map(card).join(""):`<div class="empty"><b>🙈</b>${q?"Te risanke še ni v izboru. Preveri jo na <a href=\"https://www.justwatch.com/si/iskanje?q="+encodeURIComponent(q)+"\">JustWatch</a>.":"Ni zadetkov — odstrani kak filter. (Ali pa pojdite ven. Tudi to je odobreno. 🌳)"}</div>`;
- try{localStorage.setItem("risanke3",JSON.stringify({age,ageOn,calm:$("calm").checked,free:$("free").checked,eras:[...eras],on:[...on]}))}catch(e){}
+ try{localStorage.setItem("risanke3",JSON.stringify({age,ageOn,beds:[...beds],free:$("free").checked,eras:[...eras],on:[...on]}))}catch(e){}
 }
 $("plats").addEventListener("click",e=>{const b=e.target.closest(".chip");if(!b)return;const k=b.dataset.k;on.has(k)?on.delete(k):on.add(k);b.setAttribute("aria-pressed",on.has(k));draw()});
+$("bedc").addEventListener("click",e=>{const b=e.target.closest(".chip");if(!b)return;const k=b.dataset.b;beds.has(k)?beds.delete(k):beds.add(k);b.setAttribute("aria-pressed",beds.has(k));draw()});
 $("era").addEventListener("click",e=>{const b=e.target.closest(".chip");if(!b)return;const k=b.dataset.e;eras.has(k)?eras.delete(k):eras.add(k);b.setAttribute("aria-pressed",eras.has(k));draw()});
 $("age").addEventListener("input",()=>{$("ageOn").checked=true;draw()});
-["ageOn","calm","free","q"].forEach(i=>$(i).addEventListener("input",draw));
-$("clr").addEventListener("click",()=>{on.clear();eras.clear();["ageOn","calm","free"].forEach(i=>$(i).checked=false);$("q").value="";document.querySelectorAll("#era .chip,#plats .chip").forEach(c=>c.setAttribute("aria-pressed","false"));draw()});
+["ageOn","free","q"].forEach(i=>$(i).addEventListener("input",draw));
+$("clr").addEventListener("click",()=>{on.clear();eras.clear();beds.clear();["ageOn","free"].forEach(i=>$(i).checked=false);$("q").value="";document.querySelectorAll("#era .chip,#plats .chip,#bedc .chip").forEach(c=>c.setAttribute("aria-pressed","false"));draw()});
 draw();
 $("upd").textContent="Zadnja posodobitev: "+J.updated.split("-").reverse().join(". ")+" · "+(J.changes[0]||"");
 const rv=J.review||[],el=$("rev");
