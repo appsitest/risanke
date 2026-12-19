@@ -111,6 +111,11 @@ main{padding:22px 0 34px}
 .t.hi{background:var(--hot);color:#fff}
 .t.ok{background:var(--mint);color:#1d2340}
 .c p{margin:0;font-size:15px}
+.bed{display:flex;flex-direction:column;gap:1px;border-radius:14px;padding:7px 12px;font-size:13px;font-weight:700;color:var(--mute);border:2px solid}
+.bed b{font-size:15px;font-weight:800;color:var(--ink)}
+.bed.yes{background:color-mix(in srgb,var(--mint) 18%,var(--card));border-color:var(--mint)}
+.bed.mid{background:color-mix(in srgb,var(--sun) 16%,var(--card));border-color:var(--sun)}
+.bed.no{background:color-mix(in srgb,var(--hot) 12%,var(--card));border-color:var(--hot)}
 .warn{background:color-mix(in srgb,var(--hot) 12%,var(--card));border-radius:14px;padding:8px 10px;font-weight:700;font-size:14px!important}
 .det>summary{cursor:pointer;font-weight:800;font-size:15px;min-height:40px;display:flex;align-items:center;color:var(--deep)}
 .dim{background:var(--soft);border-radius:14px;margin-top:6px;padding:0 10px}
@@ -265,12 +270,21 @@ function rows(){
   return d.p.some(k=>(!on.size||on.has(k))&&(!free||P[k].free));
  }).sort((x,y)=>y.m-x.m||(y.old|0)-(x.old|0));
 }
+const WHY=["glasni zvoki","stalna glasna glasba","veliko govora","prepisana slika","bliskanje","hiter tempo","napetost ali spopadi"];
+const PRI=[6,5,4,0,1,3,2];
+function bed(d){
+ if(d.calm)return `<div class="bed yes"><b>🌙 Primerno pred spanjem</b><span>${d.audio?"brez zaslona, mirno poslušanje":"mirno, počasen tempo"}</span></div>`;
+ const hi=d.r.map((v,i)=>[v,i]).filter(([v])=>v>=4).sort((a,b)=>b[0]-a[0]||PRI.indexOf(a[1])-PRI.indexOf(b[1])).slice(0,3).map(([,i])=>WHY[i]);
+ const why=hi.length?hi.join(", "):d.r[5]>2?"tempo je za umirjanje prehiter":"premalo umirjeno za večer";
+ return `<div class="bed ${d.m<=2?"no":"mid"}"><b>${d.m<=2?"🚫 Ni za pred spanjem":"☀️ Raje podnevi"}</b><span>${why}</span></div>`;
+}
 const MOOD=["","🌪️ zelo živahno","🎢 živahno","🙂 zmerno","🌿 mirno","😴 zelo mirno"];
 function card(d,i){
  return `<article class="c" style="--cc:var(${COL[d.id%COL.length]});animation-delay:${Math.min(i,12)*30}ms">
  <div class="hd"><div class="em" aria-hidden="true">${d.e||"🎬"}</div><div class="ti"><h3>${esc(d.t)}</h3>${d.o?`<div class="o">${esc(d.o)}</div>`:""}</div></div>
  <div class="calm"><div class="stars" role="img" aria-label="Mirnost ${d.m} od 5">${[1,2,3,4,5].map(i=>`<i class="${i<=d.m?"f":""}">⭐</i>`).join("")}</div><span>${MOOD[d.m]}</span></div>
- <div class="tags"><span class="t">${d.a[0]}–${d.a[1]} let</span>${d.old?'<span class="t k">📼 klasika</span>':""}${d.calm?'<span class="t ok">🌙 za pred spanjem</span>':""}${d.m<=2?'<span class="t hi">⚡ visoko stimulativno</span>':""}<span class="t">${LANG[d.lang]}</span>${d.audio?'<span class="t">🎧 brez zaslona</span>':""}</div>
+ <div class="tags"><span class="t">${d.a[0]}–${d.a[1]} let</span>${d.old?'<span class="t k">📼 klasika</span>':""}${d.m<=2?'<span class="t hi">⚡ visoko stimulativno</span>':""}<span class="t">${LANG[d.lang]}</span>${d.audio?'<span class="t">🎧 brez zaslona</span>':""}</div>
+ ${bed(d)}
  <p>${esc(d.y)}</p>
  ${d.w?`<p class="warn">⚠️ ${esc(d.w)}</p>`:""}
  <details class="det"><summary>🔬 Podrobna ocena dražljajev</summary>${DIM.map(([n,x],i)=>{const v=d.r[i];return `<details class="dim"><summary><span class="dn">${n}</span><span class="seg">${[1,2,3,4,5].map(k=>`<i class="${v&&k<=v?"l"+v:""}"></i>`).join("")}</span><b class="num${v>=4?" hi":""}">${v||"–"}</b></summary><p>${v?x:"Zvočna vsebina — slike ni."}</p></details>`}).join("")}</details>
