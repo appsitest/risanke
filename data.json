@@ -1,87 +1,367 @@
 {
  "updated": "2026-12-19",
  "changes": [
+  "Ocene programov (RTV 365 – Živ žav, YouTube, Netflix …) z viri; Živ žav je zdaj na RTV 365; viri Alani.",
   "Dodanih 25 risank (Totoro, Thomas lokomotiva, Ledeno kraljestvo …) in viri pri vsaki risanki.",
   "Dodanih 38 risank (Pokémon, Spužva Bob, Tom in Jerry, Bluey …) ter TV kanali, Netflix in HBO Max.",
   "Prva različica: 28 risank, ocene po sedmih dražljajih."
  ],
  "platforms": {
   "rtv": {
-   "n": "RTV 365 / TV SLO",
+   "n": "RTV 365 – Živ žav",
    "c": "#c8102e",
    "free": 1,
    "pr": "brezplačno",
-   "u": "https://365.rtvslo.si/"
+   "u": "https://365.rtvslo.si/za-otroke",
+   "rate": {
+    "o": "Javna RTV, brez naročnine. Otroške vsebine so na RTV 365 v profilu Živ žav (za 3–8 let; prej samostojna aplikacija RTV Živ žav), na spletu, telefonu in pametnem TV.",
+    "k": {
+     "slo": 5,
+     "ads": null,
+     "kid": 5,
+     "auto": null,
+     "price": 5
+    },
+    "x": {
+     "slo": "Večinoma slovensko ali sinhronizirano.",
+     "ads": "Ni podatka.",
+     "kid": "Ločen otroški profil Živ žav (3–8 let) in Čist hudo (9–14 let); RTV ga opisuje kot »popolnoma varno digitalno spletišče«.",
+     "auto": "Ni podatka.",
+     "price": "Brezplačno; nekatere risanke zaradi pravic le v Sloveniji."
+    },
+    "s": [
+     {
+      "n": "RTV 365 – Za otroke",
+      "u": "https://365.rtvslo.si/za-otroke"
+     },
+     {
+      "n": "RTV Živ žav",
+      "u": "https://ziv-zav.rtvslo.si/"
+     },
+     {
+      "n": "RTV SLO: aplikacija RTV Živ žav",
+      "u": "https://www.rtvslo.si/rtv/za-medije/sporocila-za-javnost/glej-poslusaj-raziskuj-in-se-zabavaj-aplikacija-rtv-ziv-zav/603650"
+     },
+     {
+      "n": "RTV SLO: TV-aplikacija RTV 365",
+      "u": "https://www.rtvslo.si/rtv/za-medije/sporocila-za-javnost/namestite-si-brezplacno-tv-aplikacijo-rtv-365/703989"
+     }
+    ]
+   }
   },
   "radio": {
-   "n": "Radio SLO / podkast",
+   "n": "Radio Slovenija – podkast",
    "c": "#6a3fb5",
    "free": 1,
    "pr": "brezplačno",
-   "u": "https://www.rtvslo.si/radio/podkasti/lahko-noc-otroci/54"
+   "u": "https://www.rtvslo.si/radio/podkasti/lahko-noc-otroci/54",
+   "rate": {
+    "o": "Radijske pravljice Lahko noč, otroci! in poučne oddaje, v živo in kot podkast. Brez zaslona.",
+    "k": {
+     "slo": 5,
+     "ads": null,
+     "kid": null,
+     "auto": null,
+     "price": 5
+    },
+    "x": {
+     "slo": "V slovenščini.",
+     "ads": "Ni podatka.",
+     "kid": "Ni potreben — samo zvok.",
+     "auto": "Ni podatka.",
+     "price": "Brezplačno."
+    },
+    "s": [
+     {
+      "n": "Lahko noč, otroci! – podkast",
+      "u": "https://www.rtvslo.si/radio/podkasti/lahko-noc-otroci/54"
+     }
+    ]
+   }
   },
   "yt": {
    "n": "YouTube",
    "c": "#e62117",
    "free": 1,
    "pr": "brezplačno, z oglasi",
-   "u": "https://www.youtube.com/"
+   "u": "https://www.youtube.com/",
+   "rate": {
+    "o": "Brezplačno z oglasi. Za otroke uporabi aplikacijo YouTube Kids: starš lahko blokira kanale in izklopi samodejno predvajanje.",
+    "k": {
+     "slo": 2,
+     "ads": 1,
+     "kid": 3,
+     "auto": 3,
+     "price": 5
+    },
+    "x": {
+     "slo": "Slovenskih sinhronizacij malo; veliko vsebin brez besed ali v angleščini.",
+     "ads": "Oglasi pred in med videi.",
+     "kid": "YouTube Kids: blokiranje kanalov, nadzor prek Family Link.",
+     "auto": "V YouTube Kids je privzeto izklopljeno in ga starš lahko zaklene; v navadnem YouTubu je vklopljeno.",
+     "price": "Brezplačno."
+    },
+    "s": [
+     {
+      "n": "Google: starševski nadzor v YouTube Kids",
+      "u": "https://support.google.com/youtubekids/answer/6172308?hl=en"
+     },
+     {
+      "n": "Google: nastavitve YouTube Kids",
+      "u": "https://support.google.com/youtubekids/answer/7348846"
+     }
+    ]
+   }
   },
   "zkp": {
    "n": "ZKP RTV (najem)",
    "c": "#8c2b2b",
    "free": 0,
    "pr": "plačljiv najem",
-   "u": "https://zkp.rtvslo.si/"
+   "u": "https://zkp.rtvslo.si/",
+   "rate": {
+    "o": "Plačljiv najem slovenskih filmov, tudi lutkovnih in animiranih klasik.",
+    "k": {
+     "slo": 5,
+     "ads": null,
+     "kid": null,
+     "auto": null,
+     "price": 2
+    },
+    "x": {
+     "slo": "Slovenski filmi.",
+     "ads": "Ni podatka.",
+     "kid": "Ni podatka.",
+     "auto": "Ni podatka.",
+     "price": "Plačljiv najem posameznega filma."
+    },
+    "s": [
+     {
+      "n": "ZKP RTV",
+      "u": "https://zkp.rtvslo.si/"
+     }
+    ]
+   }
   },
   "oto": {
    "n": "Kanal OTO",
    "c": "#e07b00",
    "free": 0,
    "pr": "v TV paketu",
-   "u": "https://www.24ur.com/"
+   "u": "https://www.24ur.com/",
+   "rate": {
+    "o": "Celodnevni otroški kanal Pro Plus z risankami, sinhroniziranimi v slovenščino; v TV paketu operaterja.",
+    "k": {
+     "slo": 5,
+     "ads": null,
+     "kid": 1,
+     "auto": 1,
+     "price": 3
+    },
+    "x": {
+     "slo": "Risanke so sinhronizirane v slovenščino.",
+     "ads": "Komercialni kanal; obseg oglasov ni preverjen.",
+     "kid": "Linearni TV kanal — izbira je v rokah sporeda, ne staršev.",
+     "auto": "Spored teče brez premora, od jutra do večera (okoli 6.00–23.30).",
+     "price": "Del TV paketa; cena odvisna od paketa."
+    },
+    "s": [
+     {
+      "n": "24ur: Risanke včeraj in danes",
+      "u": "https://www.24ur.com/novice/slovenija/risanke-vceraj-in-danes.html"
+     },
+     {
+      "n": "Wikipedia: Pro Plus",
+      "u": "https://en.wikipedia.org/wiki/Pro_Plus_(company)"
+     }
+    ]
+   }
   },
   "voyo": {
    "n": "VOYO",
    "c": "#333",
    "free": 0,
    "pr": "7,99 €/mes.",
-   "u": "https://voyo.si/"
+   "u": "https://voyo.si/",
+   "rate": {
+    "o": "Slovenska pretočna platforma Pro Plus; vse risanke so sinhronizirane v slovenščino.",
+    "k": {
+     "slo": 5,
+     "ads": null,
+     "kid": null,
+     "auto": null,
+     "price": 3
+    },
+    "x": {
+     "slo": "Vse risanke sinhronizirane v slovenščino.",
+     "ads": "Ni podatka.",
+     "kid": "Ni preverjenega podatka o otroškem profilu.",
+     "auto": "Ni podatka.",
+     "price": "7,99 €/mesec ali 79,90 €/leto; lahko je že v TV paketu."
+    },
+    "s": [
+     {
+      "n": "24ur: VOYO med počitnicami za otroke",
+      "u": "https://www.24ur.com/popin/film_tv/na-voyo-med-pocitnicami-bogata-ponudba-vsebin-za-otroke.html"
+     },
+     {
+      "n": "24ur: Zafari na VOYO",
+      "u": "https://www.24ur.com/tv-oddaje/zafari-cudovita-risanka-ob-kateri-otroci-vzljubijo-drugacnost.html"
+     }
+    ]
+   }
   },
   "disney": {
    "n": "Disney+",
    "c": "#113ccf",
    "free": 0,
    "pr": "od 6 €/mes.",
-   "u": "https://www.disneyplus.com/"
+   "u": "https://www.disneyplus.com/",
+   "rate": {
+    "o": "Disney, Pixar in Disney Junior. Način Junior ponuja preprost vmesnik s samo starosti primernimi vsebinami.",
+    "k": {
+     "slo": 3,
+     "ads": 3,
+     "kid": 4,
+     "auto": null,
+     "price": 3
+    },
+    "x": {
+     "slo": "Del risank sinhroniziran, del podnaslovljen — preveri pri risanki.",
+     "ads": "Najcenejši paket je z oglasi.",
+     "kid": "Način Junior, nastavitve za vsak profil posebej.",
+     "auto": "Ni potrjenega podatka za otroški profil.",
+     "price": "Od 6 €/mesec (paket z oglasi)."
+    },
+    "s": [
+     {
+      "n": "Disney+: Način Junior",
+      "u": "https://help.disneyplus.com/en-GB/article/disneyplus-en-vc-kids-profiles"
+     },
+     {
+      "n": "Disney+: starševski nadzor",
+      "u": "https://help.disneyplus.com/en-GB/article/disneyplus-en-dk-parental-controls"
+     }
+    ]
+   }
   },
   "netflix": {
    "n": "Netflix",
    "c": "#b20710",
    "free": 0,
    "pr": "naročnina",
-   "u": "https://www.netflix.com/si/"
+   "u": "https://www.netflix.com/si/",
+   "rate": {
+    "o": "Velika izbira risank in filmov (tudi Studio Ghibli). Otroški profil, omejitev po starosti in blokiranje posameznih naslovov.",
+    "k": {
+     "slo": 3,
+     "ads": null,
+     "kid": 5,
+     "auto": 4,
+     "price": 3
+    },
+    "x": {
+     "slo": "Del vsebin sinhroniziran ali s slovenskimi podnapisi.",
+     "ads": "Odvisno od paketa.",
+     "kid": "Otroški profil, starostne omejitve, blokiranje naslovov, PIN za profile.",
+     "auto": "Samodejno naslednjo epizodo in predoglede lahko izklopiš za vsak profil.",
+     "price": "Mesečna naročnina, cena po paketu."
+    },
+    "s": [
+     {
+      "n": "Netflix: starševski nadzor",
+      "u": "https://help.netflix.com/en/node/264"
+     },
+     {
+      "n": "Netflix: blokiranje naslovov",
+      "u": "https://help.netflix.com/en/node/114276"
+     },
+     {
+      "n": "Netflix: samodejno predvajanje",
+      "u": "https://help.netflix.com/en/node/121518"
+     }
+    ]
+   }
   },
   "max": {
    "n": "HBO Max",
    "c": "#5a2ee0",
    "free": 0,
    "pr": "naročnina",
-   "u": "https://www.hbomax.com/"
+   "u": "https://www.hbomax.com/",
+   "rate": {
+    "o": "Klasike Warner Bros. (Tom in Jerry, Looney Tunes, Scooby-Doo) in Cartoon Network.",
+    "k": {
+     "slo": 2,
+     "ads": null,
+     "kid": 4,
+     "auto": 3,
+     "price": 3
+    },
+    "x": {
+     "slo": "Ni preverjeno, koliko je sinhroniziranega.",
+     "ads": "Ni podatka.",
+     "kid": "Otroški profil s starostno omejitvijo; za izhod iz profila je potrebna starševska koda.",
+     "auto": "Naslednja epizoda se privzeto predvaja sama, a jo lahko izklopiš.",
+     "price": "Mesečna naročnina."
+    },
+    "s": [
+     {
+      "n": "HBO Max: profili",
+      "u": "https://help.hbomax.com/profiles"
+     }
+    ]
+   }
   },
   "nick": {
    "n": "Nickelodeon / Nick Jr.",
    "c": "#ff7a00",
    "free": 0,
    "pr": "v TV paketu",
-   "u": "https://www.nickelodeon.si/"
+   "u": "https://www.nickelodeon.si/",
+   "rate": {
+    "o": "Tuja otroška kanala v paketih operaterjev.",
+    "k": {
+     "slo": null,
+     "ads": null,
+     "kid": 1,
+     "auto": 1,
+     "price": 3
+    },
+    "x": {
+     "slo": "Ni preverjeno.",
+     "ads": "Ni podatka.",
+     "kid": "Linearni TV kanal.",
+     "auto": "Spored teče brez premora.",
+     "price": "Del TV paketa."
+    },
+    "s": []
+   }
   },
   "cn": {
    "n": "Cartoon Network / Cartoonito",
    "c": "#111",
    "free": 0,
    "pr": "v TV paketu",
-   "u": "https://www.cartoonnetwork.si/"
+   "u": "https://www.cartoonnetwork.si/",
+   "rate": {
+    "o": "Tuja otroška kanala v paketih operaterjev; Cartoonito za mlajše, Cartoon Network za šolarje.",
+    "k": {
+     "slo": null,
+     "ads": null,
+     "kid": 1,
+     "auto": 1,
+     "price": 3
+    },
+    "x": {
+     "slo": "Ni preverjeno.",
+     "ads": "Ni podatka.",
+     "kid": "Linearni TV kanal.",
+     "auto": "Spored teče brez premora.",
+     "price": "Del TV paketa."
+    },
+    "s": []
+   }
   }
  },
  "priceNotes": [
@@ -180,7 +460,7 @@
    ],
    "lang": "slo",
    "audio": 1,
-   "y": "Podkast o manj znanih živalih. Tudi v aplikaciji RTV Živ žav.",
+   "y": "Podkast o manj znanih živalih. Tudi na RTV 365 v profilu Živ žav.",
    "e": "🦔",
    "q": "Zverinice Radio Slovenija",
    "sl": 1,
@@ -547,7 +827,7 @@
   },
   {
    "t": "Živ žav",
-   "o": "nedeljski otroški program",
+   "o": "otroški profil na RTV 365",
    "old": 1,
    "a": [
     3,
@@ -566,7 +846,7 @@
     1
    ],
    "lang": "slo",
-   "y": "Uredniško izbran blok na TV SLO 1, z nasveti za starše v seriji Digitalno pametni.",
+   "y": "Otroški profil RTV 365 za 3–8 let (prej aplikacija RTV Živ žav): risanke, oddaje, pravljice in radijske igre, ki jih pripravlja RTV Slovenija.",
    "e": "📺",
    "q": "Živ žav oddaja",
    "sl": 1,

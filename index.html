@@ -155,7 +155,31 @@ main{padding:22px 0 34px}
 /* prices + criteria */
 .prices{padding:34px 0}
 .prices h2,.crit h2{font-size:clamp(30px,5vw,42px);margin-bottom:16px}
-.pl{display:grid;gap:10px;max-width:820px}
+.pg{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,340px),1fr));gap:18px}
+.pc{background:var(--card);border:3px solid var(--ink);border-radius:26px;padding:16px 18px;display:flex;flex-direction:column;gap:10px;box-shadow:0 6px 0 var(--pc);scroll-margin-top:90px}
+.pc:target{outline:4px solid var(--sun);outline-offset:3px}
+.pc .pr{align-self:flex-start}
+.pc p{margin:0;font-size:15px}
+.ph{display:flex;justify-content:space-between;align-items:center;gap:10px}
+.ph h3{font-size:24px}
+.big{flex:none;font:800 34px "Baloo 2",sans-serif;background:var(--sun);color:#2b2350;border:3px solid var(--ink);border-radius:18px;padding:0 12px;transform:rotate(3deg)}
+.big small{font-size:16px}
+.crs{display:grid;gap:4px}
+.cri{background:var(--soft);border-radius:12px;padding:0 10px}
+.cri summary{display:grid;grid-template-columns:minmax(0,1fr) 90px 30px;gap:8px;align-items:center;min-height:40px;cursor:pointer;list-style:none;font-size:14px;font-weight:700}
+.cri summary::-webkit-details-marker{display:none}
+.cri p{font-size:13px!important;color:var(--mute);padding-bottom:8px}
+.cri .na{grid-column:2/4;font-size:12px;color:var(--mute);text-align:right}
+.pb{height:10px;border-radius:5px;background:var(--line);overflow:hidden}.pb i{display:block;height:100%;border-radius:5px}
+.plist{font-size:14px;display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.rl{border:0;background:var(--soft);border-radius:10px;padding:4px 9px;font-weight:700;font-size:13px;cursor:pointer;min-height:30px}
+.rl:hover{background:var(--sun);color:#2b2350}
+.pshow{align-self:flex-start;background:var(--mint);color:#1d2340}
+.psrc{font-size:13px;color:var(--mute)}
+.psrc a{font-weight:800}
+.wr{display:flex;align-items:center;gap:6px}.wr .w{flex:1}
+.ps{flex:none;font-size:12px;font-weight:800;text-decoration:none;color:var(--ink);background:var(--soft);border-radius:999px;padding:3px 8px;white-space:nowrap}
+.ps:hover{background:var(--sun);color:#2b2350}
 .plr{display:grid;grid-template-columns:minmax(0,14em) 1fr;gap:12px;align-items:center;font-size:15px;background:var(--card);border:2.5px solid var(--line);border-radius:18px;padding:10px 14px}
 .plr b{font-weight:800;display:flex;flex-direction:column;align-items:flex-start;gap:4px}
 @media (max-width:560px){.plr{grid-template-columns:1fr}}
@@ -214,11 +238,11 @@ footer .wrap{border-top:2px dashed currentColor;padding-top:16px}
   <section class="rev" id="rev" hidden><h2>🆕 Novo najdeno, čaka na oceno</h2><p style="margin:0;font-size:14px;color:var(--mute)">Te risanke še nimajo ocene dražljajev.</p><ul id="revl"></ul></section>
 </main>
 
-<section class="prices">
+<section class="prices" id="programi">
   <div class="wrap">
-    <h2>💰 Kaj je brezplačno in kaj ne</h2>
-    <div class="pl" id="plist"></div>
-    <p class="small">Cene se lahko spremenijo. TV kanali (OTO, Nickelodeon, Cartoon Network) so del paketa pri operaterju, zato je cena odvisna od paketa. YouTube je brezplačen z oglasi; za otroke priporočamo aplikacijo YouTube Kids, kjer lahko blokiraš kanale.</p>
+    <h2>📺 Programi in njihova ocena</h2>
+    <p class="small" style="margin:-6px 0 16px">Vsak program je ocenjen posebej, od 1 do 5, po šestih merilih. »Mirnost ponudbe« je povprečna mirnost risank s te strani, ki so na tem programu. Kjer podatka nismo našli, piše »ni podatka« in merilo ne šteje v skupno oceno. Cene se lahko spremenijo.</p>
+    <div class="pg" id="plist"></div>
   </div>
 </section>
 
@@ -228,6 +252,7 @@ footer .wrap{border-top:2px dashed currentColor;padding-top:16px}
     <ul>
       <li><b>Merila za ocenjevanje</b> so iz slovenskih virov: smernic NIJZ in izjav strokovnjakov za RTV SLO (povezave spodaj).</li>
       <li><b>Alani</b> (<a href="https://www.alaniroots.com/risanke">alaniroots.com</a>), slovenska platforma mirnih, nizkostimulativnih risank: kjer ima Alani o risanki svojo stran ali jo omenja v katalogu, je povezava pod »📚 Viri«. Ocene na tej strani niso prevzete od Alani.</li>
+      <li><b>Ocene programov</b> temeljijo na uradnih straneh ponudnikov (RTV Slovenija, Netflix, Disney+, HBO Max, Google za YouTube Kids) in člankih 24ur.com; viri so navedeni pri vsakem programu v razdelku »📺 Programi«.</li>
       <li><b>Izbor risank in opisi</b> so uredniški, ne povzeti po enem viru. Opisi, leta in ponudba niso preverjeni vsak posebej.</li>
       <li><b>Ocene dražljajev</b> (in s tem mirnost in »pred spanjem«) so uredniška presoja po sedmih merilih, ne meritve ali strokovna ocena.</li>
       <li><b>Pri vsaki risanki</b> pod »📚 Viri« so povezave za preverjanje: Wikipedija za opis, Common Sense Media za vsebino in starost, JustWatch za trenutno ponudbo v Sloveniji.</li>
@@ -283,7 +308,28 @@ document.querySelectorAll("#bedc .chip").forEach(c=>c.setAttribute("aria-pressed
 $("era").innerHTML=ERA.map(([k,n])=>`<button class="chip" data-e="${k}" aria-pressed="${eras.has(k)}">${n}</button>`).join("");
 $("plats").innerHTML=Object.entries(P).map(([k,v])=>`<button class="chip" data-k="${k}" aria-pressed="${on.has(k)}">${esc(v.n)}</button>`).join("");
 $("dl").innerHTML=DIM.map(([n,x])=>`<div><b>${n}</b>${x}</div>`).join("");
-$("plist").innerHTML=PL.map(([k,t])=>`<div class="plr"><b>${esc(P[k].n)} <span class="pr ${P[k].free?"f":"p"}">${esc(P[k].pr)}</span></b><span>${esc(t)}</span></div>`).join("");
+const CR=[["slo","🇸🇮 Slovenščina"],["ads","📢 Brez oglasov"],["kid","🔒 Otroški profil in nadzor"],["auto","⏭️ Brez samodejnega predvajanja"],["price","💰 Cena"],["calm","🌿 Mirnost ponudbe"]];
+for(const [k,p] of Object.entries(P)){
+ const L=D.filter(d=>d.p.includes(k)),cm=L.length?L.reduce((a,d)=>a+d.m,0)/L.length:null;
+ p.sc={...p.rate.k,calm:cm==null?null:Math.round(cm*10)/10};p.list=L;
+ const v=Object.values(p.sc).filter(x=>x!=null);p.score=v.length?Math.round(v.reduce((a,b)=>a+b,0)/v.length*10)/10:null;
+}
+const bar=v=>v==null?'<span class="na">ni podatka</span>':`<span class="pb"><i style="width:${v/5*100}%;background:var(${v>=4?"--mint":v>=3?"--sun":"--hot"})"></i></span><b>${String(v).replace(".",",")}</b>`;
+$("plist").innerHTML=Object.entries(P).sort((a,b)=>(b[1].score||0)-(a[1].score||0)).map(([k,p])=>`<article class="pc" id="prog-${k}" style="--pc:${p.c}">
+ <div class="ph"><h3>${esc(p.n)}</h3><div class="big" aria-label="Ocena ${p.score} od 5">${p.score==null?"–":String(p.score).replace(".",",")}<small>/5</small></div></div>
+ <span class="pr ${p.free?"f":"p"}">${esc(p.pr)}</span>
+ <p>${esc(p.rate.o)}</p>
+ <div class="crs">${CR.map(([c,n])=>`<details class="cri"><summary><span>${n}</span>${bar(p.sc[c])}</summary><p>${c=="calm"?(p.list.length?`Povprečje ${p.list.length} risank s te strani.`:"Na tej strani ni risank s tega programa."):esc(p.rate.x[c]||"")}</p></details>`).join("")}</div>
+ <div class="plist"><b>Risanke na tem programu (${p.list.length}):</b> ${p.list.slice().sort((a,b)=>b.m-a.m).map(d=>`<button class="rl" data-t="${esc(d.t)}">${d.e||""} ${esc(d.t)}</button>`).join("")}</div>
+ <button class="chip pshow" data-k="${k}">Pokaži samo risanke na ${esc(p.n)}</button>
+ ${p.rate.s.length?`<div class="psrc"><b>📚 Viri:</b> ${p.rate.s.map(x=>`<a href="${esc(x.u)}">${esc(x.n)} ↗</a>`).join(" · ")}</div>`:`<div class="psrc"><b>📚 Viri:</b> uradnih podatkov o programu nismo našli.</div>`}
+</article>`).join("");
+if(location.hash.startsWith("#prog-"))setTimeout(()=>document.querySelector(location.hash)?.scrollIntoView(),50);
+$("plist").addEventListener("click",e=>{
+ const r=e.target.closest(".rl"),sh=e.target.closest(".pshow");
+ if(r){$("q").value=r.dataset.t;draw();$("list").scrollIntoView({behavior:"smooth"})}
+ if(sh){on.clear();on.add(sh.dataset.k);document.querySelectorAll("#plats .chip").forEach(c=>c.setAttribute("aria-pressed",on.has(c.dataset.k)));$("q").value="";draw();$("list").scrollIntoView({behavior:"smooth"})}
+});
 const yrs=n=>n==0?"do 1 leta":n==1?"1 leto":n==2?"2 leti":n<5?n+" leta":n+" let";
 const link=(d,k)=>k=="yt"?(d.u||yt(d.ytq||d.t)):P[k].u;
 function rows(){
@@ -313,8 +359,9 @@ function srcs(d){
  const L=d.alani?[["🌿","Alani (alaniroots.com)",d.alani.l,d.alani.u]]:[];
  L.push(["📖","Opis, leto, studio",d.sl?"Wikipedija (slo)":"Wikipedija",`https://${d.sl?"sl":"en"}.wikipedia.org/w/index.php?search=${wq}`]);
  if(!d.sl)L.push(["👪","Vsebina in starost","Common Sense Media","https://www.commonsensemedia.org/search/"+encodeURIComponent(bare(d))]);
+ for(const k of d.p)L.push(["📡","Ocena programa",P[k].n,"#prog-"+k]);
  L.push(["📺","Kje gledati v Sloveniji","JustWatch",jw(d)]);
- return `<details class="src"><summary>📚 Viri</summary><ul>${L.map(([e,k,n,u])=>`<li>${e} ${k}: <a href="${esc(u)}">${n} ↗</a></li>`).join("")}<li>🔬 Ocena dražljajev in »pred spanjem«: uredniška presoja po <a href="#kako">merilih spodaj</a>, ne strokovna ocena</li><li>✍️ Izvor vnosa: ${ORIG[d.src]||"—"}; podatki niso preverjeni vsak posebej</li></ul></details>`;
+ return `<details class="src"><summary>📚 Viri</summary><ul>${L.map(([e,k,n,u])=>`<li>${e} ${k}: <a href="${esc(u)}">${n}${u[0]=="#"?"":" ↗"}</a></li>`).join("")}<li>🔬 Ocena dražljajev in »pred spanjem«: uredniška presoja po <a href="#kako">merilih spodaj</a>, ne strokovna ocena</li><li>✍️ Izvor vnosa: ${ORIG[d.src]||"—"}; podatki niso preverjeni vsak posebej</li></ul></details>`;
 }
 const MOOD=["","🌪️ zelo živahno","🎢 živahno","🙂 zmerno","🌿 mirno","😴 zelo mirno"];
 function card(d,i){
@@ -326,7 +373,7 @@ function card(d,i){
  <p>${esc(d.y)}</p>
  ${d.w?`<p class="warn">⚠️ ${esc(d.w)}</p>`:""}
  <details class="det"><summary>🔬 Podrobna ocena dražljajev</summary>${DIM.map(([n,x],i)=>{const v=d.r[i];return `<details class="dim"><summary><span class="dn">${n}</span><span class="seg">${[1,2,3,4,5].map(k=>`<i class="${v&&k<=v?"l"+v:""}"></i>`).join("")}</span><b class="num${v>=4?" hi":""}">${v||"–"}</b></summary><p>${v?x:"Zvočna vsebina — slike ni."}</p></details>`}).join("")}</details>
- <div class="where">${d.p.map(k=>`<a class="w" style="--pc:${P[k].c}" href="${esc(link(d,k))}"><span>${esc(P[k].n)}</span><span class="pr ${P[k].free?"f":"p"}">${esc(P[k].pr)}</span></a>`).join("")}
+ <div class="where">${d.p.map(k=>`<div class="wr"><a class="w" style="--pc:${P[k].c}" href="${esc(link(d,k))}"><span>${esc(P[k].n)}</span><span class="pr ${P[k].free?"f":"p"}">${esc(P[k].pr)}</span></a><a class="ps" href="#prog-${k}" title="Ocena programa">${P[k].score==null?"–":"⭐ "+String(P[k].score).replace(".",",")}</a></div>`).join("")}
  <a class="chk" href="${jw(d)}">🔗 preveri trenutno ponudbo</a></div>
  ${srcs(d)}
  </article>`;
