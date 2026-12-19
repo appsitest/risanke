@@ -46,7 +46,7 @@ header p{margin:6px auto 0;max-width:52ch;color:var(--mute);font-weight:600}
 .note{margin:18px auto 0;max-width:640px;font-size:14px;color:var(--mute);background:var(--card);border:2px dashed var(--line);border-radius:18px;padding:10px 14px;text-align:left}
 
 /* controls */
-.ctl{position:sticky;top:0;z-index:5;transition:transform .3s ease,box-shadow .3s;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);border-bottom:3px dotted var(--line);padding:10px 0}
+.ctl{position:sticky;top:0;z-index:5;transition:transform .3s ease,box-shadow .3s;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);border-bottom:3px dotted var(--line);padding:10px 0;max-height:100vh;max-height:100dvh;overflow-y:auto;overscroll-behavior:contain}
 .row{display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center}
 .age{display:flex;align-items:center;gap:10px;flex:1 1 260px}
 .age label{font-weight:800;white-space:nowrap}
@@ -78,6 +78,13 @@ header p{margin:6px auto 0;max-width:52ch;color:var(--mute);font-weight:600}
 .best{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:0 0 8px;background:var(--soft);border-radius:16px;padding:8px 12px;font-size:14px}
 .best:empty{display:none}
 .best>b{font-weight:800;margin-right:2px}
+.bmore{border:0;background:none;color:var(--accent,#6c4cf1);font:800 14px Nunito,sans-serif;text-decoration:underline;cursor:pointer;padding:6px 4px}
+.ball{flex-basis:100%;display:flex;flex-direction:column;gap:6px;margin-top:4px}
+.br{display:grid;grid-template-columns:1fr auto;grid-template-areas:"n s" "i s";align-items:center;gap:0 10px;text-align:left;border:2px solid var(--line);background:var(--card);color:inherit;border-radius:14px;padding:6px 12px;cursor:pointer;font:inherit}
+.br[aria-pressed=true]{border-color:var(--ink);background:var(--mint)}
+.br .bn{grid-area:n;font-weight:800;font-size:14px}.br .bi{grid-area:i;font-size:12px;color:var(--mute)}.br b{grid-area:s;font-size:15px}
+.bdet{font-size:13px;margin-top:2px}
+.btop{margin:0 0 6px}
 .bt{border:2px solid var(--line);background:var(--card);border-radius:12px;padding:4px 10px;min-height:34px;font-weight:800;font-size:13px;cursor:pointer}
 .bt:hover{border-color:var(--ink)}
 .best a{font-weight:800;font-size:13px}
@@ -278,7 +285,7 @@ footer .wrap{border-top:2px dashed currentColor;padding-top:16px}
 
 <section class="prices" id="programi">
   <div class="wrap">
-    <h2>📺 Programi in njihova ocena</h2>
+    <h2>📺 Programi in njihova ocena</h2><button class="chip btop" id="btop">⬆ nazaj na filtre</button>
     <p class="small" style="margin:-6px 0 16px">Vsak program je ocenjen posebej, od 1 do 5, po šestih merilih. »Mirnost ponudbe« je povprečna mirnost risank s te strani, ki so na tem programu. Kjer podatka nismo našli, piše »ni podatka« in merilo ne šteje v skupno oceno. Cene se lahko spremenijo.</p>
     <div class="pg" id="plist"></div>
   </div>
@@ -342,6 +349,7 @@ const on=new Set(),eras=new Set(),beds=new Set();
 let st={};try{st=JSON.parse(localStorage.getItem("risanke3")||"{}")}catch(e){}
 if(st.age!=null)$("age").value=st.age;$("ageOn").checked=!!st.ageOn;(st.beds||(st.calm?["yes"]:[])).forEach(k=>beds.add(k));$("free").checked=!!st.free;
 (st.on||[]).forEach(k=>k in P&&on.add(k));(st.eras||[]).forEach(k=>eras.add(k));
+let bx=false;
 let mode=st.mode||(on.size||st.free?"p":st.ageOn||beds.size||eras.size?"r":"");
 document.querySelectorAll("#bedc .chip").forEach(c=>c.setAttribute("aria-pressed",beds.has(c.dataset.b)));
 $("era").innerHTML=ERA.map(([k,n])=>`<button class="chip" data-e="${k}" aria-pressed="${eras.has(k)}">${n}</button>`).join("");
@@ -440,7 +448,7 @@ function draw(){
  const r=rows(),n=r.length;
  if(mode=="r")$("best").innerHTML=n?`<b>🏆 Najbolje ocenjene zate:</b>${r.slice(0,3).map(d=>`<button class="bt" data-t="${esc(d.t)}">${d.e||""} ${esc(d.t)} · ${"⭐".repeat(d.m)}</button>`).join("")}`:"";
  else if(mode=="p"){const fr=$("free").checked,B=PS.filter(k=>(!fr||P[k].free)&&!on.has(k)&&P[k].list.length).slice(0,3);
-  $("best").innerHTML=(on.size||fr?`<b>🏆 Najboljše risanke ${on.size?"na izbranih":"brezplačno"}:</b>${r.slice(0,3).map(d=>`<button class="bt" data-t="${esc(d.t)}">${d.e||""} ${esc(d.t)} · ${"⭐".repeat(d.m)}</button>`).join("")}<span class="bsep"></span>`:"")+(B.length?`<b>${on.size?"➕ Priporočeni še":"🏆 Najbolje ocenjeni ponudniki"}${fr?" (brezplačni)":""}:</b>${B.map(k=>`<button class="bt" data-k="${k}">${esc(P[k].n)} · ⭐ ${sc1(P[k].score)}</button>`).join("")}`:"")+`<a href="#programi">vse ocene ↓</a>`}
+  $("best").innerHTML=(on.size||fr?`<b>🏆 Najboljše risanke ${on.size?"na izbranih":"brezplačno"}:</b>${r.slice(0,3).map(d=>`<button class="bt" data-t="${esc(d.t)}">${d.e||""} ${esc(d.t)} · ${"⭐".repeat(d.m)}</button>`).join("")}<span class="bsep"></span>`:"")+(B.length?`<b>${on.size?"➕ Priporočeni še":"🏆 Najbolje ocenjeni ponudniki"}${fr?" (brezplačni)":""}:</b>${B.map(k=>`<button class="bt" data-k="${k}">${esc(P[k].n)} · ⭐ ${sc1(P[k].score)}</button>`).join("")}`:"")+`<button class="bmore" aria-expanded="${bx}">${bx?"skrij ocene ▴":"vse ocene ▾"}</button>${bx?`<div class="ball">${PS.filter(k=>!fr||P[k].free).map(k=>`<button class="br" data-k="${k}" aria-pressed="${on.has(k)}"><span class="bn">${esc(P[k].n)}</span><span class="bi">${P[k].free?"🎁 brezplačno":"💶 plačljivo"} · ${P[k].list.length} risank</span><b>⭐ ${sc1(P[k].score)}</b></button>`).join("")}<a class="bdet" href="#programi">📋 podrobna merila ocen ↓</a></div>`:""}`}
  else $("best").innerHTML="";
  $("cnt").textContent=n?(q?`Iskanje »${q}«: `:"")+`${n} ${n==1?"predlog":n==2?"predloga":n<5?"predlogi":"predlogov"}, najmirnejši najprej 👇`:"";
  $("list").innerHTML=n?r.map(card).join(""):`<div class="empty"><b>🙈</b>${q?"Te risanke še ni v izboru. Preveri jo na <a href=\"https://www.justwatch.com/si/iskanje?q="+encodeURIComponent(q)+"\">JustWatch</a>.":"Ni zadetkov — odstrani kak filter. (Ali pa pojdite ven. Tudi to je odobreno. 🌳)"}</div>`;
@@ -454,7 +462,9 @@ function setMode(m){
 }
 document.querySelectorAll(".mb").forEach(b=>b.addEventListener("click",()=>setMode(b.dataset.m)));
 $("pick").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;setMode(b.dataset.m);const t=$("ftog");if(getComputedStyle(t).display!="none"&&t.getAttribute("aria-expanded")!="true")t.click();document.querySelector(".ctl").scrollIntoView({block:"start"})});
-$("best").addEventListener("click",e=>{const b=e.target.closest(".bt");if(!b)return;if(b.dataset.t){$("q").value=b.dataset.t;draw();$("list").scrollIntoView({behavior:"smooth"})}else{on.add(b.dataset.k);document.querySelectorAll("#plats .chip").forEach(c=>c.setAttribute("aria-pressed",on.has(c.dataset.k)));draw()}});
+$("best").addEventListener("click",e=>{if(e.target.closest(".bmore")){bx=!bx;draw();return}
+ const br=e.target.closest(".br");if(br){document.querySelector(`#plats .chip[data-k="${br.dataset.k}"]`).click();return}
+ const b=e.target.closest(".bt");if(!b)return;if(b.dataset.t){$("q").value=b.dataset.t;draw();$("list").scrollIntoView({behavior:"smooth"})}else{on.add(b.dataset.k);document.querySelectorAll("#plats .chip").forEach(c=>c.setAttribute("aria-pressed",on.has(c.dataset.k)));draw()}});
 $("plats").addEventListener("click",e=>{const b=e.target.closest(".chip");if(!b)return;const k=b.dataset.k;on.has(k)?on.delete(k):on.add(k);b.setAttribute("aria-pressed",on.has(k));draw()});
 $("bedc").addEventListener("click",e=>{const b=e.target.closest(".chip");if(!b)return;const k=b.dataset.b;beds.has(k)?beds.delete(k):beds.add(k);b.setAttribute("aria-pressed",beds.has(k));draw()});
 $("era").addEventListener("click",e=>{const b=e.target.closest(".chip");if(!b)return;const k=b.dataset.e;eras.has(k)?eras.delete(k):eras.add(k);b.setAttribute("aria-pressed",eras.has(k));draw()});
@@ -489,6 +499,7 @@ function upd(){
 addEventListener("scroll",()=>{if(!tick){tick=true;requestAnimationFrame(upd)}},{passive:true});
 fab.addEventListener("click",()=>{show();acc=0;setOpen(true);(getComputedStyle(tog).display!="none"?tog:bar.querySelector("input,button")).focus({preventScroll:true})});
 bar.addEventListener("focusin",show);
+document.getElementById("btop").addEventListener("click",()=>{const y=bar.parentElement.offsetTop+document.querySelector("header").offsetHeight;scrollTo({top:Math.max(0,y-8),behavior:"smooth"});lock=performance.now()+1500;show();setOpen(true)});
 document.getElementById("best").addEventListener("click",e=>{const a=e.target.closest('a[href="#programi"]'),bt=e.target.closest(".bt");if(!a&&!bt)return;
  if(a)e.preventDefault();
  setTimeout(()=>{lock=0;hide();if(a){const t=document.getElementById("programi");scrollTo({top:t.getBoundingClientRect().top+scrollY-10,behavior:"smooth"});history.replaceState(null,"","#programi")}},0)});
