@@ -183,6 +183,7 @@ main{padding:22px 0 34px}
 .prices{padding:34px 0}
 .prices h2,.crit h2{font-size:clamp(30px,5vw,42px);margin-bottom:16px}
 .pg{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,340px),1fr));gap:18px}
+#programi{scroll-margin-top:70px}
 .pc{background:var(--card);border:3px solid var(--ink);border-radius:26px;padding:16px 18px;display:flex;flex-direction:column;gap:10px;box-shadow:0 6px 0 var(--pc);scroll-margin-top:90px}
 .pc:target{outline:4px solid var(--sun);outline-offset:3px}
 .pc .pr{align-self:flex-start}
@@ -438,7 +439,7 @@ function draw(){
  $("banner").innerHTML=!q&&ageOn&&age<2?`<div class="banner">👶 Do 2. leta slovenska priporočila svetujejo brez zaslonov — tudi brez risank. Spodaj so samo zvočne vsebine.</div>`:"";
  const r=rows(),n=r.length;
  if(mode=="r")$("best").innerHTML=n?`<b>🏆 Najbolje ocenjene zate:</b>${r.slice(0,3).map(d=>`<button class="bt" data-t="${esc(d.t)}">${d.e||""} ${esc(d.t)} · ${"⭐".repeat(d.m)}</button>`).join("")}`:"";
- else if(mode=="p"){const fr=$("free").checked,B=PS.filter(k=>(!fr||P[k].free)&&!on.has(k)).slice(0,3);
+ else if(mode=="p"){const fr=$("free").checked,B=PS.filter(k=>(!fr||P[k].free)&&!on.has(k)&&P[k].list.length).slice(0,3);
   $("best").innerHTML=(on.size||fr?`<b>🏆 Najboljše risanke ${on.size?"na izbranih":"brezplačno"}:</b>${r.slice(0,3).map(d=>`<button class="bt" data-t="${esc(d.t)}">${d.e||""} ${esc(d.t)} · ${"⭐".repeat(d.m)}</button>`).join("")}<span class="bsep"></span>`:"")+(B.length?`<b>${on.size?"➕ Priporočeni še":"🏆 Najbolje ocenjeni ponudniki"}${fr?" (brezplačni)":""}:</b>${B.map(k=>`<button class="bt" data-k="${k}">${esc(P[k].n)} · ⭐ ${sc1(P[k].score)}</button>`).join("")}`:"")+`<a href="#programi">vse ocene ↓</a>`}
  else $("best").innerHTML="";
  $("cnt").textContent=n?(q?`Iskanje »${q}«: `:"")+`${n} ${n==1?"predlog":n==2?"predloga":n<5?"predlogi":"predlogov"}, najmirnejši najprej 👇`:"";
@@ -488,6 +489,9 @@ function upd(){
 addEventListener("scroll",()=>{if(!tick){tick=true;requestAnimationFrame(upd)}},{passive:true});
 fab.addEventListener("click",()=>{show();acc=0;setOpen(true);(getComputedStyle(tog).display!="none"?tog:bar.querySelector("input,button")).focus({preventScroll:true})});
 bar.addEventListener("focusin",show);
+document.getElementById("best").addEventListener("click",e=>{const a=e.target.closest('a[href="#programi"]'),bt=e.target.closest(".bt");if(!a&&!bt)return;
+ if(a)e.preventDefault();
+ setTimeout(()=>{lock=0;hide();if(a){const t=document.getElementById("programi");scrollTo({top:t.getBoundingClientRect().top+scrollY-10,behavior:"smooth"});history.replaceState(null,"","#programi")}},0)});
 }
 </script>
 </body>
