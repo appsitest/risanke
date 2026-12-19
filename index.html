@@ -227,6 +227,7 @@ footer .wrap{border-top:2px dashed currentColor;padding-top:16px}
     <h2>📚 Od kod so podatki</h2>
     <ul>
       <li><b>Merila za ocenjevanje</b> so iz slovenskih virov: smernic NIJZ in izjav strokovnjakov za RTV SLO (povezave spodaj).</li>
+      <li><b>Alani</b> (<a href="https://www.alaniroots.com/risanke">alaniroots.com</a>), slovenska platforma mirnih, nizkostimulativnih risank: kjer ima Alani o risanki svojo stran ali jo omenja v katalogu, je povezava pod »📚 Viri«. Ocene na tej strani niso prevzete od Alani.</li>
       <li><b>Izbor risank in opisi</b> so uredniški, ne povzeti po enem viru. Opisi, leta in ponudba niso preverjeni vsak posebej.</li>
       <li><b>Ocene dražljajev</b> (in s tem mirnost in »pred spanjem«) so uredniška presoja po sedmih merilih, ne meritve ali strokovna ocena.</li>
       <li><b>Pri vsaki risanki</b> pod »📚 Viri« so povezave za preverjanje: Wikipedija za opis, Common Sense Media za vsebino in starost, JustWatch za trenutno ponudbo v Sloveniji.</li>
@@ -309,7 +310,8 @@ const jw=d=>"https://www.justwatch.com/si/iskanje?q="+encodeURIComponent(d.sl?d.
 const ORIG={v1:"prvi izbor",v2:"razširjen izbor, december 2026",v3:"razširjen izbor, december 2026"};
 function srcs(d){
  const wq=encodeURIComponent(d.q);
- const L=[["📖","Opis, leto, studio",d.sl?"Wikipedija (slo)":"Wikipedija",`https://${d.sl?"sl":"en"}.wikipedia.org/w/index.php?search=${wq}`]];
+ const L=d.alani?[["🌿","Alani (alaniroots.com)",d.alani.l,d.alani.u]]:[];
+ L.push(["📖","Opis, leto, studio",d.sl?"Wikipedija (slo)":"Wikipedija",`https://${d.sl?"sl":"en"}.wikipedia.org/w/index.php?search=${wq}`]);
  if(!d.sl)L.push(["👪","Vsebina in starost","Common Sense Media","https://www.commonsensemedia.org/search/"+encodeURIComponent(bare(d))]);
  L.push(["📺","Kje gledati v Sloveniji","JustWatch",jw(d)]);
  return `<details class="src"><summary>📚 Viri</summary><ul>${L.map(([e,k,n,u])=>`<li>${e} ${k}: <a href="${esc(u)}">${n} ↗</a></li>`).join("")}<li>🔬 Ocena dražljajev in »pred spanjem«: uredniška presoja po <a href="#kako">merilih spodaj</a>, ne strokovna ocena</li><li>✍️ Izvor vnosa: ${ORIG[d.src]||"—"}; podatki niso preverjeni vsak posebej</li></ul></details>`;
