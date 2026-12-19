@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="sl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kaj naj gleda otrok</title>
+<meta name="claude:search" content="Vodič za starše po risankah za otroke v Sloveniji, novih in klasičnih. Starš poišče risanko ali izbere starost, platformo in obdobje, aplikacija pa pokaže oceno mirnosti, na kaj biti pozoren in kje gledati (RTV 365, YouTube, OTO, VOYO, Disney+, radio) z oznako, ali je plačljivo. Umirjen kremast videz z zelenimi poudarki in serifnimi naslovi.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fbf6ec,#1a1c16);--ink:light-dark(#2f3522,#ecebdf);--mute:light-dark(#6c6f5c,#a9ab98);--card:light-dark(#fffdf8,#23261d);--line:light-dark(#e9dfc9,#353a2b);--sage:light-dark(#c9cd9d,#4b5536);--deep:light-dark(#56663a,#b8c58e);--rust:light-dark(#a5532a,#e8a27a);--soft:light-dark(#f3ecdc,#2b2f23)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Fraunces,Georgia,serif;font-weight:500;line-height:1.05;margin:0}
+a{color:var(--deep)}
+.wrap{max-width:1180px;margin:0 auto;padding:0 18px}
+.scroll{overflow-x:auto}
+button,input{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--deep);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+header{padding:28px 0 18px;text-align:center}
+header svg{width:120px;height:auto;display:block;margin:0 auto 10px}
+header h1{font-size:clamp(34px,7vw,52px)}
+header p{margin:8px auto 0;max-width:52ch;color:var(--mute)}
+.srch{margin:18px auto 0;max-width:560px;position:relative}
+.srch input{width:100%;font-size:16px;padding:14px 18px 14px 46px;border-radius:999px;border:1.5px solid var(--line);background:var(--card);min-height:48px}
+.srch svg{position:absolute;left:16px;top:50%;transform:translateY(-50%);width:20px;margin:0}
+.note{margin:14px auto 0;max-width:640px;font-size:14px;color:var(--mute);background:var(--soft);border-radius:14px;padding:10px 14px;text-align:left}
+</style>
+<header class="wrap">
+  <svg viewBox="0 0 140 90" aria-hidden="true"><path d="M20 84h100" stroke="#a5532a" stroke-width="3" stroke-linecap="round"/><rect x="34" y="18" width="72" height="54" rx="12" fill="#c9cd9d" stroke="#56663a" stroke-width="3"/><rect x="43" y="26" width="54" height="38" rx="7" fill="#fbf6ec" stroke="#56663a" stroke-width="2"/><path d="M50 56q10-16 20-6t20-8" stroke="#56663a" stroke-width="2.5" fill="none" stroke-linecap="round"/><circle cx="84" cy="36" r="4" fill="#e8b04a"/><path d="M58 18l-8-12M82 18l8-12" stroke="#56663a" stroke-width="3" stroke-linecap="round"/><path d="M112 70c0-14 6-22 14-26-2 10-6 18-14 26zM112 70c-2-10-8-15-14-16 2 8 7 13 14 16z" fill="#8a9a5b"/><path d="M46 72l-4 12M94 72l4 12" stroke="#56663a" stroke-width="3" stroke-linecap="round"/></svg>
+  <h1>Kaj naj gleda otrok?</h1>
+  <p>Mirne in kakovostne risanke — nove in tiste, ob katerih smo odraščali — z oceno po merilih in podatkom, kje jih gledati ter ali je treba plačati.</p>
+  <div class="srch"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg><input id="q" type="search" placeholder="Preveri risanko, npr. Pingu" aria-label="Išči risanko" autocomplete="off"></div>
+  <div class="note"><b>Pošteno:</b> uradnega seznama risank, ki bi jih »odobrili psihologi«, v Sloveniji ni. Ocene so uredniška presoja po merilih slovenskih strokovnjakov (NIJZ, razvojna psihologija, pediatri), opisanih na dnu strani.</div>
+</header>
+
+<style>
+.ctl{position:sticky;top:0;z-index:5;background:var(--bg);border-block:1px solid var(--line);padding:10px 0}
+.row{display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center}
+.age{display:flex;align-items:center;gap:10px;flex:1 1 260px}
+.age label{font-weight:600;white-space:nowrap}
+.age input{flex:1;accent-color:var(--deep);height:44px}
+.age output{font:600 20px Fraunces,serif;min-width:4.6em}
+.chips{display:flex;gap:8px;flex-wrap:nowrap;padding:2px 0}
+.chip{flex:none;border:1.5px solid var(--line);background:var(--card);border-radius:999px;padding:8px 14px;min-height:44px;font-weight:600;font-size:15px;cursor:pointer}
+.chip[aria-pressed=true]{background:var(--sage);border-color:var(--deep)}
+.tg{display:flex;align-items:center;gap:8px;font-weight:600;font-size:15px;min-height:44px;cursor:pointer}
+.tg input{width:22px;height:22px;accent-color:var(--deep)}
+</style>
+<section class="ctl" aria-label="Filtri">
+  <div class="wrap">
+    <div class="row">
+      <div class="age"><label for="age">Starost</label><input id="age" type="range" min="0" max="10" step="1" value="4"><output id="ageOut">4 leta</output></div>
+      <label class="tg"><input id="calm" type="checkbox"> Pred spanjem</label>
+      <label class="tg"><input id="free" type="checkbox"> Samo brezplačno</label>
+    </div>
+    <div class="chips scroll" id="era" role="group" aria-label="Obdobje" style="margin-top:6px"></div>
+    <div class="chips scroll" id="plats" role="group" aria-label="Platforme" style="margin-top:6px"></div>
+  </div>
+</section>
+
+<style>
+main{padding:18px 0 30px}
+.banner{background:var(--rust);color:#fff;border-radius:16px;padding:12px 16px;margin-bottom:14px;font-weight:600}
+.upd{font-size:13px;color:var(--mute);margin:0 0 4px}
+.rev{background:var(--soft);border-radius:18px;padding:16px 18px;margin-top:18px}
+.rev h2{font-size:22px;margin-bottom:6px}
+.rev ul{margin:6px 0 0;padding-left:20px;font-size:15px}
+.cnt{color:var(--mute);font-weight:600;margin:0 0 12px;font-size:15px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,320px),1fr));gap:14px}
+.c{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:16px 18px;display:flex;flex-direction:column;gap:8px}
+.top{display:flex;justify-content:space-between;gap:10px;align-items:flex-start}
+.c h3{font-size:23px}
+.o{color:var(--mute);font-size:14px;margin-top:2px}
+.calm{flex:none;text-align:right;font-size:12px;color:var(--mute)}
+.dots{display:flex;gap:3px;justify-content:flex-end;margin-bottom:2px}
+.dots i{width:10px;height:10px;border-radius:50%;background:var(--line)}
+.dots i.f{background:var(--deep)}
+.tags{display:flex;flex-wrap:wrap;gap:6px}
+.t{font-size:13px;font-weight:600;border-radius:8px;padding:3px 8px;background:var(--soft)}
+.t.k{background:var(--sage)}
+.t.hi{background:var(--rust);color:#fff}
+.dots.lo i.f{background:var(--rust)}
+.c p{margin:0;font-size:15px}
+.warn{color:var(--rust);font-weight:600}
+.det{border-top:1px dashed var(--line);padding-top:6px}
+.det>summary{cursor:pointer;font-weight:600;font-size:15px;min-height:40px;display:flex;align-items:center;color:var(--deep)}
+.dim{background:var(--soft);border-radius:12px;margin-top:6px;padding:0 10px}
+.dim summary{display:grid;grid-template-columns:minmax(0,1fr) auto 28px;gap:8px;align-items:center;min-height:44px;cursor:pointer;list-style:none;font-size:14px}
+.dim summary::-webkit-details-marker{display:none}
+.dim p{font-size:13px;color:var(--mute);padding-bottom:10px}
+.seg{display:flex;gap:3px}.seg i{width:16px;height:8px;border-radius:4px;background:var(--line)}
+.seg i.l1,.seg i.l2{background:var(--deep)}.seg i.l3{background:#c9a33b}.seg i.l4,.seg i.l5{background:var(--rust)}
+.num{width:28px;height:28px;border-radius:50%;display:grid;place-items:center;background:var(--sage);font-size:14px}.num.hi{background:var(--rust);color:#fff}
+.meter{display:grid;grid-template-columns:auto 1fr;gap:2px 10px;font-size:13px;color:var(--mute)}
+.meter b{font-weight:600;color:var(--ink)}
+.where{display:flex;flex-direction:column;gap:6px;margin-top:auto;padding-top:8px;border-top:1px dashed var(--line)}
+.w{display:flex;justify-content:space-between;gap:10px;align-items:center;text-decoration:none;color:var(--ink);font-weight:600;font-size:15px;min-height:36px}
+.w span:first-child::before{content:"";display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:8px;background:var(--pc)}
+.pr{font-size:13px;font-weight:700;padding:3px 9px;border-radius:999px;white-space:nowrap}
+.pr.f{background:var(--sage);color:var(--ink)}
+.pr.p{background:var(--rust);color:#fff}
+.chk{font-size:13px;color:var(--mute)}
+.empty{padding:30px;text-align:center;border:1.5px dashed var(--line);border-radius:20px;color:var(--mute);font-weight:600}
+</style>
+<main class="wrap">
+  <div id="banner"></div>
+  <p class="upd" id="upd"></p>
+  <p class="cnt" id="cnt">Nalagam risanke …</p>
+  <div class="grid" id="list"></div>
+  <section class="rev" id="rev" hidden><h2>Novo najdeno, čaka na oceno</h2><p style="margin:0;font-size:14px;color:var(--mute)">Te risanke je dnevna posodobitev našla na slovenskih platformah, a še nimajo ocene dražljajev. Povej v klepetu, katere naj ocenim in dodam.</p><ul id="revl"></ul></section>
+</main>
+
+<style>
+.prices{background:var(--soft);padding:30px 0}
+.prices h2,.crit h2{font-size:clamp(26px,4vw,36px);margin-bottom:14px}
+.pl{display:grid;gap:8px;max-width:760px}
+.plr{display:grid;grid-template-columns:minmax(0,11em) 1fr;gap:12px;align-items:center;font-size:15px}
+.plr b{font-weight:600}
+.small{font-size:13px;color:var(--mute);margin-top:10px;max-width:70ch}
+</style>
+<section class="prices">
+  <div class="wrap">
+    <h2>Kaj je brezplačno in kaj ne</h2>
+    <div class="pl" id="plist"></div>
+    <p class="small">Cene so mesečne, z DDV, preverjene decembra 2026 in se lahko spremenijo. OTO je del TV paketa pri operaterju, zato je cena odvisna od paketa. YouTube je brezplačen z oglasi; za otroke priporočamo aplikacijo YouTube Kids, kjer lahko blokiraš kanale.</p>
+  </div>
+</section>
+
+<style>
+.crit{background:var(--deep);color:var(--bg);padding:34px 0}
+.cg{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:14px}
+.cr{background:var(--bg);color:var(--ink);border-radius:18px;padding:16px}
+.cr b{display:block;font:500 21px Fraunces,serif;margin-bottom:6px}
+.cr a{font-weight:600}
+.dl{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:10px;margin-top:18px}
+.dl div{background:var(--bg);color:var(--ink);border-radius:14px;padding:12px 14px;font-size:14px}
+.dl b{display:block;font-weight:700;margin-bottom:2px}
+.legend{margin-top:18px;max-width:760px;font-size:15px}
+footer{padding:20px 0 40px;color:var(--mute);font-size:14px}
+</style>
+<section class="crit">
+  <div class="wrap">
+    <h2>Kako ocenjujemo</h2>
+    <div class="cg">
+      <div class="cr"><b>Do 2. leta brez zaslona</b>Po prvih slovenskih priporočilih (NIJZ in pediatri) otrok do dopolnjenega 2. leta ne gleda zaslonov, tudi risank ne. Za to starost aplikacija pokaže le zvočne vsebine. <a href="https://nijz.si/wp-content/uploads/2022/11/uporaba_zaslonov_smernice_za_splet_150_vecje_ilustracije.pdf">Smernice NIJZ</a></div>
+      <div class="cr"><b>Počasi in ponavljajoče</b>Dr. Ljubica Marjanovič Umek: najmlajšim ustrezajo počasno dogajanje, ponavljanje in rutinski vzorci; za šolarje okvirno ura na dan, s starši zraven. <a href="https://www.rtvslo.si/stevilke/stevilkepodrobno-neak/ljubica-marjanovic-umek-aktivni-ogled-risank-ima-koristi/439340">RTV SLO</a></div>
+      <div class="cr"><b>Manj dražljajev</b>Razvojni psihologi opozarjajo, da počasno dogajanje in ponavljanje podpirata razvoj, hitre menjave prizorov in glasni dražljaji pa otroka pretirano vzburijo. Zato je stimulacija pri oceni najmočnejši dejavnik.</div>
+      <div class="cr"><b>Brez nasilja, kot ritual</b>Pediatrinja Anja Radšel: vsebina primerna starosti, brez nasilja, omejen čas, gledanje kot predvidljiv družinski ritual. <a href="https://www.rtvslo.si/n/696620">RTV SLO</a></div>
+    </div>
+    <div class="dl" id="dl"></div>
+    <p class="legend"><b>Mirnost</b> (5 pik) se izračuna iz povprečja sedmih dražljajev spodaj, vsak od 1 (mirno) do 5 (zelo intenzivno). Več dražljajev = manj pik. Rdeče pike pomenijo, da je risanka bolj za dopoldne kot za večer — in za kratek čas. Klasike brez besed (Krtek, Pat in Mat, Ovčka Shaun) so tu prednost: jezik ni ovira, otrok sledi sliki.</p>
+  </div>
+</section>
+<footer class="wrap">Ocene so uredniška presoja, ne strokovno mnenje. Ponudba in cene se preverjajo vsak dan — pri vsaki risanki je povezava »preveri ponudbo«.</footer>
+
+<script>
+{
+fetch("data.json").then(r=>r.json()).then(J=>{
+const P=J.platforms;
+const PL=J.priceNotes;
+const ERA=[["all","Vse"],["old","Klasike"],["new","Novejše"]];
+const LANG={slo:"slovensko",brez:"brez besed",sinh:"sinhronizirano",tuje:"tuj jezik",preveri:"jezik: preveri"};
+
+const yt=s=>"https://www.youtube.com/results?search_query="+encodeURIComponent(s);
+const D=J.cartoons;
+const DIM=[
+ ["Zvočni učinki","Bumi, piski, sirene, eksplozije in drugi nenadni zvoki. 1 = redki in mehki, 5 = skoraj neprekinjeni."],
+ ["Glasba in hrup v ozadju","Ali glasba teče ves čas in kako glasna je pod govorom. 1 = tišina ali mirna glasba, 5 = stalna glasna podlaga."],
+ ["Količina govora","Koliko besed na minuto mora otrok predelati. 1 = brez besed, 5 = neprekinjeno govorjenje ali kričanje v ekran."],
+ ["Vizualna nasičenost","Količina barv, predmetov in gibanja hkrati v kadru. 1 = preprosto, mehke barve, 5 = polno, neonsko."],
+ ["Kontrasti in bliskanje","Ostri prehodi svetlo-temno, utripanje, svetlobni učinki. 1 = mehko, 5 = pogosti bliski."],
+ ["Dinamičnost animacije","Hitrost rezov in gibanja kamere. 1 = dolgi mirni kadri, 5 = rez vsakih nekaj sekund, nenehna akcija."],
+ ["Napetost in nasilje","Strašni liki, spopadi, nevarnost. 1 = brez, 5 = pogosti spopadi ali strah."]];
+D.forEach((d,i)=>{d.id=i;const v=d.r.filter(x=>x>0),av=v.reduce((a,b)=>a+b,0)/v.length;d.m=Math.min(5,Math.max(1,Math.round(5.6-(av-1)*1.4)));d.calm=d.m>=4&&d.r[5]<=2});
+const $=i=>document.getElementById(i);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const norm=s=>s.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"");
+const on=new Set(Object.keys(P));let era="all";
+let st={};try{st=JSON.parse(localStorage.getItem("risanke2")||"{}")}catch(e){}
+if(st.age!=null)$("age").value=st.age;$("calm").checked=!!st.calm;$("free").checked=!!st.free;
+if(Array.isArray(st.off))st.off.forEach(k=>on.delete(k));if(st.era)era=st.era;
+$("era").innerHTML=ERA.map(([k,n])=>`<button class="chip" data-e="${k}" aria-pressed="${era==k}">${n}</button>`).join("");
+$("plats").innerHTML=Object.entries(P).map(([k,v])=>`<button class="chip" data-k="${k}" aria-pressed="${on.has(k)}">${esc(v.n)}</button>`).join("");
+$("dl").innerHTML=DIM.map(([n,x])=>`<div><b>${n}</b>${x}</div>`).join("");
+$("plist").innerHTML=PL.map(([k,t])=>`<div class="plr"><b><span class="pr ${P[k].free?"f":"p"}">${esc(P[k].pr)}</span> ${esc(P[k].n)}</b><span>${esc(t)}</span></div>`).join("");
+const yrs=n=>n==0?"do 1 leta":n==1?"1 leto":n==2?"2 leti":n<5?n+" leta":n+" let";
+const link=(d,k)=>k=="yt"?(d.u||yt(d.ytq||d.t)):P[k].u;
+function rows(){
+ const age=+$("age").value,calm=$("calm").checked,free=$("free").checked,q=norm($("q").value.trim());
+ return D.filter(d=>{
+  if(q)return norm(d.t+" "+d.o).includes(q);
+  if(age<2&&!d.audio)return false;
+  if(age<d.a[0]||age>d.a[1])return false;
+  if(calm&&!d.calm)return false;
+  if(era=="old"&&!d.old)return false;
+  if(era=="new"&&d.old)return false;
+  return d.p.some(k=>on.has(k)&&(!free||P[k].free));
+ }).sort((x,y)=>y.m-x.m||(y.old|0)-(x.old|0));
+}
+function card(d){
+ return `<article class="c">
+ <div class="top"><div><h3>${esc(d.t)}</h3>${d.o?`<div class="o">${esc(d.o)}</div>`:""}</div>
+ <div class="calm"><div class="dots${d.m<=2?" lo":""}" aria-label="Mirnost ${d.m} od 5">${[1,2,3,4,5].map(i=>`<i class="${i<=d.m?"f":""}"></i>`).join("")}</div>mirnost</div></div>
+ <div class="tags"><span class="t">${d.a[0]}–${d.a[1]} let</span>${d.old?'<span class="t k">klasika</span>':""}${d.m<=2?'<span class="t hi">visoko stimulativno</span>':""}<span class="t">${LANG[d.lang]}</span>${d.audio?'<span class="t">brez zaslona</span>':""}</div>
+ <p>${esc(d.y)}</p>
+ <details class="det"><summary>Podrobna ocena dražljajev</summary>${DIM.map(([n,x],i)=>{const v=d.r[i];return `<details class="dim"><summary><span class="dn">${n}</span><span class="seg">${[1,2,3,4,5].map(k=>`<i class="${v&&k<=v?"l"+v:""}"></i>`).join("")}</span><b class="num${v>=4?" hi":""}">${v||"–"}</b></summary><p>${v?x:"Zvočna vsebina — slike ni."}</p></details>`}).join("")}</details>
+ ${d.w?`<p class="warn">Bodi pozoren: ${esc(d.w)}</p>`:""}
+ <div class="where">${d.p.map(k=>`<a class="w" style="--pc:${P[k].c}" href="${esc(link(d,k))}"><span>${esc(P[k].n)}</span><span class="pr ${P[k].free?"f":"p"}">${esc(P[k].pr)}</span></a>`).join("")}
+ <a class="chk" href="https://www.justwatch.com/si/iskanje?q=${encodeURIComponent(d.o&&!/[,]/.test(d.o)?d.o:d.t)}">preveri trenutno ponudbo</a></div>
+ </article>`;
+}
+function draw(){
+ const age=+$("age").value,q=$("q").value.trim();
+ $("ageOut").textContent=yrs(age);
+ $("banner").innerHTML=!q&&age<2?`<div class="banner">Do 2. leta slovenska priporočila svetujejo brez zaslonov — tudi brez risank. Spodaj so samo zvočne vsebine.</div>`:"";
+ const r=rows(),n=r.length;
+ $("cnt").textContent=n?(q?`Iskanje »${q}«: `:"")+`${n} ${n==1?"predlog":n==2?"predloga":n<5?"predlogi":"predlogov"}, najmirnejši najprej`:"";
+ $("list").innerHTML=n?r.map(card).join(""):`<div class="empty">${q?"Te risanke še ni v izboru. Preveri jo na <a href=\"https://www.justwatch.com/si/iskanje?q="+encodeURIComponent(q)+"\">JustWatch</a>.":"Ni zadetkov — odstrani kak filter. (Ali pa pojdite ven. Tudi to je odobreno.)"}</div>`;
+ try{localStorage.setItem("risanke2",JSON.stringify({age,calm:$("calm").checked,free:$("free").checked,era,off:Object.keys(P).filter(k=>!on.has(k))}))}catch(e){}
+}
+$("plats").addEventListener("click",e=>{const b=e.target.closest(".chip");if(!b)return;const k=b.dataset.k;on.has(k)?on.delete(k):on.add(k);b.setAttribute("aria-pressed",on.has(k));draw()});
+$("era").addEventListener("click",e=>{const b=e.target.closest(".chip");if(!b)return;era=b.dataset.e;document.querySelectorAll("#era .chip").forEach(c=>c.setAttribute("aria-pressed",c.dataset.e==era));draw()});
+["age","calm","free","q"].forEach(i=>$(i).addEventListener("input",draw));
+addEventListener("claude:export",e=>e.detail.setRows("#list",rows().map(d=>({"Risanka":d.t,"Starost":d.a[0]+"–"+d.a[1],"Mirnost":d.m+"/5",...Object.fromEntries(DIM.map(([n],i)=>[n,d.r[i]||"–"])),"Kje":d.p.map(k=>P[k].n+" ("+P[k].pr+")").join(", "),"Zakaj":d.y,"Bodi pozoren":d.w||""}))));
+draw();
+renderMeta(J);
+}).catch(()=>{document.getElementById("cnt").textContent="Podatkov ni bilo mogoče naložiti — osveži stran."});
+function renderMeta(J){
+ const e=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+ document.getElementById("upd").textContent="Zadnja posodobitev: "+J.updated.split("-").reverse().join(". ")+" · "+(J.changes[0]||"");
+ const r=J.review||[],el=document.getElementById("rev");
+ if(!r.length){el.hidden=true;return}
+ el.hidden=false;
+ document.getElementById("revl").innerHTML=r.map(x=>"<li><b>"+e(x.t)+"</b>"+(x.o?" ("+e(x.o)+")":"")+" — "+e(x.kje||"")+". "+e(x.zakaj||"")+"</li>").join("");
+}
+
+}
+</script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body>
+</html>

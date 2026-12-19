@@ -1,0 +1,756 @@
+{
+ "updated": "2026-12-19",
+ "changes": [
+  "Prva različica: 28 risank, ocene po sedmih dražljajih."
+ ],
+ "platforms": {
+  "rtv": {
+   "n": "RTV 365 / TV SLO",
+   "c": "#c8102e",
+   "free": 1,
+   "pr": "brezplačno",
+   "u": "https://365.rtvslo.si/"
+  },
+  "radio": {
+   "n": "Radio SLO / podkast",
+   "c": "#6a3fb5",
+   "free": 1,
+   "pr": "brezplačno",
+   "u": "https://www.rtvslo.si/radio/podkasti/lahko-noc-otroci/54"
+  },
+  "yt": {
+   "n": "YouTube",
+   "c": "#e62117",
+   "free": 1,
+   "pr": "brezplačno, z oglasi",
+   "u": "https://www.youtube.com/"
+  },
+  "zkp": {
+   "n": "ZKP RTV (najem)",
+   "c": "#8c2b2b",
+   "free": 0,
+   "pr": "plačljiv najem",
+   "u": "https://zkp.rtvslo.si/"
+  },
+  "oto": {
+   "n": "Kanal OTO",
+   "c": "#e07b00",
+   "free": 0,
+   "pr": "v TV paketu",
+   "u": "https://www.24ur.com/"
+  },
+  "voyo": {
+   "n": "VOYO",
+   "c": "#333",
+   "free": 0,
+   "pr": "7,99 €/mes.",
+   "u": "https://voyo.si/"
+  },
+  "disney": {
+   "n": "Disney+",
+   "c": "#113ccf",
+   "free": 0,
+   "pr": "od 6 €/mes.",
+   "u": "https://www.disneyplus.com/"
+  }
+ },
+ "priceNotes": [
+  [
+   "rtv",
+   "Brez dodatne naročnine; nekatere vsebine le v Sloveniji."
+  ],
+  [
+   "radio",
+   "Lahko noč, otroci! vsak večer ob 19.45 in kot podkast."
+  ],
+  [
+   "yt",
+   "Uradni kanali; brez naročnine, a z oglasi."
+  ],
+  [
+   "zkp",
+   "Slovenski filmi na zahtevo, plačljiv najem posameznega filma."
+  ],
+  [
+   "oto",
+   "Kanal Pro Plus, del paketa pri TV operaterju."
+  ],
+  [
+   "voyo",
+   "7,99 €/mesec ali 79,90 €/leto; lahko je že v tvojem TV paketu."
+  ],
+  [
+   "disney",
+   "Od 6 €/mesec (paket z oglasi)."
+  ]
+ ],
+ "cartoons": [
+  {
+   "t": "Lahko noč, otroci!",
+   "o": "pravljice Radia Slovenija",
+   "old": 1,
+   "a": [
+    0,
+    10
+   ],
+   "p": [
+    "radio"
+   ],
+   "r": [
+    1,
+    1,
+    3,
+    0,
+    0,
+    0,
+    1
+   ],
+   "lang": "slo",
+   "audio": 1,
+   "y": "Ena najstarejših oddaj otroškega programa. Brez zaslona — idealen večerni ritual, tudi za najmlajše."
+  },
+  {
+   "t": "Zverinice",
+   "o": "igrano-poučne zgodbe o živalih",
+   "a": [
+    4,
+    10
+   ],
+   "p": [
+    "radio"
+   ],
+   "r": [
+    2,
+    2,
+    4,
+    0,
+    0,
+    0,
+    1
+   ],
+   "lang": "slo",
+   "audio": 1,
+   "y": "Podkast o manj znanih živalih. Tudi v aplikaciji RTV Živ žav."
+  },
+  {
+   "t": "Zvezdica Zaspanka",
+   "o": "Jože Pengov, 1965",
+   "yr": 1965,
+   "old": 1,
+   "a": [
+    3,
+    8
+   ],
+   "p": [
+    "zkp"
+   ],
+   "r": [
+    1,
+    2,
+    3,
+    2,
+    1,
+    1,
+    1
+   ],
+   "lang": "slo",
+   "y": "Prvi slovenski celovečerni lutkovni film, po radijski igri Franeta Milčinskega Ježka. Nežna pravljica o odgovornosti.",
+   "w": "Traja 55 minut — za malčke razdeli na dva večera."
+  },
+  {
+   "t": "Mali krt",
+   "o": "Krtek, Zdeněk Miler",
+   "yr": 1957,
+   "old": 1,
+   "a": [
+    2,
+    6
+   ],
+   "p": [
+    "yt"
+   ],
+   "ytq": "Krtek",
+   "r": [
+    2,
+    2,
+    1,
+    2,
+    1,
+    2,
+    1
+   ],
+   "lang": "brez",
+   "y": "Brez dialoga, krt pomaga živalim in raziskuje svet. Kratke epizode, mehka glasba.",
+   "w": "Na YouTubu je veliko neuradnih nalaganj — gledaj skupaj in preskoči oglase."
+  },
+  {
+   "t": "Pingu",
+   "o": "švicarska plastelinska serija",
+   "yr": 1990,
+   "old": 1,
+   "a": [
+    2,
+    6
+   ],
+   "p": [
+    "yt"
+   ],
+   "u": "https://www.youtube.com/pingu",
+   "r": [
+    3,
+    2,
+    2,
+    2,
+    2,
+    2,
+    1
+   ],
+   "lang": "brez",
+   "y": "Izmišljen »pingvinski« jezik, zato razume vsak otrok. Družina, igra, prepiri in sprave.",
+   "w": "Pingu včasih trmari in kriči — dober povod za pogovor o čustvih."
+  },
+  {
+   "t": "Pat in Mat",
+   "o": "Pat a Mat, Lubomír Beneš",
+   "yr": 1976,
+   "old": 1,
+   "a": [
+    4,
+    10
+   ],
+   "p": [
+    "yt"
+   ],
+   "u": "https://www.youtube.com/@patamat_cz",
+   "r": [
+    3,
+    2,
+    1,
+    2,
+    1,
+    2,
+    1
+   ],
+   "lang": "brez",
+   "y": "Dva nerodna mojstra in vztrajnost: vsak problem rešita, le ne tako, kot bi pričakoval. Brez besed, uradni kanal.",
+   "w": "Slapstick z orodjem in elektriko — povej, da tega doma ne posnemamo."
+  },
+  {
+   "t": "Bolek in Lolek",
+   "o": "Studio Filmów Rysunkowych, 1962–86",
+   "yr": 1962,
+   "old": 1,
+   "a": [
+    5,
+    10
+   ],
+   "p": [
+    "yt"
+   ],
+   "ytq": "Bolek i Lolek Studio Filmów Rysunkowych",
+   "r": [
+    3,
+    3,
+    2,
+    3,
+    2,
+    3,
+    2
+   ],
+   "lang": "tuje",
+   "y": "Brata, ki se igrata po knjigah in filmih. Studio je celotno zbirko brezplačno objavil na YouTubu.",
+   "w": "Starejše serije so brez besed, novejše v poljščini; v seriji Divji zahod so pištole."
+  },
+  {
+   "t": "Ovčka Shaun",
+   "o": "Shaun the Sheep, Aardman",
+   "yr": 2007,
+   "old": 1,
+   "a": [
+    4,
+    10
+   ],
+   "p": [
+    "yt"
+   ],
+   "ytq": "Shaun the Sheep & Friends official",
+   "r": [
+    3,
+    3,
+    1,
+    2,
+    2,
+    3,
+    1
+   ],
+   "lang": "brez",
+   "y": "Plastelinska komedija brez dialoga na kmetiji. Uradni kanal ima cele epizode."
+  },
+  {
+   "t": "Barbapapa",
+   "o": "klasika iz 1974",
+   "yr": 1974,
+   "old": 1,
+   "a": [
+    2,
+    5
+   ],
+   "p": [
+    "oto",
+    "yt"
+   ],
+   "ytq": "Barbapapa official",
+   "r": [
+    1,
+    2,
+    3,
+    3,
+    2,
+    1,
+    1
+   ],
+   "lang": "sinh",
+   "y": "Počasna, ponavljajoča klasika o družini, ki se spreminja v karkoli. Na OTO sinhronizirano, na YouTubu uradno v angleščini."
+  },
+  {
+   "t": "Čebelica Maja",
+   "o": "Maya the Bee",
+   "old": 1,
+   "a": [
+    3,
+    7
+   ],
+   "p": [
+    "voyo"
+   ],
+   "r": [
+    2,
+    3,
+    3,
+    3,
+    2,
+    2,
+    2
+   ],
+   "lang": "sinh",
+   "y": "Prijateljstvo, narava in naravni cikli. Sinhronizirano.",
+   "w": "Občasno nevarnosti (pajki, ose) — za občutljive malčke gledaj zraven."
+  },
+  {
+   "t": "Smrkci",
+   "o": "The Smurfs",
+   "old": 1,
+   "a": [
+    4,
+    8
+   ],
+   "p": [
+    "oto"
+   ],
+   "r": [
+    3,
+    3,
+    3,
+    3,
+    2,
+    3,
+    2
+   ],
+   "lang": "sinh",
+   "y": "Skupnost in sodelovanje, vsak ima svojo vlogo.",
+   "w": "Gargamel zna prestrašiti mlajše."
+  },
+  {
+   "t": "Koyaa",
+   "o": "Kolja Saksida, slovenska animacija",
+   "yr": 2017,
+   "a": [
+    3,
+    8
+   ],
+   "p": [
+    "rtv"
+   ],
+   "r": [
+    2,
+    2,
+    1,
+    2,
+    1,
+    2,
+    1
+   ],
+   "lang": "brez",
+   "y": "Epizode po 2 minuti 45 sekund, brez besed: nagajivi predmeti in mirno reševanje težav. Priporočeno od 3. leta."
+  },
+  {
+   "t": "Egon in Ajda",
+   "o": "veveriček in medvedka",
+   "a": [
+    3,
+    6
+   ],
+   "p": [
+    "rtv"
+   ],
+   "r": [
+    1,
+    2,
+    3,
+    2,
+    1,
+    1,
+    1
+   ],
+   "lang": "sinh",
+   "y": "Odraščata kot brat in sestra v kostanjevem drevesu; narava, letni časi, sorojenski odnos."
+  },
+  {
+   "t": "Tjaša Maša",
+   "o": "risanka na RTV Slovenija",
+   "a": [
+    4,
+    8
+   ],
+   "p": [
+    "rtv"
+   ],
+   "r": [
+    2,
+    2,
+    4,
+    3,
+    2,
+    2,
+    1
+   ],
+   "lang": "sinh",
+   "y": "Domišljija in igra s pravljicami — npr. kaj, če princesa ne potrebuje rešitve."
+  },
+  {
+   "t": "Živ žav",
+   "o": "nedeljski otroški program",
+   "old": 1,
+   "a": [
+    3,
+    10
+   ],
+   "p": [
+    "rtv"
+   ],
+   "r": [
+    2,
+    3,
+    4,
+    3,
+    2,
+    3,
+    1
+   ],
+   "lang": "slo",
+   "y": "Uredniško izbran blok na TV SLO 1, z nasveti za starše v seriji Digitalno pametni."
+  },
+  {
+   "t": "Lov na medveda",
+   "o": "We're Going on a Bear Hunt",
+   "a": [
+    3,
+    7
+   ],
+   "p": [
+    "rtv"
+   ],
+   "r": [
+    2,
+    2,
+    3,
+    2,
+    2,
+    2,
+    2
+   ],
+   "lang": "sinh",
+   "y": "Film po znani slikanici; pet otrok na pustolovščini.",
+   "w": "Srečanje z medvedom v votlini je za najmlajše napeto."
+  },
+  {
+   "t": "Zverinice iz gozda Hokipoki",
+   "o": "norveški lutkovni film",
+   "a": [
+    3,
+    7
+   ],
+   "p": [
+    "rtv"
+   ],
+   "r": [
+    2,
+    2,
+    3,
+    2,
+    1,
+    1,
+    2
+   ],
+   "lang": "slo",
+   "y": "Prijateljstvo in pravila v gozdu, s pripovedjo v slovenščini. Na sporedu občasno.",
+   "w": "Lisjak Zmikavt je plenilec — rahla napetost."
+  },
+  {
+   "t": "Wissper – šepetalka živalim",
+   "o": "Wissper",
+   "a": [
+    3,
+    6
+   ],
+   "p": [
+    "voyo"
+   ],
+   "r": [
+    1,
+    2,
+    3,
+    2,
+    1,
+    1,
+    1
+   ],
+   "lang": "sinh",
+   "y": "Deklica, ki govori z živalmi in jim pomaga — empatija, umirjen ton."
+  },
+  {
+   "t": "Tri mucke",
+   "o": "Kid-E-Cats",
+   "a": [
+    2,
+    5
+   ],
+   "p": [
+    "oto"
+   ],
+   "r": [
+    3,
+    4,
+    4,
+    4,
+    3,
+    3,
+    1
+   ],
+   "lang": "sinh",
+   "y": "Kratke zgodbe o vsakdanjih situacijah in sodelovanju med sorojenci.",
+   "w": "Svetle barve, pesmice in hitro menjavanje prizorov — za malčke odmerjaj."
+  },
+  {
+   "t": "Pujsa Pepa",
+   "o": "Peppa Pig",
+   "a": [
+    2,
+    5
+   ],
+   "p": [
+    "oto",
+    "voyo"
+   ],
+   "r": [
+    3,
+    2,
+    4,
+    3,
+    2,
+    2,
+    1
+   ],
+   "lang": "sinh",
+   "y": "Epizode po 5 minut, družinsko življenje, ponavljanje.",
+   "w": "Pepa je včasih nesramna do staršev — dober povod za pogovor."
+  },
+  {
+   "t": "Raziskovalka Dora",
+   "o": "Dora the Explorer",
+   "a": [
+    3,
+    6
+   ],
+   "p": [
+    "oto",
+    "voyo"
+   ],
+   "r": [
+    3,
+    4,
+    5,
+    4,
+    3,
+    3,
+    1
+   ],
+   "lang": "sinh",
+   "y": "Vabi k odgovarjanju in reševanju ugank; spodbuja radovednost.",
+   "w": "Kričanje v ekran in ponavljajoči se pozivi; za nekatere otroke naporno."
+  },
+  {
+   "t": "Robocar Poli",
+   "o": "",
+   "a": [
+    3,
+    6
+   ],
+   "p": [
+    "oto",
+    "voyo"
+   ],
+   "r": [
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    1
+   ],
+   "lang": "sinh",
+   "y": "Prometna varnost in pomoč drugim na otroku razumljiv način.",
+   "w": "Sirene, hitra vozila in reševalne akcije — bolj živahno, kot je videti."
+  },
+  {
+   "t": "Živalski preiskovalci",
+   "o": "",
+   "a": [
+    4,
+    8
+   ],
+   "p": [
+    "voyo"
+   ],
+   "r": [
+    3,
+    3,
+    4,
+    3,
+    2,
+    3,
+    1
+   ],
+   "lang": "sinh",
+   "y": "Dovolj napeto, da pritegne, a nežno; spodbuja vprašanja in opazovanje."
+  },
+  {
+   "t": "Bluey",
+   "o": "",
+   "a": [
+    3,
+    8
+   ],
+   "p": [
+    "disney"
+   ],
+   "r": [
+    3,
+    3,
+    4,
+    3,
+    2,
+    3,
+    1
+   ],
+   "lang": "preveri",
+   "y": "Igra, domišljija in čustva v družini; pogosto omenjena kot zgled kakovostne otroške serije."
+  },
+  {
+   "t": "Maša in medved",
+   "o": "Masha and the Bear",
+   "a": [
+    3,
+    7
+   ],
+   "p": [
+    "voyo",
+    "oto"
+   ],
+   "r": [
+    4,
+    4,
+    4,
+    4,
+    3,
+    5,
+    1
+   ],
+   "lang": "sinh",
+   "y": "Prijateljstvo in humor, zelo priljubljena.",
+   "w": "Zelo hiter tempo, kričanje in nagajivo vedenje brez posledic — otroka prej navije kot umiri."
+  },
+  {
+   "t": "Tačke na patrulji",
+   "o": "PAW Patrol",
+   "a": [
+    3,
+    6
+   ],
+   "p": [
+    "voyo",
+    "oto"
+   ],
+   "r": [
+    5,
+    5,
+    4,
+    5,
+    4,
+    5,
+    2
+   ],
+   "lang": "sinh",
+   "y": "Pomoč drugim in timsko delo.",
+   "w": "Visoko stimulativna: hitri rezi, glasna glasba, nenehna akcija in reševanje vsega s pripomočki — narejena tudi za prodajo igrač. Le kratko, nikoli pred spanjem."
+  },
+  {
+   "t": "Pižamarji",
+   "o": "PJ Masks",
+   "a": [
+    4,
+    7
+   ],
+   "p": [
+    "voyo"
+   ],
+   "r": [
+    5,
+    4,
+    4,
+    4,
+    5,
+    5,
+    4
+   ],
+   "lang": "sinh",
+   "y": "Superjunaki, ki se učijo sodelovanja.",
+   "w": "Akcija, spopadi z zlikovci in nočna napetost — kljub imenu ni za pred spanjem."
+  },
+  {
+   "t": "Mia in jaz",
+   "o": "Mia and Me",
+   "a": [
+    6,
+    10
+   ],
+   "p": [
+    "voyo"
+   ],
+   "r": [
+    4,
+    4,
+    4,
+    5,
+    4,
+    4,
+    3
+   ],
+   "lang": "sinh",
+   "y": "Fantazijski svet, pogum in prijateljstvo za starejše.",
+   "w": "Akcijski prizori; za mlajše od 6 let prehitro."
+  }
+ ],
+ "review": []
+}
