@@ -57,6 +57,21 @@ header p{margin:6px auto 0;max-width:52ch;color:var(--mute);font-weight:600}
 .chip:active{transform:translateY(3px);box-shadow:0 0 0 var(--ink)}
 .chip[aria-pressed=true]{background:var(--mint);color:#1d2340}
 #era .chip[aria-pressed=true]{background:var(--sun)}
+.ftog{display:none}
+@media (max-width:700px){
+ .ctl{padding:8px 0}
+ .ftog{display:flex;width:100%;align-items:center;gap:10px;border:2.5px solid var(--ink);background:var(--card);border-radius:999px;padding:6px 16px;min-height:46px;font:800 16px Nunito,sans-serif;cursor:pointer;box-shadow:0 3px 0 var(--ink);text-align:left}
+ .ftog b{background:var(--pink);color:#fff;border-radius:999px;min-width:22px;height:22px;display:inline-grid;place-items:center;font-size:12px;padding:0 6px}
+ .ftog b:empty{display:none}
+ .fsum{flex:1;font-size:13px;color:var(--mute);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+ .car{transition:transform .2s}
+ .ctl.open .car{transform:rotate(180deg)}
+ .fp{display:none;padding-top:8px;max-height:70vh;overflow-y:auto}
+ .ctl.open .fp{display:block}
+ .tg{min-height:40px;font-size:14px}
+ .age output{font-size:18px;min-width:4.4em}
+ .chip{min-height:38px;padding:5px 13px;font-size:14px}
+}
 .ctl.stuck{box-shadow:0 8px 20px -12px rgb(0 0 0/.35)}
 .ctl.hide{transform:translateY(-110%);box-shadow:none}
 .fab{position:fixed;right:16px;bottom:16px;z-index:6;border:3px solid var(--ink);background:var(--sun);color:#2b2350;border-radius:999px;padding:10px 18px;min-height:52px;font:800 17px Nunito,sans-serif;box-shadow:0 5px 0 var(--ink);cursor:pointer;transition:transform .25s,opacity .25s;display:flex;align-items:center;gap:8px}
@@ -159,6 +174,8 @@ footer .wrap{border-top:2px dashed currentColor;padding-top:16px}
 
 <section class="ctl" aria-label="Filtri">
   <div class="wrap">
+    <button class="ftog" id="ftog" aria-expanded="false" aria-controls="fp"><span>🎛️ Filtri <b id="ftogN"></b></span><span class="fsum" id="fsum"></span><span class="car" aria-hidden="true">▾</span></button>
+    <div class="fp" id="fp">
     <div class="row">
       <div class="age"><label class="tg" style="padding:0 12px"><input id="ageOn" type="checkbox"> 🎂 Starost</label><input id="age" type="range" min="0" max="10" step="1" value="4" aria-label="Starost otroka"><output id="ageOut">vse</output></div>
       <label class="tg"><input id="calm" type="checkbox"> 🌙 Pred spanjem</label>
@@ -167,6 +184,7 @@ footer .wrap{border-top:2px dashed currentColor;padding-top:16px}
     </div>
     <div class="chips scroll" id="era" role="group" aria-label="Obdobje" style="margin-top:6px"></div>
     <div class="chips scroll" id="plats" role="group" aria-label="Platforme"></div>
+    </div>
   </div>
 </section>
 
@@ -265,7 +283,9 @@ function draw(){
  $("ageOut").textContent=ageOn?yrs(age):"vse";
  const any=ageOn||$("calm").checked||$("free").checked||on.size||eras.size||q;
  $("clr").hidden=!any;
- $("fabN").textContent=(+ageOn+$("calm").checked+$("free").checked+on.size+eras.size+!!q)||"";
+ const nf=(+ageOn+$("calm").checked+$("free").checked+on.size+eras.size+!!q)||"";
+ $("fabN").textContent=$("ftogN").textContent=nf;
+ $("fsum").textContent=[ageOn&&yrs(age),$("calm").checked&&"pred spanjem",$("free").checked&&"brezplačno",...[...eras].map(e=>e=="old"?"klasike":"novejše"),...[...on].map(k=>P[k].n)].filter(Boolean).join(" · ")||"vse risanke";
  $("banner").innerHTML=!q&&ageOn&&age<2?`<div class="banner">👶 Do 2. leta slovenska priporočila svetujejo brez zaslonov — tudi brez risank. Spodaj so samo zvočne vsebine.</div>`:"";
  const r=rows(),n=r.length;
  $("cnt").textContent=n?(q?`Iskanje »${q}«: `:"")+`${n} ${n==1?"predlog":n==2?"predloga":n<5?"predlogi":"predlogov"}, najmirnejši najprej 👇`:"";
@@ -287,11 +307,15 @@ if(rv.length){el.hidden=false;$("revl").innerHTML=rv.map(x=>"<li><b>"+esc(x.t)+"
 // skrij filtre ob drsenju navzdol, pokaži ob drsenju navzgor
 {
 const bar=document.querySelector(".ctl"),fab=document.getElementById("fab");
-let last=scrollY,acc=0,tick=false;
+let last=scrollY,acc=0,tick=false,lock=0;
+for(const ev of["pointerdown","input","click","focusin"])bar.addEventListener(ev,()=>{lock=performance.now()+700;acc=0},true);
+const tog=document.getElementById("ftog"),setOpen=o=>{bar.classList.toggle("open",o);tog.setAttribute("aria-expanded",o)};
+tog.addEventListener("click",()=>setOpen(!bar.classList.contains("open")));
 const show=()=>{bar.classList.remove("hide");fab.classList.remove("on");fab.tabIndex=-1};
-const hide=()=>{const f=document.activeElement;if(bar.contains(f)){if(f.type=="search"||f.type=="range")return;f.blur()}bar.classList.add("hide");fab.classList.add("on");fab.tabIndex=0};
+const hide=()=>{const f=document.activeElement;if(bar.contains(f)){if(f.type=="search")return;f.blur()}bar.classList.add("hide");setOpen(false);fab.classList.add("on");fab.tabIndex=0};
 function upd(){
  tick=false;const y=scrollY,d=y-last;last=y;
+ if(performance.now()<lock)return;
  const top=bar.parentElement.offsetTop+document.querySelector("header").offsetHeight;
  bar.classList.toggle("stuck",y>top-4);
  if(y<top){show();acc=0;return}
@@ -299,7 +323,7 @@ function upd(){
  if(acc>40)hide();else if(acc<-30)show();
 }
 addEventListener("scroll",()=>{if(!tick){tick=true;requestAnimationFrame(upd)}},{passive:true});
-fab.addEventListener("click",()=>{show();acc=0;bar.querySelector("input,button")?.focus({preventScroll:true})});
+fab.addEventListener("click",()=>{show();acc=0;setOpen(true);(getComputedStyle(tog).display!="none"?tog:bar.querySelector("input,button")).focus({preventScroll:true})});
 bar.addEventListener("focusin",show);
 }
 </script>
