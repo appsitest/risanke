@@ -70,6 +70,11 @@ header p{margin:6px auto 0;max-width:52ch;color:var(--mute);font-weight:600}
 .mhint{margin:0;font-weight:700;color:var(--mute);font-size:14px}
 .ctl[data-m] .mhint,.ctl:not([data-m=r]) .mr,.ctl:not([data-m=p]) .mp{display:none}
 .cs{font-size:12px;margin-left:4px;opacity:.8}
+.pgp{display:contents}.pgp[hidden]{display:none}
+#plats{flex-wrap:wrap;overflow:visible}#plats .glab{flex-basis:100%;font-weight:800;color:var(--mute);margin-top:4px}
+.chip[hidden]{display:none}
+.bsep{flex-basis:100%;height:0}
+.gh{grid-column:1/-1;font-size:clamp(22px,3.4vw,28px);margin:10px 0 -4px}
 .best{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:0 0 8px;background:var(--soft);border-radius:16px;padding:8px 12px;font-size:14px}
 .best:empty{display:none}
 .best>b{font-weight:800;margin-right:2px}
@@ -348,9 +353,11 @@ for(const [k,p] of Object.entries(P)){
 }
 const sc1=v=>v==null?"–":String(v).replace(".",",");
 const PS=Object.keys(P).sort((a,b)=>(P[b].score||0)-(P[a].score||0));
-$("plats").innerHTML=PS.map(k=>`<button class="chip" data-k="${k}" aria-pressed="${on.has(k)}">${esc(P[k].n)}<span class="cs">⭐ ${sc1(P[k].score)}</span></button>`).join("");
+const GO=["RTV Slovenija","Pro Plus","Pretočne platforme","Splet","Tuji TV kanali"],GR=[...new Set(Object.values(P).map(p=>p.g))].sort((x,y)=>(GO.indexOf(x)+99)%99-(GO.indexOf(y)+99)%99);
+const PG=GR.flatMap(g=>Object.keys(P).filter(k=>P[k].g==g).sort((a,b)=>(P[b].score||0)-(P[a].score||0)));
+$("plats").innerHTML=GR.map(g=>`<span class="pgp" data-g="${esc(g)}"><span class="glab">${esc(g)}:</span>${PG.filter(k=>P[k].g==g).map(k=>`<button class="chip" data-k="${k}" aria-pressed="${on.has(k)}">${esc(P[k].n)}<span class="cs">⭐ ${sc1(P[k].score)}</span></button>`).join("")}</span>`).join("");
 const bar=v=>v==null?'<span class="na">ni podatka</span>':`<span class="pb"><i style="width:${v/5*100}%;background:var(${v>=4?"--mint":v>=3?"--sun":"--hot"})"></i></span><b>${String(v).replace(".",",")}</b>`;
-$("plist").innerHTML=Object.entries(P).sort((a,b)=>(b[1].score||0)-(a[1].score||0)).map(([k,p])=>`<article class="pc" id="prog-${k}" style="--pc:${p.c}">
+$("plist").innerHTML=PG.map(k=>[k,P[k]]).map(([k,p],i,a)=>`${i==0||a[i-1][1].g!=p.g?`<h3 class="gh">${esc(p.g)}</h3>`:""}<article class="pc" id="prog-${k}" style="--pc:${p.c}">
  <div class="ph"><h3>${esc(p.n)}</h3><div class="big" aria-label="Ocena ${p.score} od 5">${p.score==null?"–":String(p.score).replace(".",",")}<small>/5</small></div></div>
  <span class="pr ${p.free?"f":"p"}">${esc(p.pr)}</span>
  <p>${esc(p.rate.o)}</p>
@@ -388,13 +395,14 @@ function bed(d){
 }
 const bare=d=>d.q.replace(/\s*\(.*?\)\s*/g," ").trim();
 const jw=d=>"https://www.justwatch.com/si/iskanje?q="+encodeURIComponent(d.sl?d.t:bare(d));
-const ORIG={v1:"prvi izbor",v2:"razširjen izbor, december 2026",v3:"razširjen izbor, december 2026"};
+const ORIG={v1:"prvi izbor",v2:"razširjen izbor, december 2026",v3:"razširjen izbor, december 2026",v4:"po ponudbi RTV 365, VOYO in katalogu Alani, december 2026"};
 function srcs(d){
  const wq=encodeURIComponent(d.q);
  const L=d.alani?[["🌿","Alani (alaniroots.com)",d.alani.l,d.alani.u]]:[];
  L.push(["📖","Opis, leto, studio",d.sl?"Wikipedija (slo)":"Wikipedija",`https://${d.sl?"sl":"en"}.wikipedia.org/w/index.php?search=${wq}`]);
  if(!d.sl)L.push(["👪","Vsebina in starost","Common Sense Media","https://www.commonsensemedia.org/search/"+encodeURIComponent(bare(d))]);
  for(const k of d.p)L.push(["📡","Ocena programa",P[k].n,"#prog-"+k]);
+ for(const x of d.s||[])L.push(["🔎","Ponudba",x.n,x.u]);
  L.push(["📺","Kje gledati v Sloveniji","JustWatch",jw(d)]);
  return `<details class="src"><summary>📚 Viri</summary><ul>${L.map(([e,k,n,u])=>`<li>${e} ${k}: <a href="${esc(u)}">${n}${u[0]=="#"?"":" ↗"}</a></li>`).join("")}<li>🔬 Ocena dražljajev in »pred spanjem«: uredniška presoja po <a href="#kako">merilih spodaj</a>, ne strokovna ocena</li><li>✍️ Izvor vnosa: ${ORIG[d.src]||"—"}; podatki niso preverjeni vsak posebej</li></ul></details>`;
 }
@@ -418,6 +426,8 @@ function draw(){
  $("ageOut").textContent=ageOn?yrs(age):"vse";
  const any=ageOn||beds.size||$("free").checked||on.size||eras.size||q;
  $("clr").hidden=!any;
+ {const fr=$("free").checked;let ch=false;document.querySelectorAll("#plats .chip").forEach(c=>{const hide=fr&&!P[c.dataset.k].free;c.hidden=hide;if(hide&&on.delete(c.dataset.k)){c.setAttribute("aria-pressed","false");ch=true}});
+  document.querySelectorAll("#plats .pgp").forEach(g=>g.hidden=![...g.querySelectorAll(".chip")].some(c=>!c.hidden));}
  const bar_=document.querySelector(".ctl");if(mode)bar_.dataset.m=mode;else delete bar_.dataset.m;
  document.querySelectorAll(".mb").forEach(b=>b.setAttribute("aria-pressed",b.dataset.m==mode));
  $("pick").hidden=!!mode||!!q;
@@ -428,7 +438,8 @@ function draw(){
  $("banner").innerHTML=!q&&ageOn&&age<2?`<div class="banner">👶 Do 2. leta slovenska priporočila svetujejo brez zaslonov — tudi brez risank. Spodaj so samo zvočne vsebine.</div>`:"";
  const r=rows(),n=r.length;
  if(mode=="r")$("best").innerHTML=n?`<b>🏆 Najbolje ocenjene zate:</b>${r.slice(0,3).map(d=>`<button class="bt" data-t="${esc(d.t)}">${d.e||""} ${esc(d.t)} · ${"⭐".repeat(d.m)}</button>`).join("")}`:"";
- else if(mode=="p"){const fr=$("free").checked,B=PS.filter(k=>!fr||P[k].free).slice(0,3);$("best").innerHTML=`<b>🏆 Najbolje ocenjeni ponudniki:</b>${B.map(k=>`<button class="bt" data-k="${k}">${esc(P[k].n)} · ⭐ ${sc1(P[k].score)}</button>`).join("")}<a href="#programi">vse ocene ↓</a>`}
+ else if(mode=="p"){const fr=$("free").checked,B=PS.filter(k=>(!fr||P[k].free)&&!on.has(k)).slice(0,3);
+  $("best").innerHTML=(on.size||fr?`<b>🏆 Najboljše risanke ${on.size?"na izbranih":"brezplačno"}:</b>${r.slice(0,3).map(d=>`<button class="bt" data-t="${esc(d.t)}">${d.e||""} ${esc(d.t)} · ${"⭐".repeat(d.m)}</button>`).join("")}<span class="bsep"></span>`:"")+(B.length?`<b>${on.size?"➕ Priporočeni še":"🏆 Najbolje ocenjeni ponudniki"}${fr?" (brezplačni)":""}:</b>${B.map(k=>`<button class="bt" data-k="${k}">${esc(P[k].n)} · ⭐ ${sc1(P[k].score)}</button>`).join("")}`:"")+`<a href="#programi">vse ocene ↓</a>`}
  else $("best").innerHTML="";
  $("cnt").textContent=n?(q?`Iskanje »${q}«: `:"")+`${n} ${n==1?"predlog":n==2?"predloga":n<5?"predlogi":"predlogov"}, najmirnejši najprej 👇`:"";
  $("list").innerHTML=n?r.map(card).join(""):`<div class="empty"><b>🙈</b>${q?"Te risanke še ni v izboru. Preveri jo na <a href=\"https://www.justwatch.com/si/iskanje?q="+encodeURIComponent(q)+"\">JustWatch</a>.":"Ni zadetkov — odstrani kak filter. (Ali pa pojdite ven. Tudi to je odobreno. 🌳)"}</div>`;
@@ -442,7 +453,7 @@ function setMode(m){
 }
 document.querySelectorAll(".mb").forEach(b=>b.addEventListener("click",()=>setMode(b.dataset.m)));
 $("pick").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;setMode(b.dataset.m);const t=$("ftog");if(getComputedStyle(t).display!="none"&&t.getAttribute("aria-expanded")!="true")t.click();document.querySelector(".ctl").scrollIntoView({block:"start"})});
-$("best").addEventListener("click",e=>{const b=e.target.closest(".bt");if(!b)return;if(b.dataset.t){$("q").value=b.dataset.t;draw();$("list").scrollIntoView({behavior:"smooth"})}else{on.clear();on.add(b.dataset.k);document.querySelectorAll("#plats .chip").forEach(c=>c.setAttribute("aria-pressed",on.has(c.dataset.k)));draw()}});
+$("best").addEventListener("click",e=>{const b=e.target.closest(".bt");if(!b)return;if(b.dataset.t){$("q").value=b.dataset.t;draw();$("list").scrollIntoView({behavior:"smooth"})}else{on.add(b.dataset.k);document.querySelectorAll("#plats .chip").forEach(c=>c.setAttribute("aria-pressed",on.has(c.dataset.k)));draw()}});
 $("plats").addEventListener("click",e=>{const b=e.target.closest(".chip");if(!b)return;const k=b.dataset.k;on.has(k)?on.delete(k):on.add(k);b.setAttribute("aria-pressed",on.has(k));draw()});
 $("bedc").addEventListener("click",e=>{const b=e.target.closest(".chip");if(!b)return;const k=b.dataset.b;beds.has(k)?beds.delete(k):beds.add(k);b.setAttribute("aria-pressed",beds.has(k));draw()});
 $("era").addEventListener("click",e=>{const b=e.target.closest(".chip");if(!b)return;const k=b.dataset.e;eras.has(k)?eras.delete(k):eras.add(k);b.setAttribute("aria-pressed",eras.has(k));draw()});

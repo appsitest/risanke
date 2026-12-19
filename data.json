@@ -1,20 +1,56 @@
 {
  "updated": "2026-12-19",
  "changes": [
+  "RTV razdeljen na TV Slovenija, Živ žav, Čist hudo, Radio in ZKP; dodanih 32 risank z Alani, RTV 365 in VOYO; 21 najdenih čaka na oceno.",
   "Ocene programov (RTV 365 – Živ žav, YouTube, Netflix …) z viri; Živ žav je zdaj na RTV 365; viri Alani.",
   "Dodanih 25 risank (Totoro, Thomas lokomotiva, Ledeno kraljestvo …) in viri pri vsaki risanki.",
   "Dodanih 38 risank (Pokémon, Spužva Bob, Tom in Jerry, Bluey …) ter TV kanali, Netflix in HBO Max.",
   "Prva različica: 28 risank, ocene po sedmih dražljajih."
  ],
  "platforms": {
+  "tvslo": {
+   "n": "TV Slovenija – otroški spored",
+   "c": "#a00d25",
+   "free": 1,
+   "pr": "brezplačno",
+   "u": "https://www.rtvslo.si/tv/otroski",
+   "rate": {
+    "o": "Otroški spored na TV SLO 1 (blok Živ žav ob jutrih in koncih tedna). Linearni program — risanke tečejo po sporedu.",
+    "k": {
+     "slo": 5,
+     "ads": null,
+     "kid": 1,
+     "auto": 1,
+     "price": 5
+    },
+    "x": {
+     "slo": "Risanke so sinhronizirane ali v slovenščini.",
+     "ads": "Ni podatka.",
+     "kid": "Linearni TV program — izbira je v rokah sporeda.",
+     "auto": "Spored teče naprej brez premora.",
+     "price": "Brezplačno (RTV prispevek)."
+    },
+    "s": [
+     {
+      "n": "RTV SLO – Otroški in mladinski program",
+      "u": "https://www.rtvslo.si/tv/otroski"
+     },
+     {
+      "n": "RTV Živ žav – Risanke",
+      "u": "https://ziv-zav.rtvslo.si/risanke"
+     }
+    ]
+   },
+   "g": "RTV Slovenija"
+  },
   "rtv": {
-   "n": "RTV 365 – Živ žav",
+   "n": "RTV 365 – Živ žav (3–8 let)",
    "c": "#c8102e",
    "free": 1,
    "pr": "brezplačno",
-   "u": "https://365.rtvslo.si/za-otroke",
+   "u": "https://ziv-zav.rtvslo.si/risanke",
    "rate": {
-    "o": "Javna RTV, brez naročnine. Otroške vsebine so na RTV 365 v profilu Živ žav (za 3–8 let; prej samostojna aplikacija RTV Živ žav), na spletu, telefonu in pametnem TV.",
+    "o": "Otroški profil RTV 365 za 3–8 let (prej aplikacija RTV Živ žav), na spletu, telefonu in pametnem TV. Risanke, oddaje, pravljice in radijske igre na zahtevo.",
     "k": {
      "slo": 5,
      "ads": null,
@@ -31,12 +67,12 @@
     },
     "s": [
      {
-      "n": "RTV 365 – Za otroke",
-      "u": "https://365.rtvslo.si/za-otroke"
+      "n": "RTV Živ žav – Risanke",
+      "u": "https://ziv-zav.rtvslo.si/risanke"
      },
      {
-      "n": "RTV Živ žav",
-      "u": "https://ziv-zav.rtvslo.si/"
+      "n": "RTV 365 – Za otroke",
+      "u": "https://365.rtvslo.si/za-otroke"
      },
      {
       "n": "RTV SLO: aplikacija RTV Živ žav",
@@ -47,7 +83,43 @@
       "u": "https://www.rtvslo.si/rtv/za-medije/sporocila-za-javnost/namestite-si-brezplacno-tv-aplikacijo-rtv-365/703989"
      }
     ]
-   }
+   },
+   "g": "RTV Slovenija"
+  },
+  "rtvch": {
+   "n": "RTV 365 – Čist hudo (9–14 let)",
+   "c": "#d6336c",
+   "free": 1,
+   "pr": "brezplačno",
+   "u": "https://365.rtvslo.si/za-otroke",
+   "rate": {
+    "o": "Profil RTV 365 za šolarje 9–14 let: oddaje (npr. Krompir), serije in filmi. Risank za to starost je malo.",
+    "k": {
+     "slo": 5,
+     "ads": null,
+     "kid": 5,
+     "auto": null,
+     "price": 5
+    },
+    "x": {
+     "slo": "Večinoma slovensko.",
+     "ads": "Ni podatka.",
+     "kid": "Ločen profil za 9–14 let.",
+     "auto": "Ni podatka.",
+     "price": "Brezplačno."
+    },
+    "s": [
+     {
+      "n": "RTV 365 – Za otroke",
+      "u": "https://365.rtvslo.si/za-otroke"
+     },
+     {
+      "n": "RTV 365 – Čist hudo",
+      "u": "https://365.rtvslo.si/oddaja/cist-hudo-raziskuj/173251364"
+     }
+    ]
+   },
+   "g": "RTV Slovenija"
   },
   "radio": {
    "n": "Radio Slovenija – podkast",
@@ -77,7 +149,8 @@
       "u": "https://www.rtvslo.si/radio/podkasti/lahko-noc-otroci/54"
      }
     ]
-   }
+   },
+   "g": "RTV Slovenija"
   },
   "yt": {
    "n": "YouTube",
@@ -111,7 +184,8 @@
       "u": "https://support.google.com/youtubekids/answer/7348846"
      }
     ]
-   }
+   },
+   "g": "Splet"
   },
   "zkp": {
    "n": "ZKP RTV (najem)",
@@ -141,7 +215,8 @@
       "u": "https://zkp.rtvslo.si/"
      }
     ]
-   }
+   },
+   "g": "RTV Slovenija"
   },
   "oto": {
    "n": "Kanal OTO",
@@ -175,7 +250,8 @@
       "u": "https://en.wikipedia.org/wiki/Pro_Plus_(company)"
      }
     ]
-   }
+   },
+   "g": "Pro Plus"
   },
   "voyo": {
    "n": "VOYO",
@@ -201,6 +277,14 @@
     },
     "s": [
      {
+      "n": "24ur: Najbolj priljubljene risanke na VOYO",
+      "u": "https://www.24ur.com/tv-oddaje/najbolj-priljubljene-risanke-na-voyo-zabava-za-otroke-in-druzino.html"
+     },
+     {
+      "n": "VOYO blog – Za otroke",
+      "u": "https://voyo.si/blog/za-otroke"
+     },
+     {
       "n": "24ur: VOYO med počitnicami za otroke",
       "u": "https://www.24ur.com/popin/film_tv/na-voyo-med-pocitnicami-bogata-ponudba-vsebin-za-otroke.html"
      },
@@ -209,7 +293,8 @@
       "u": "https://www.24ur.com/tv-oddaje/zafari-cudovita-risanka-ob-kateri-otroci-vzljubijo-drugacnost.html"
      }
     ]
-   }
+   },
+   "g": "Pro Plus"
   },
   "disney": {
    "n": "Disney+",
@@ -243,7 +328,8 @@
       "u": "https://help.disneyplus.com/en-GB/article/disneyplus-en-dk-parental-controls"
      }
     ]
-   }
+   },
+   "g": "Pretočne platforme"
   },
   "netflix": {
    "n": "Netflix",
@@ -281,7 +367,8 @@
       "u": "https://help.netflix.com/en/node/121518"
      }
     ]
-   }
+   },
+   "g": "Pretočne platforme"
   },
   "max": {
    "n": "HBO Max",
@@ -311,7 +398,8 @@
       "u": "https://help.hbomax.com/profiles"
      }
     ]
-   }
+   },
+   "g": "Pretočne platforme"
   },
   "nick": {
    "n": "Nickelodeon / Nick Jr.",
@@ -336,7 +424,8 @@
      "price": "Del TV paketa."
     },
     "s": []
-   }
+   },
+   "g": "Tuji TV kanali"
   },
   "cn": {
    "n": "Cartoon Network / Cartoonito",
@@ -361,7 +450,8 @@
      "price": "Del TV paketa."
     },
     "s": []
-   }
+   },
+   "g": "Tuji TV kanali"
   }
  },
  "priceNotes": [
@@ -662,7 +752,8 @@
    ],
    "p": [
     "oto",
-    "yt"
+    "yt",
+    "voyo"
    ],
    "ytq": "Barbapapa official",
    "r": [
@@ -679,10 +770,12 @@
    "e": "🫧",
    "q": "Barbapapa",
    "src": "v1",
-   "alani": {
-    "u": "https://www.alaniroots.com/risanke/barbapapa-srecna-druzina",
-    "l": "stran novejše serije Barbapapa: Srečna družina"
-   }
+   "s": [
+    {
+     "n": "VOYO blog – Za otroke",
+     "u": "https://voyo.si/blog/za-otroke"
+    }
+   ]
   },
   {
    "t": "Čebelica Maja",
@@ -713,7 +806,13 @@
    "alani": {
     "u": "https://www.alaniroots.com/risanke",
     "l": "omenjena v katalogu"
-   }
+   },
+   "s": [
+    {
+     "n": "24ur: Najbolj priljubljene risanke na VOYO",
+     "u": "https://www.24ur.com/tv-oddaje/najbolj-priljubljene-risanke-na-voyo-zabava-za-otroke-in-druzino.html"
+    }
+   ]
   },
   {
    "t": "Smrkci",
@@ -724,7 +823,8 @@
     8
    ],
    "p": [
-    "oto"
+    "oto",
+    "voyo"
    ],
    "r": [
     3,
@@ -744,7 +844,13 @@
    "alani": {
     "u": "https://www.alaniroots.com/risanke",
     "l": "omenjena v katalogu"
-   }
+   },
+   "s": [
+    {
+     "n": "24ur: Najbolj priljubljene risanke na VOYO",
+     "u": "https://www.24ur.com/tv-oddaje/najbolj-priljubljene-risanke-na-voyo-zabava-za-otroke-in-druzino.html"
+    }
+   ]
   },
   {
    "t": "Koyaa",
@@ -826,33 +932,6 @@
    "src": "v1"
   },
   {
-   "t": "Živ žav",
-   "o": "otroški profil na RTV 365",
-   "old": 1,
-   "a": [
-    3,
-    10
-   ],
-   "p": [
-    "rtv"
-   ],
-   "r": [
-    2,
-    3,
-    4,
-    3,
-    2,
-    3,
-    1
-   ],
-   "lang": "slo",
-   "y": "Otroški profil RTV 365 za 3–8 let (prej aplikacija RTV Živ žav): risanke, oddaje, pravljice in radijske igre, ki jih pripravlja RTV Slovenija.",
-   "e": "📺",
-   "q": "Živ žav oddaja",
-   "sl": 1,
-   "src": "v1"
-  },
-  {
    "t": "Lov na medveda",
    "o": "We're Going on a Bear Hunt",
    "a": [
@@ -927,7 +1006,13 @@
    "y": "Deklica, ki govori z živalmi in jim pomaga — empatija, umirjen ton.",
    "e": "🐘",
    "q": "Wissper",
-   "src": "v1"
+   "src": "v1",
+   "s": [
+    {
+     "n": "VOYO blog – Za otroke",
+     "u": "https://voyo.si/blog/za-otroke"
+    }
+   ]
   },
   {
    "t": "Tri mucke",
@@ -984,7 +1069,13 @@
    "alani": {
     "u": "https://www.alaniroots.com/risanke",
     "l": "omenjena v katalogu"
-   }
+   },
+   "s": [
+    {
+     "n": "24ur: Najbolj priljubljene risanke na VOYO",
+     "u": "https://www.24ur.com/tv-oddaje/najbolj-priljubljene-risanke-na-voyo-zabava-za-otroke-in-druzino.html"
+    }
+   ]
   },
   {
    "t": "Raziskovalka Dora",
@@ -1045,8 +1136,14 @@
    "src": "v1",
    "alani": {
     "u": "https://www.alaniroots.com/risanke",
-    "l": "omenjena v katalogu"
-   }
+    "l": "v katalogu označena kot visoka stimulacija"
+   },
+   "s": [
+    {
+     "n": "VOYO blog – Za otroke",
+     "u": "https://voyo.si/blog/za-otroke"
+    }
+   ]
   },
   {
    "t": "Živalski preiskovalci",
@@ -1072,7 +1169,13 @@
    "e": "🔍",
    "q": "Živalski preiskovalci risanka",
    "sl": 1,
-   "src": "v1"
+   "src": "v1",
+   "s": [
+    {
+     "n": "VOYO blog – Za otroke",
+     "u": "https://voyo.si/blog/za-otroke"
+    }
+   ]
   },
   {
    "t": "Bluey",
@@ -1124,7 +1227,17 @@
    "w": "Zelo hiter tempo, kričanje in nagajivo vedenje brez posledic — otroka prej navije kot umiri.",
    "e": "🧸",
    "q": "Masha and the Bear",
-   "src": "v1"
+   "src": "v1",
+   "s": [
+    {
+     "n": "VOYO blog – Za otroke",
+     "u": "https://voyo.si/blog/za-otroke"
+    }
+   ],
+   "alani": {
+    "u": "https://www.alaniroots.com/risanke",
+    "l": "omenjena v katalogu"
+   }
   },
   {
    "t": "Tačke na patrulji",
@@ -1154,8 +1267,14 @@
    "src": "v1",
    "alani": {
     "u": "https://www.alaniroots.com/risanke",
-    "l": "omenjena v katalogu"
-   }
+    "l": "v katalogu označena kot visoka stimulacija"
+   },
+   "s": [
+    {
+     "n": "24ur: Najbolj priljubljene risanke na VOYO",
+     "u": "https://www.24ur.com/tv-oddaje/najbolj-priljubljene-risanke-na-voyo-zabava-za-otroke-in-druzino.html"
+    }
+   ]
   },
   {
    "t": "Pižamarji",
@@ -1181,7 +1300,13 @@
    "w": "Akcija, spopadi z zlikovci in nočna napetost — kljub imenu ni za pred spanjem.",
    "e": "🦸",
    "q": "PJ Masks",
-   "src": "v1"
+   "src": "v1",
+   "s": [
+    {
+     "n": "24ur: Najbolj priljubljene risanke na VOYO",
+     "u": "https://www.24ur.com/tv-oddaje/najbolj-priljubljene-risanke-na-voyo-zabava-za-otroke-in-druzino.html"
+    }
+   ]
   },
   {
    "t": "Mia in jaz",
@@ -1211,7 +1336,13 @@
    "alani": {
     "u": "https://www.alaniroots.com/risanke",
     "l": "omenjena v katalogu"
-   }
+   },
+   "s": [
+    {
+     "n": "24ur: Najbolj priljubljene risanke na VOYO",
+     "u": "https://www.24ur.com/tv-oddaje/najbolj-priljubljene-risanke-na-voyo-zabava-za-otroke-in-druzino.html"
+    }
+   ]
   },
   {
    "t": "Medvedek Pu",
@@ -1282,7 +1413,8 @@
     10
    ],
    "p": [
-    "yt"
+    "yt",
+    "rtv"
    ],
    "r": [
     1,
@@ -1300,7 +1432,13 @@
    "w": "Konec je žalosten — sneženi mož se stopi. Bodi zraven za pogovor.",
    "ytq": "The Snowman 1982",
    "q": "The Snowman (1982 film)",
-   "src": "v2"
+   "src": "v2",
+   "s": [
+    {
+     "n": "RTV Živ žav – Posebne epizode risank",
+     "u": "https://ziv-zav.rtvslo.si/oddaja/praznicne-risanke/173251386"
+    }
+   ]
   },
   {
    "t": "Rožnati panter",
@@ -1363,7 +1501,7 @@
    "src": "v2",
    "alani": {
     "u": "https://www.alaniroots.com/risanke",
-    "l": "omenjena v katalogu"
+    "l": "v katalogu označena kot visoka stimulacija"
    }
   },
   {
@@ -1461,7 +1599,8 @@
     10
    ],
    "p": [
-    "yt"
+    "yt",
+    "voyo"
    ],
    "r": [
     1,
@@ -1479,7 +1618,13 @@
    "w": "Zgodbe o ločitvi od doma in bolezni prijateljice znajo razžalostiti.",
    "ytq": "Heidi cartoon",
    "q": "Heidi, Girl of the Alps",
-   "src": "v2"
+   "src": "v2",
+   "s": [
+    {
+     "n": "24ur: Najbolj priljubljene risanke na VOYO",
+     "u": "https://www.24ur.com/tv-oddaje/najbolj-priljubljene-risanke-na-voyo-zabava-za-otroke-in-druzino.html"
+    }
+   ]
   },
   {
    "t": "Pika Nogavička",
@@ -1653,7 +1798,7 @@
    "src": "v2"
   },
   {
-   "t": "Sara in Raca",
+   "t": "Sara in Raček",
    "o": "Sarah & Duck",
    "e": "🦆",
    "a": [
@@ -1661,6 +1806,7 @@
     5
    ],
    "p": [
+    "rtv",
     "yt"
    ],
    "r": [
@@ -1672,12 +1818,18 @@
     1,
     1
    ],
-   "lang": "preveri",
+   "lang": "sinh",
    "y": "Ena najbolj umirjenih risank sploh: deklica, raca in čudni, nežni vsakdanji prizori.",
    "yr": 2013,
    "ytq": "Sarah and Duck official",
    "q": "Sarah & Duck",
-   "src": "v2"
+   "src": "v2",
+   "s": [
+    {
+     "n": "RTV Živ žav – Risanke",
+     "u": "https://ziv-zav.rtvslo.si/risanke"
+    }
+   ]
   },
   {
    "t": "Puffin Rock",
@@ -1874,7 +2026,7 @@
    "src": "v2",
    "alani": {
     "u": "https://www.alaniroots.com/risanke",
-    "l": "omenjena v katalogu"
+    "l": "v katalogu označena kot visoka stimulacija"
    }
   },
   {
@@ -1907,7 +2059,7 @@
   },
   {
    "t": "Super Wings",
-   "o": "Super Wings",
+   "o": "Super Wings; na VOYO kot Super krila",
    "e": "✈️",
    "a": [
     3,
@@ -1915,7 +2067,8 @@
    ],
    "p": [
     "netflix",
-    "yt"
+    "yt",
+    "voyo"
    ],
    "r": [
     4,
@@ -1932,11 +2085,17 @@
    "w": "Preobrazbe v robote in reševalne akcije — živahna.",
    "ytq": "Super Wings official",
    "q": "Super Wings",
-   "src": "v2"
+   "src": "v2",
+   "s": [
+    {
+     "n": "VOYO blog – Za otroke",
+     "u": "https://voyo.si/blog/za-otroke"
+    }
+   ]
   },
   {
    "t": "Spužva Bob Kvadratnik",
-   "o": "SpongeBob SquarePants",
+   "o": "SpongeBob SquarePants; na VOYO kot Spuži Kvadratnik",
    "e": "🧽",
    "a": [
     6,
@@ -1944,7 +2103,8 @@
    ],
    "p": [
     "nick",
-    "netflix"
+    "netflix",
+    "voyo"
    ],
    "r": [
     5,
@@ -1960,7 +2120,13 @@
    "yr": 1999,
    "w": "Kričanje, grimase in hiter tempo; nekaj humorja je za starejše.",
    "q": "SpongeBob SquarePants",
-   "src": "v2"
+   "src": "v2",
+   "s": [
+    {
+     "n": "VOYO blog – Za otroke",
+     "u": "https://voyo.si/blog/za-otroke"
+    }
+   ]
   },
   {
    "t": "Pokémon",
@@ -2439,7 +2605,7 @@
   },
   {
    "t": "Gruffalo",
-   "o": "The Gruffalo, 2009",
+   "o": "The Gruffalo, 2009; slovensko Zverjasec",
    "e": "🐭",
    "a": [
     3,
@@ -2991,7 +3157,1182 @@
    "yr": 1989,
    "w": "Morska čarovnica Ursula je zelo strašna.",
    "src": "v3"
+  },
+  {
+   "t": "Bacek Jon",
+   "o": "Timmy Time, Aardman",
+   "e": "🐑",
+   "a": [
+    3,
+    7
+   ],
+   "p": [
+    "rtv",
+    "tvslo",
+    "netflix",
+    "yt"
+   ],
+   "r": [
+    2,
+    2,
+    1,
+    2,
+    1,
+    2,
+    1
+   ],
+   "lang": "brez",
+   "y": "Jagenjček Jon v vrtcu za živali; zgodba teče brez besed, s kretnjami in izrazi.",
+   "q": "Timmy Time",
+   "src": "v4",
+   "yr": 2009,
+   "alani": {
+    "u": "https://www.alaniroots.com/risanke/bacek-jon",
+    "l": "stran risanke"
+   },
+   "s": [
+    {
+     "n": "RTV Živ žav – Risanke",
+     "u": "https://ziv-zav.rtvslo.si/risanke"
+    }
+   ]
+  },
+  {
+   "t": "Trnovo Robidovje",
+   "o": "Brambly Hedge, 1996",
+   "e": "🌾",
+   "a": [
+    2,
+    6
+   ],
+   "p": [
+    "yt"
+   ],
+   "r": [
+    1,
+    2,
+    3,
+    2,
+    1,
+    1,
+    1
+   ],
+   "lang": "tuje",
+   "y": "Skupnost poljskih mišk pod živo mejo skozi letne čase; nežna, počasna klasika.",
+   "q": "Brambly Hedge (TV series)",
+   "src": "v4",
+   "old": 1,
+   "yr": 1996,
+   "w": "Le v angleščini, brez slovenske sinhronizacije.",
+   "alani": {
+    "u": "https://www.alaniroots.com/risanke/brambly-hedge",
+    "l": "stran risanke"
+   }
+  },
+  {
+   "t": "Barbapapa: Srečna družina",
+   "o": "Barbapapa: One Big Happy Family!, 2019",
+   "e": "💗",
+   "a": [
+    2,
+    5
+   ],
+   "p": [
+    "voyo",
+    "oto",
+    "nick"
+   ],
+   "r": [
+    2,
+    3,
+    3,
+    3,
+    2,
+    2,
+    1
+   ],
+   "lang": "sinh",
+   "y": "Novejša serija o družini, ki se spreminja v karkoli; epizode po približno 11 minut.",
+   "q": "Barbapapa: One Big Happy Family",
+   "src": "v4",
+   "yr": 2019,
+   "alani": {
+    "u": "https://www.alaniroots.com/risanke/barbapapa-srecna-druzina",
+    "l": "stran risanke"
+   },
+   "s": [
+    {
+     "n": "VOYO blog – Za otroke",
+     "u": "https://voyo.si/blog/za-otroke"
+    }
+   ]
+  },
+  {
+   "t": "Simon",
+   "o": "Simon, Gaumont",
+   "e": "🐰",
+   "a": [
+    3,
+    6
+   ],
+   "p": [
+    "rtv",
+    "tvslo",
+    "voyo"
+   ],
+   "r": [
+    3,
+    3,
+    4,
+    3,
+    2,
+    3,
+    1
+   ],
+   "lang": "sinh",
+   "y": "Zajček Simon in mlajši brat Kasper: vsakdanji prepiri, prijateljstvo, šola.",
+   "q": "Simon (2016 TV series)",
+   "src": "v4",
+   "yr": 2016,
+   "w": "Živahna in glasna; Alani jo uvršča med zmerno stimulativne.",
+   "alani": {
+    "u": "https://www.alaniroots.com/risanke/simon",
+    "l": "stran risanke"
+   },
+   "s": [
+    {
+     "n": "RTV Živ žav – Risanke",
+     "u": "https://ziv-zav.rtvslo.si/risanke"
+    }
+   ]
+  },
+  {
+   "t": "Mali leteči medvedki",
+   "o": "The Little Flying Bears, 1990",
+   "e": "🐻",
+   "a": [
+    4,
+    9
+   ],
+   "p": [
+    "yt"
+   ],
+   "r": [
+    3,
+    3,
+    3,
+    3,
+    2,
+    3,
+    2
+   ],
+   "lang": "preveri",
+   "y": "Topla klasika z močnim sporočilom o varovanju narave.",
+   "q": "The Little Flying Bears",
+   "src": "v4",
+   "old": 1,
+   "yr": 1990,
+   "w": "Alani jo uvršča med zmerno stimulativne.",
+   "alani": {
+    "u": "https://www.alaniroots.com/risanke/mali-leteci-medvedki",
+    "l": "stran risanke"
+   }
+  },
+  {
+   "t": "Palček David",
+   "o": "David the Gnome, 1985",
+   "e": "🍄",
+   "a": [
+    4,
+    10
+   ],
+   "p": [
+    "yt"
+   ],
+   "r": [
+    2,
+    2,
+    3,
+    2,
+    1,
+    2,
+    2
+   ],
+   "lang": "preveri",
+   "y": "Španska serija iz 80. let z ročno risanimi ozadji; narava, zdravje in pomoč živalim.",
+   "q": "The World of David the Gnome",
+   "src": "v4",
+   "old": 1,
+   "yr": 1985,
+   "w": "Zlobni troli so lahko za mlajše strašni.",
+   "alani": {
+    "u": "https://www.alaniroots.com/risanke/palcek-david",
+    "l": "stran risanke"
+   }
+  },
+  {
+   "t": "Marcelino kruh in vino",
+   "o": "Marcelino Pan y Vino, 2000",
+   "e": "🍞",
+   "a": [
+    5,
+    10
+   ],
+   "p": [
+    "yt"
+   ],
+   "r": [
+    2,
+    2,
+    3,
+    2,
+    1,
+    2,
+    2
+   ],
+   "lang": "preveri",
+   "y": "Ročno risana zgodba o sočutju in prijateljstvu.",
+   "q": "Marcelino Pan y Vino (TV series)",
+   "src": "v4",
+   "old": 1,
+   "yr": 2000,
+   "alani": {
+    "u": "https://www.alaniroots.com/risanke/marcelino-kruh-in-vino",
+    "l": "stran risanke"
+   }
+  },
+  {
+   "t": "Roli Poli Oli",
+   "o": "Rolie Polie Olie, 1998",
+   "e": "🤖",
+   "a": [
+    2,
+    6
+   ],
+   "p": [
+    "rtv",
+    "yt"
+   ],
+   "r": [
+    2,
+    3,
+    3,
+    3,
+    2,
+    2,
+    1
+   ],
+   "lang": "sinh",
+   "y": "Okrogli robotek in družina; slovensko sinhronizacijo je pripravila RTV Slovenija, predvajano na Živ žavu.",
+   "q": "Rolie Polie Olie",
+   "src": "v4",
+   "old": 1,
+   "yr": 1998,
+   "alani": {
+    "u": "https://www.alaniroots.com/risanke/roli-poli-oli",
+    "l": "stran risanke"
+   }
+  },
+  {
+   "t": "Jajo in Pajo",
+   "o": "Jája a Pája, 1987",
+   "e": "🐣",
+   "a": [
+    2,
+    6
+   ],
+   "p": [
+    "yt"
+   ],
+   "r": [
+    1,
+    2,
+    2,
+    2,
+    1,
+    1,
+    1
+   ],
+   "lang": "sinh",
+   "y": "Češka lutkovna serija o bratcih na kmetiji pri dedku; 26 epizod po 8–9 minut, zelo počasna.",
+   "q": "Jája a Pája",
+   "src": "v4",
+   "old": 1,
+   "yr": 1987,
+   "alani": {
+    "u": "https://www.alaniroots.com/risanke/jajo-in-pajo",
+    "l": "stran risanke"
+   }
+  },
+  {
+   "t": "Simsala Grimm",
+   "o": "Simsala Grimm, 1999",
+   "e": "📖",
+   "a": [
+    4,
+    9
+   ],
+   "p": [
+    "yt"
+   ],
+   "r": [
+    3,
+    3,
+    4,
+    3,
+    2,
+    3,
+    3
+   ],
+   "lang": "sinh",
+   "y": "Klasične pravljice bratov Grimm, ki jih spremljata Yoyo in Doc Croc.",
+   "q": "Simsala Grimm",
+   "src": "v4",
+   "old": 1,
+   "yr": 1999,
+   "w": "Pravljice imajo čarovnice in volkove; Alani jo uvršča med zmerno stimulativne.",
+   "alani": {
+    "u": "https://www.alaniroots.com/risanke/simsala-grimm",
+    "l": "stran risanke"
+   }
+  },
+  {
+   "t": "Želodko Superca",
+   "o": "stop-motion serija",
+   "e": "🌰",
+   "a": [
+    3,
+    7
+   ],
+   "p": [
+    "yt"
+   ],
+   "r": [
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1
+   ],
+   "lang": "preveri",
+   "y": "Risanka »stare šole«: izjemno počasen tempo in topla stop-motion tehnika z lutkami iz naravnih materialov.",
+   "q": "Želodko Superca",
+   "src": "v4",
+   "alani": {
+    "u": "https://www.alaniroots.com/risanke/zelodko-superca",
+    "l": "stran risanke"
+   }
+  },
+  {
+   "t": "Tabaluga",
+   "o": "Tabaluga, 1997",
+   "e": "🐉",
+   "a": [
+    5,
+    10
+   ],
+   "p": [
+    "yt"
+   ],
+   "r": [
+    3,
+    3,
+    4,
+    3,
+    2,
+    3,
+    3
+   ],
+   "lang": "preveri",
+   "y": "Mali zmaj varuje svojo deželo; narava, pogum in odgovornost.",
+   "q": "Tabaluga (TV series)",
+   "src": "v4",
+   "old": 1,
+   "yr": 1997,
+   "w": "Zlobni Arktos in ledeni prizori so lahko napeti.",
+   "alani": {
+    "u": "https://www.alaniroots.com/risanke",
+    "l": "omenjena v katalogu"
+   }
+  },
+  {
+   "t": "Eli in Fani",
+   "o": "risanka na RTV 365",
+   "e": "🐘",
+   "a": [
+    3,
+    6
+   ],
+   "p": [
+    "rtv",
+    "yt"
+   ],
+   "r": [
+    2,
+    2,
+    3,
+    2,
+    1,
+    2,
+    1
+   ],
+   "lang": "preveri",
+   "y": "Na voljo na RTV 365 v profilu Živ žav in na YouTubu v angleščini.",
+   "q": "Eli in Fani",
+   "src": "v4",
+   "w": "Ocena dražljajev je ocena na daljavo — preveri ob prvem ogledu.",
+   "alani": {
+    "u": "https://www.alaniroots.com/risanke",
+    "l": "omenjena v katalogu"
+   }
+  },
+  {
+   "t": "Medvedek",
+   "o": "Little Bear, Maurice Sendak, 1995",
+   "e": "🧸",
+   "a": [
+    2,
+    6
+   ],
+   "p": [
+    "yt"
+   ],
+   "r": [
+    1,
+    2,
+    3,
+    2,
+    1,
+    1,
+    1
+   ],
+   "lang": "preveri",
+   "y": "Nežne zgodbice o medvedku in prijateljih po Mauriceu Sendaku; zelo mirna.",
+   "q": "Little Bear (TV series)",
+   "src": "v4",
+   "old": 1,
+   "yr": 1995,
+   "alani": {
+    "u": "https://www.alaniroots.com/risanke",
+    "l": "omenjena v katalogu"
+   }
+  },
+  {
+   "t": "Mišek Tip",
+   "o": "Topo Tip, 2008",
+   "e": "🐭",
+   "a": [
+    2,
+    5
+   ],
+   "p": [
+    "yt"
+   ],
+   "r": [
+    2,
+    3,
+    4,
+    3,
+    2,
+    2,
+    1
+   ],
+   "lang": "preveri",
+   "y": "Mišek in družina v vsakdanjih situacijah, ki jih pozna vsak malček.",
+   "q": "Topo Tip",
+   "src": "v4",
+   "yr": 2008,
+   "alani": {
+    "u": "https://www.alaniroots.com/risanke",
+    "l": "omenjena v katalogu"
+   }
+  },
+  {
+   "t": "Tvidi in Puhek",
+   "o": "Tweedy & Fluff",
+   "e": "🧵",
+   "a": [
+    3,
+    6
+   ],
+   "p": [
+    "rtv",
+    "tvslo"
+   ],
+   "r": [
+    1,
+    2,
+    3,
+    2,
+    1,
+    1,
+    1
+   ],
+   "lang": "sinh",
+   "y": "Petminutna britanska serija po slikanici Corrinne Averiss: majhno bitje iz blaga dobi novega prijatelja.",
+   "q": "Tweedy & Fluff",
+   "src": "v4",
+   "yr": 2023,
+   "s": [
+    {
+     "n": "RTV Živ žav – Risanke",
+     "u": "https://ziv-zav.rtvslo.si/risanke"
+    },
+    {
+     "n": "RTV Živ žav – Adventni koledar",
+     "u": "https://ziv-zav.rtvslo.si/za-starse-in-mentorje/aktualno/adventni-koledar-na-rtv-ziv-zav-vsak-dan-novo-nadaljevanje-risanke/801719"
+    }
+   ]
+  },
+  {
+   "t": "Zdravnica Mica",
+   "o": "poučna serija o zdravju",
+   "e": "🩺",
+   "a": [
+    4,
+    8
+   ],
+   "p": [
+    "rtv",
+    "tvslo"
+   ],
+   "r": [
+    2,
+    2,
+    4,
+    2,
+    1,
+    2,
+    2
+   ],
+   "lang": "sinh",
+   "y": "Zdravnica in pomočnik Tinko otrokom razložita bolezni in telo.",
+   "q": "Zdravnica Mica",
+   "src": "v4",
+   "w": "Teme so resne (npr. »Kaj je rak?«) — glej skupaj in se pogovori; serija je sprožila tudi pritožbo, RTV pa jo je zagovarjala.",
+   "s": [
+    {
+     "n": "RTV Živ žav – Risanke",
+     "u": "https://ziv-zav.rtvslo.si/risanke"
+    },
+    {
+     "n": "Zdravnica Mica: Kaj je rak?",
+     "u": "https://ziv-zav.rtvslo.si/predvajaj/zdravnica-mica/175045017"
+    }
+   ]
+  },
+  {
+   "t": "Ernest in Celestinca",
+   "o": "Ernest & Célestine",
+   "e": "🐻",
+   "a": [
+    3,
+    7
+   ],
+   "p": [
+    "rtv",
+    "tvslo"
+   ],
+   "r": [
+    2,
+    2,
+    3,
+    2,
+    1,
+    2,
+    1
+   ],
+   "lang": "sinh",
+   "y": "Medved Ernest in miška Celestinca; akvarelna risba in nežne zgodbe.",
+   "q": "Ernest & Celestine (TV series)",
+   "src": "v4",
+   "yr": 2017,
+   "s": [
+    {
+     "n": "RTV Živ žav – Risanke",
+     "u": "https://ziv-zav.rtvslo.si/risanke"
+    }
+   ]
+  },
+  {
+   "t": "Mimi in Liza",
+   "o": "Mimi & Lisa",
+   "e": "🌻",
+   "a": [
+    4,
+    8
+   ],
+   "p": [
+    "rtv"
+   ],
+   "r": [
+    1,
+    2,
+    3,
+    2,
+    1,
+    1,
+    1
+   ],
+   "lang": "sinh",
+   "y": "Slovaška serija o slepi deklici Mimi in prijateljici Lizi; domišljija in drugačnost.",
+   "q": "Mimi & Lisa",
+   "src": "v4",
+   "yr": 2013,
+   "s": [
+    {
+     "n": "RTV Živ žav – Posebne epizode risank",
+     "u": "https://ziv-zav.rtvslo.si/oddaja/praznicne-risanke/173251386"
+    }
+   ]
+  },
+  {
+   "t": "Zverjašček",
+   "o": "The Gruffalo's Child, 2011",
+   "e": "🦔",
+   "a": [
+    3,
+    7
+   ],
+   "p": [
+    "rtv"
+   ],
+   "r": [
+    1,
+    2,
+    3,
+    2,
+    1,
+    1,
+    2
+   ],
+   "lang": "sinh",
+   "y": "Nadaljevanje Zverjasca (Gruffala): mala zverica gre ponoči v gozd.",
+   "q": "The Gruffalo's Child",
+   "src": "v4",
+   "yr": 2011,
+   "w": "Nočni gozd je za najmlajše rahlo napet.",
+   "s": [
+    {
+     "n": "RTV Živ žav – Posebne epizode risank",
+     "u": "https://ziv-zav.rtvslo.si/oddaja/praznicne-risanke/173251386"
+    }
+   ]
+  },
+  {
+   "t": "Bi se gnetli na tej metli?",
+   "o": "Room on the Broom, 2012",
+   "e": "🧹",
+   "a": [
+    3,
+    7
+   ],
+   "p": [
+    "rtv"
+   ],
+   "r": [
+    2,
+    3,
+    3,
+    2,
+    1,
+    2,
+    2
+   ],
+   "lang": "sinh",
+   "y": "Čarovnica na metlo jemlje nove prijatelje; po slikanici Julie Donaldson.",
+   "q": "Room on the Broom (film)",
+   "src": "v4",
+   "yr": 2012,
+   "w": "Zmaj, ki hoče pojesti čarovnico — kratko napeto.",
+   "s": [
+    {
+     "n": "RTV Živ žav – Posebne epizode risank",
+     "u": "https://ziv-zav.rtvslo.si/oddaja/praznicne-risanke/173251386"
+    }
+   ]
+  },
+  {
+   "t": "Zog in leteča zdravnika",
+   "o": "Zog and the Flying Doctors, 2020",
+   "e": "🐲",
+   "a": [
+    3,
+    7
+   ],
+   "p": [
+    "rtv"
+   ],
+   "r": [
+    2,
+    3,
+    3,
+    2,
+    1,
+    2,
+    1
+   ],
+   "lang": "sinh",
+   "y": "Zmajček Zog in princesa kot leteča zdravnika; po Julii Donaldson.",
+   "q": "Zog and the Flying Doctors",
+   "src": "v4",
+   "yr": 2020,
+   "s": [
+    {
+     "n": "RTV Živ žav – Posebne epizode risank",
+     "u": "https://ziv-zav.rtvslo.si/oddaja/praznicne-risanke/173251386"
+    }
+   ]
+  },
+  {
+   "t": "Mišji razbojnik",
+   "o": "The Highway Rat, 2017",
+   "e": "🐀",
+   "a": [
+    3,
+    7
+   ],
+   "p": [
+    "rtv"
+   ],
+   "r": [
+    2,
+    3,
+    3,
+    2,
+    1,
+    2,
+    2
+   ],
+   "lang": "sinh",
+   "y": "Podgana razbojnik krade hrano popotnikom, dokler je ne prelisiči raca; po Julii Donaldson.",
+   "q": "The Highway Rat",
+   "src": "v4",
+   "yr": 2017,
+   "s": [
+    {
+     "n": "RTV Živ žav – Posebne epizode risank",
+     "u": "https://ziv-zav.rtvslo.si/oddaja/praznicne-risanke/173251386"
+    }
+   ]
+  },
+  {
+   "t": "Sneženi mož in snežni kuža",
+   "o": "The Snowman and the Snowdog, 2012",
+   "e": "🐶",
+   "a": [
+    3,
+    10
+   ],
+   "p": [
+    "rtv"
+   ],
+   "r": [
+    1,
+    2,
+    1,
+    2,
+    1,
+    1,
+    1
+   ],
+   "lang": "brez",
+   "y": "Nadaljevanje klasike Sneženi mož, brez besed in s čudovito glasbo.",
+   "q": "The Snowman and the Snowdog",
+   "src": "v4",
+   "yr": 2012,
+   "w": "Na začetku žalosten prizor (pes umre).",
+   "s": [
+    {
+     "n": "RTV Živ žav – Posebne epizode risank",
+     "u": "https://ziv-zav.rtvslo.si/oddaja/praznicne-risanke/173251386"
+    }
+   ]
+  },
+  {
+   "t": "Uka in Čiv gresta v širni svet",
+   "o": "posebna epizoda na RTV 365",
+   "e": "🦉",
+   "a": [
+    4,
+    8
+   ],
+   "p": [
+    "rtv"
+   ],
+   "r": [
+    2,
+    2,
+    3,
+    2,
+    1,
+    2,
+    2
+   ],
+   "lang": "sinh",
+   "y": "Zgodba o sovici, ki pride na svet sredi hudega neurja v obmorskem močvirju.",
+   "q": "Uka in Čiv",
+   "src": "v4",
+   "yr": 2026,
+   "w": "Neurje na začetku je lahko napeto.",
+   "s": [
+    {
+     "n": "Posebne epizode risank: Uka in Čiv",
+     "u": "https://ziv-zav.rtvslo.si/predvajaj/posebne-epizode-risank/174685373"
+    }
+   ]
+  },
+  {
+   "t": "Viking Viki",
+   "o": "Vic the Viking / Wickie",
+   "e": "⛵",
+   "a": [
+    4,
+    9
+   ],
+   "p": [
+    "voyo"
+   ],
+   "r": [
+    3,
+    3,
+    4,
+    3,
+    2,
+    3,
+    3
+   ],
+   "lang": "sinh",
+   "y": "Pametni vikinški deček, ki težave rešuje z glavo namesto z mečem.",
+   "q": "Vicky the Viking",
+   "src": "v4",
+   "old": 1,
+   "yr": 1974,
+   "w": "Pirati in morske nevarnosti.",
+   "s": [
+    {
+     "n": "24ur: Najbolj priljubljene risanke na VOYO",
+     "u": "https://www.24ur.com/tv-oddaje/najbolj-priljubljene-risanke-na-voyo-zabava-za-otroke-in-druzino.html"
+    }
+   ]
+  },
+  {
+   "t": "Zafari",
+   "o": "Zafari, 2018",
+   "e": "🦓",
+   "a": [
+    3,
+    6
+   ],
+   "p": [
+    "voyo",
+    "oto"
+   ],
+   "r": [
+    2,
+    3,
+    3,
+    4,
+    2,
+    2,
+    1
+   ],
+   "lang": "sinh",
+   "y": "Živali z nenavadnimi vzorci kožuha; o sprejemanju drugačnosti.",
+   "q": "Zafari (TV series)",
+   "src": "v4",
+   "yr": 2018,
+   "s": [
+    {
+     "n": "24ur: Zafari na VOYO",
+     "u": "https://www.24ur.com/tv-oddaje/zafari-cudovita-risanka-ob-kateri-otroci-vzljubijo-drugacnost.html"
+    }
+   ]
+  },
+  {
+   "t": "Dr. Panda",
+   "o": "Dr. Panda",
+   "e": "🐼",
+   "a": [
+    2,
+    5
+   ],
+   "p": [
+    "voyo"
+   ],
+   "r": [
+    3,
+    3,
+    4,
+    4,
+    2,
+    3,
+    1
+   ],
+   "lang": "sinh",
+   "y": "Panda zdravnik, kuhar, gasilec … igre vlog za malčke.",
+   "q": "Dr. Panda",
+   "src": "v4",
+   "s": [
+    {
+     "n": "VOYO blog – Za otroke",
+     "u": "https://voyo.si/blog/za-otroke"
+    }
+   ]
+  },
+  {
+   "t": "Blaze in pošastni stroji",
+   "o": "Blaze and the Monster Machines",
+   "e": "🛻",
+   "a": [
+    3,
+    6
+   ],
+   "p": [
+    "nick"
+   ],
+   "r": [
+    5,
+    5,
+    4,
+    5,
+    4,
+    5,
+    2
+   ],
+   "lang": "sinh",
+   "y": "Pošastni tovornjaki in osnovna znanost (sile, hitrost).",
+   "q": "Blaze and the Monster Machines",
+   "src": "v4",
+   "yr": 2014,
+   "w": "Alani jo označuje kot visoko stimulativno: dirke, hrup, hiter tempo.",
+   "alani": {
+    "u": "https://www.alaniroots.com/risanke",
+    "l": "v katalogu označena kot visoka stimulacija"
+   }
+  },
+  {
+   "t": "Oddbods",
+   "o": "Oddbods",
+   "e": "🟣",
+   "a": [
+    4,
+    9
+   ],
+   "p": [
+    "yt"
+   ],
+   "r": [
+    5,
+    5,
+    1,
+    5,
+    4,
+    5,
+    2
+   ],
+   "lang": "brez",
+   "y": "Sedem barvitih bitij v kratkih komičnih epizodah brez besed.",
+   "q": "Oddbods",
+   "src": "v4",
+   "yr": 2014,
+   "w": "Alani jo označuje kot visoko stimulativno: glasni učinki, hiter tempo.",
+   "alani": {
+    "u": "https://www.alaniroots.com/risanke",
+    "l": "v katalogu označena kot visoka stimulacija"
+   }
+  },
+  {
+   "t": "Beyblade X",
+   "o": "Beyblade X, 2023",
+   "e": "🌀",
+   "a": [
+    8,
+    10
+   ],
+   "p": [
+    "yt"
+   ],
+   "r": [
+    5,
+    5,
+    5,
+    5,
+    5,
+    5,
+    4
+   ],
+   "lang": "preveri",
+   "y": "Turnirji vrtavk; tesno povezana s prodajo igrač.",
+   "q": "Beyblade X",
+   "src": "v4",
+   "yr": 2023,
+   "w": "Alani jo označuje kot visoko stimulativno; dvoboji in kričanje.",
+   "alani": {
+    "u": "https://www.alaniroots.com/risanke",
+    "l": "v katalogu označena kot visoka stimulacija"
+   }
+  },
+  {
+   "t": "Yu-Gi-Oh! Arc-V",
+   "o": "Yu-Gi-Oh! Arc-V",
+   "e": "🃏",
+   "a": [
+    9,
+    10
+   ],
+   "p": [
+    "yt"
+   ],
+   "r": [
+    5,
+    5,
+    5,
+    5,
+    5,
+    5,
+    4
+   ],
+   "lang": "preveri",
+   "y": "Dvoboji s kartami; za starejše šolarje.",
+   "q": "Yu-Gi-Oh! Arc-V",
+   "src": "v4",
+   "yr": 2014,
+   "w": "Alani jo označuje kot visoko stimulativno; spopadi in bliski.",
+   "alani": {
+    "u": "https://www.alaniroots.com/risanke",
+    "l": "v katalogu označena kot visoka stimulacija"
+   }
   }
  ],
- "review": []
+ "review": [
+  {
+   "t": "Cmokci",
+   "o": "",
+   "kje": "RTV SLO, za 3+",
+   "zakaj": "vir: Alani katalog, RTV Živ žav"
+  },
+  {
+   "t": "Medved Bojan",
+   "o": "",
+   "kje": "brez dialogov",
+   "zakaj": "vir: Alani katalog"
+  },
+  {
+   "t": "Cofek",
+   "o": "",
+   "kje": "RTV Živ žav, Sloflix",
+   "zakaj": "vir: Alani katalog"
+  },
+  {
+   "t": "Palček Smuk",
+   "o": "",
+   "kje": "klasika o naravi in gozdu",
+   "zakaj": "vir: Alani katalog"
+  },
+  {
+   "t": "Medvedek Uhec",
+   "o": "",
+   "kje": "",
+   "zakaj": "vir: Alani katalog"
+  },
+  {
+   "t": "Cofko Cof",
+   "o": "",
+   "kje": "",
+   "zakaj": "vir: Alani katalog"
+  },
+  {
+   "t": "Mali Huhu",
+   "o": "",
+   "kje": "RTV Živ žav",
+   "zakaj": "vir: RTV Živ žav – Risanke"
+  },
+  {
+   "t": "Kocke",
+   "o": "",
+   "kje": "RTV Živ žav",
+   "zakaj": "vir: RTV Živ žav – Risanke"
+  },
+  {
+   "t": "Reaktivčki",
+   "o": "",
+   "kje": "RTV Živ žav",
+   "zakaj": "vir: RTV Živ žav – Risanke"
+  },
+  {
+   "t": "Brina",
+   "o": "",
+   "kje": "RTV Živ žav",
+   "zakaj": "vir: RTV Živ žav – Risanke"
+  },
+  {
+   "t": "Lenina kmetija",
+   "o": "",
+   "kje": "RTV Živ žav",
+   "zakaj": "vir: RTV Živ žav – Risanke"
+  },
+  {
+   "t": "Samo in Julija",
+   "o": "",
+   "kje": "RTV Živ žav",
+   "zakaj": "vir: RTV Živ žav – Risanke"
+  },
+  {
+   "t": "Obalna straža",
+   "o": "",
+   "kje": "RTV Živ žav",
+   "zakaj": "vir: RTV Živ žav – Risanke"
+  },
+  {
+   "t": "Šampion Jon",
+   "o": "",
+   "kje": "RTV Živ žav",
+   "zakaj": "vir: RTV Živ žav – Risanke"
+  },
+  {
+   "t": "Kitka in Gospod Nespečko",
+   "o": "",
+   "kje": "RTV Živ žav",
+   "zakaj": "vir: RTV Živ žav – Risanke"
+  },
+  {
+   "t": "Svit in Otok ptic",
+   "o": "",
+   "kje": "RTV Živ žav",
+   "zakaj": "vir: RTV Živ žav – Risanke"
+  },
+  {
+   "t": "Ostrižek Mižek",
+   "o": "",
+   "kje": "posebna epizoda",
+   "zakaj": "vir: RTV Živ žav – Posebne epizode"
+  },
+  {
+   "t": "Tigrček Taček",
+   "o": "",
+   "kje": "posebna epizoda",
+   "zakaj": "vir: RTV Živ žav – Posebne epizode"
+  },
+  {
+   "t": "Palčič",
+   "o": "",
+   "kje": "posebna epizoda",
+   "zakaj": "vir: RTV Živ žav – Posebne epizode"
+  },
+  {
+   "t": "Prava Pepelka",
+   "o": "",
+   "kje": "posebna epizoda",
+   "zakaj": "vir: RTV Živ žav – Posebne epizode"
+  },
+  {
+   "t": "Titina in Mimi in gorski zmaj",
+   "o": "",
+   "kje": "posebna epizoda",
+   "zakaj": "vir: RTV Živ žav – Posebne epizode"
+  }
+ ]
 }
