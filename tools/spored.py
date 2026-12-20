@@ -8,7 +8,7 @@ from zoneinfo import ZoneInfo
 TZ = ZoneInfo("Europe/Ljubljana")
 CH = {"tvs1": "TV SLO 1", "tvs2": "TV SLO 2"}
 ITEM = re.compile(r"addToCalendar\.ics\(\{title: '((?:[^'\\]|\\.)*)',start: new Date\('(\d{4}-\d\d-\d\d \d\d:\d\d:\d\d)'.*?description: '((?:[^'\\]|\\.)*)'\}\)", re.S)
-CARTOON = re.compile(r"risank|risan[ia] (film|serija)|animiran", re.I)
+CARTOON = re.compile(r"risank|risan[ia] (film|serija)|animiran|lutkovn|otroška (oddaja|serija|nanizanka)|otroški (film|program)|za otroke|mladinsk[ai] (serija|nanizanka|film)", re.I)
 
 def fetch(ch, day):
     req = urllib.request.Request(f"https://www.rtvslo.si/tv/spored/{ch}/{day}", headers={"User-Agent": "Mozilla/5.0 (risanke spored)"})
@@ -38,7 +38,35 @@ def parse(html, ch):
         out.append({"ch": CH[ch], "start": st.isoformat(), "end": end.isoformat(), "name": name, "ep": ep, "title": t, "desc": ds[:300]})
     return out
 
+KIDS = re.compile(r"nick|cartoon|minimax|jim|duck|baby|disney|boomer|kid|junior|otro|teen", re.I)
+
+def siol_probe():
+    """Začasno: izpiše otroške kanale na tv-spored.siol.net in kos sporeda enega, da vidimo zgradbo."""
+    req = urllib.request.Request("https://tv-spored.siol.net/", headers={"User-Agent": "Mozilla/5.0 (risanke spored)"})
+    home = urllib.request.urlopen(req, timeout=30).read().decode("utf-8", "replace")
+    slugs = sorted(set(re.findall(r'/kanal/([A-Za-z0-9_-]+)', home)))
+    print("SIOL kanali:", slugs, file=sys.stderr)
+    kids = [k for k in slugs if KIDS.search(k)]
+    print("SIOL otroški:", kids, file=sys.stderr)
+    day = datetime.now(TZ).date()
+    for k in kids[:6]:
+        req = urllib.request.Request(f"https://tv-spored.siol.net/kanal/{k}/datum/{day:%Y%m%d}", headers={"User-Agent": "Mozilla/5.0 (risanke spored)"})
+        p = urllib.request.urlopen(req, timeout=30).read().decode("utf-8", "replace")
+        n = len(re.findall(rf"/kanal/{re.escape(k)}/oddaja/", p))
+        print(f"SIOL {k}: {len(p)} B, povezav na oddaje {n}, prazno={'ni sporeda' in p}", file=sys.stderr)
+    for k in kids:
+        req = urllib.request.Request(f"https://tv-spored.siol.net/kanal/{k}/datum/{day:%Y%m%d}", headers={"User-Agent": "Mozilla/5.0 (risanke spored)"})
+        p = urllib.request.urlopen(req, timeout=30).read().decode("utf-8", "replace")
+        i = p.find(f"/kanal/{k}/oddaja/")
+        if i >= 0:
+            print(f"SIOL vzorec {k}:", p[max(0, i - 1500):i + 2500].replace("\n", " "), file=sys.stderr)
+            break
+
 def main():
+    try:
+        siol_probe()
+    except Exception as e:
+        print("SIOL probe napaka", e, file=sys.stderr)
     now = datetime.now(TZ)
     items, ok = [], 0
     for d in (now.date(), now.date() + timedelta(days=1)):
