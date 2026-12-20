@@ -136,6 +136,16 @@ main{padding:18px 0 34px}
 .pk button+button{background:color-mix(in srgb,var(--mint) 24%,var(--card))}
 .pk b{font:800 22px "Baloo 2",sans-serif}
 .pk span{font-weight:600;color:var(--mute);font-size:14px}
+.air{border:2.5px solid var(--ink);border-radius:18px;background:var(--card);padding:10px 14px;margin-bottom:14px;box-shadow:0 3px 0 var(--ink)}
+.air h3{font-size:15px;margin:0 0 4px;display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.air .live{background:var(--hot);color:#fff;border-radius:999px;padding:1px 9px;font-size:11px;letter-spacing:.04em}
+.air .it{display:flex;gap:6px 10px;align-items:center;flex-wrap:wrap;padding:5px 0;border:0;background:none;text-align:left;width:100%;font:inherit;color:inherit}
+.air button.it{cursor:pointer}.air button.it:hover .nm{text-decoration:underline}
+.air time{font-weight:800;font-variant-numeric:tabular-nums}
+.air .nm{font-weight:800}.air .ep,.air .ch{color:var(--mute);font-size:13px}
+.air .st{color:var(--sun);letter-spacing:1px}.air .nr{font-size:12px;color:var(--mute)}
+.air details summary{cursor:pointer;font-size:13px;font-weight:800;color:var(--grape);margin-top:4px}
+.air .src{font-size:11px;color:var(--mute);margin:4px 0 0}
 .banner{background:var(--hot);color:#fff;border-radius:18px;padding:12px 16px;margin-bottom:14px;font-weight:800}
 .lhead{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:4px 16px;margin:0 0 14px}
 .cnt{font:800 22px "Baloo 2",sans-serif;margin:0}
@@ -333,6 +343,7 @@ footer .wrap{border-top:2px dashed currentColor;padding-top:16px}
 <main class="wrap">
   <div class="pick" id="pick" hidden><h2 data-i="pickH"></h2><div class="pk"><button data-m="r"><b data-i="byR"></b><span data-i="pickR"></span></button><button data-m="p"><b data-i="byP"></b><span data-i="pickP"></span></button><button data-m="t" class="pt"><b data-i="tonight"></b><span data-i="pickT"></span></button></div></div>
   <div id="banner"></div>
+  <div id="air"></div>
   <div class="lhead"><div><p class="cnt" id="cnt">…</p><p class="upd" id="upd"></p></div><div class="view" role="group"><button data-v="grid" aria-pressed="true"><span aria-hidden="true">▦</span> <span data-i="vGrid"></span></button><button data-v="list" aria-pressed="false"><span aria-hidden="true">☰</span> <span data-i="vList"></span></button></div></div>
   <div class="grid" id="list"></div>
   <details class="rev" id="rev" hidden><summary data-i="revH"></summary><p style="margin:6px 0 0;font-size:14px;color:var(--mute)" data-i="revP"></p><ul id="revl"></ul></details>
@@ -410,7 +421,8 @@ sl:{title:"Kaj naj gleda otrok?",doc:"Kaj naj gleda otrok",
  CR:[["slo","🇸🇮 Slovenščina"],["ads","📢 Brez oglasov"],["kid","🔒 Otroški profil in nadzor"],["auto","⏭️ Brez samodejnega predvajanja"],["price","💰 Cena"],["calm","🌿 Mirnost ponudbe"]],
  na:"ni podatka",scoreA:s=>`Ocena ${s} od 5`,crit:"Merila ocene",calmX:n=>n?`Povprečje ${n} risank s te strani.`:"Na tej strani ni risank tega ponudnika.",
  onProv:n=>`Risanke pri tem ponudniku (${n})`,showOnly:n=>`Pokaži samo risanke pri ponudniku ${n}`,srcs:"📚 Viri:",noSrc:"uradnih podatkov o ponudniku nismo našli.",
- loadErr:"Podatkov ni bilo mogoče naložiti — osvežite stran."},
+ loadErr:"Podatkov ni bilo mogoče naložiti — osvežite stran.",
+ airNow:"Zdaj na TV",airNext:"Naslednja risanka na TV",airLive:"V ŽIVO",airMore:n=>`Danes in jutri še na sporedu (${n})`,airNR:"❔ še ni ocenjena",airTom:"jutri",airSrc:"Spored: RTV Slovenija, osvežuje se samodejno."},
 en:{title:"What should my child watch?",doc:"What should my child watch",
  sub:"Calm cartoons for children: calmness rating, bedtime suitability and where to watch them in Slovenia.",noteS:"ℹ️ How are cartoons rated?",
  search:"Search, e.g. Pokémon",searchL:"Search for a cartoon",
@@ -456,7 +468,8 @@ en:{title:"What should my child watch?",doc:"What should my child watch",
  CR:[["slo","🇸🇮 Slovenian language"],["ads","📢 No ads"],["kid","🔒 Kids' profile and controls"],["auto","⏭️ No autoplay"],["price","💰 Price"],["calm","🌿 Calmness of the offer"]],
  na:"no data",scoreA:s=>`Rating ${s} out of 5`,crit:"Rating criteria",calmX:n=>n?`Average of ${n} cartoons on this page.`:"No cartoons from this provider on this page.",
  onProv:n=>`Cartoons on this provider (${n})`,showOnly:n=>`Show only cartoons on ${n}`,srcs:"📚 Sources:",noSrc:"we found no official information about this provider.",
- loadErr:"Couldn't load the data — please refresh the page."}};
+ loadErr:"Couldn't load the data — please refresh the page.",
+ airNow:"On TV now",airNext:"Next cartoon on TV",airLive:"LIVE",airMore:n=>`Still on today and tomorrow (${n})`,airNR:"❔ not rated yet",airTom:"tomorrow",airSrc:"Schedule: RTV Slovenija, updated automatically."}};
 
 let LG=(()=>{const u=new URLSearchParams(location.search).get("lang");if(u=="en"||u=="sl")return u;try{return localStorage.getItem("risanke-lang")||"sl"}catch(e){return "sl"}})();
 const t=k=>I18N[LG][k];
@@ -610,7 +623,7 @@ function setMode(m){
 }
 function setLang(l){if(l==LG)return;LG=l;try{localStorage.setItem("risanke-lang",l)}catch(e){}
  const u=new URL(location);u.searchParams.delete("lang");history.replaceState(null,"",u);
- staticText();renderStatic();draw();}
+ staticText();renderStatic();draw();if(window.air)air();}
 document.querySelectorAll(".lang button").forEach(b=>b.addEventListener("click",()=>setLang(b.dataset.l)));
 document.querySelectorAll(".mb").forEach(b=>b.addEventListener("click",()=>setMode(b.dataset.m)));
 $("pick").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;if(b.dataset.m=="t"){$("tonight").click();return}setMode(b.dataset.m);const tg=$("ftog");if(getComputedStyle(tg).display!="none"&&tg.getAttribute("aria-expanded")!="true")tg.click();$("ctl").scrollIntoView({block:"start"})});
@@ -641,6 +654,21 @@ document.querySelectorAll(".view button").forEach(b=>b.addEventListener("click",
 $("list").addEventListener("click",e=>{if(VW!="list"||e.target.closest(".share,a,summary,.body"))return;const c=e.target.closest(".c");if(c)c.classList.toggle("open")});
 setView(VW);
 renderStatic();draw();
+// live TV schedule (spored.json is refreshed by a GitHub Action from the public RTV schedule)
+{const nz=s=>s.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"").replace(/[^a-z0-9]+/g,"");
+ const MT={};for(const d of D){MT[nz(d.t)]=d;for(const v of Object.values(d.pq||{}))MT[nz(v)]=d}
+ let SP=null;const tz={timeZone:"Europe/Ljubljana"},hm=x=>new Date(x).toLocaleTimeString("sl-SI",{...tz,hour:"2-digit",minute:"2-digit"}),day=x=>new Date(x).toLocaleDateString("sv-SE",tz);
+ const row=(x,today)=>{const d=MT[nz(x.name)],tm=`<time>${day(x.start)!=today?t("airTom")+" ":""}${hm(x.start)}</time>`,txt=`${tm}<span class="nm">${esc(d?L(d,"t"):x.name)}</span>${x.ep?`<span class="ep">${esc(x.ep)}</span>`:""}<span class="ch">${esc(x.ch)}</span>`;
+  return d?`<button class="it" data-s="${d.slug}" title="${esc(x.desc||"")}">${txt}<span class="st" aria-label="${t("calmA")(d.m)}">${"★".repeat(d.m)}</span>${bed(d)}</button>`:`<div class="it" title="${esc(x.desc||"")}">${txt}<span class="nr">${t("airNR")}</span></div>`};
+ window.air=()=>{const el=$("air");if(!SP||!SP.items){el.innerHTML="";return}
+  const now=Date.now(),today=day(now),it=SP.items.filter(x=>Date.parse(x.end)>now);
+  if(!it.length){el.innerHTML="";return}
+  const cur=it.filter(x=>Date.parse(x.start)<=now),rest=it.filter(x=>Date.parse(x.start)>now),head=cur.length?cur:rest.slice(0,1),more=cur.length?rest:rest.slice(1);
+  el.innerHTML=`<div class="air"><h3>📺 ${cur.length?t("airNow")+` <span class="live">${t("airLive")}</span>`:t("airNext")}</h3>${head.map(x=>row(x,today)).join("")}${more.length?`<details><summary>${t("airMore")(more.length)}</summary>${more.map(x=>row(x,today)).join("")}</details>`:""}<p class="src">${t("airSrc")}</p></div>`};
+ $("air").addEventListener("click",e=>{const b=e.target.closest("button.it");if(!b)return;const d=D.find(x=>x.slug==b.dataset.s);if(!d)return;
+  $("q").value=L(d,"t");draw();setTimeout(()=>{const c=document.getElementById("r-"+d.slug);c?.classList.add("hl","open");c?.scrollIntoView({block:"center",behavior:"smooth"})},60)});
+ fetch("spored.json",{cache:"no-store"}).then(r=>r.ok?r.json():null).then(j=>{SP=j;air()}).catch(()=>{});
+ setInterval(()=>air(),60000);}
 if(location.hash.startsWith("#r-")){const d=D.find(x=>"#r-"+x.slug==decodeURIComponent(location.hash));if(d){$("q").value=L(d,"t");draw();setTimeout(()=>{const el=document.getElementById("r-"+d.slug);el?.classList.add("hl","open");el?.scrollIntoView({block:"center"})},80)}}
 if(location.hash.startsWith("#prog-"))setTimeout(()=>document.querySelector(location.hash)?.scrollIntoView(),50);
 }).catch(e=>{console.error(e);$("cnt").textContent=t("loadErr")});

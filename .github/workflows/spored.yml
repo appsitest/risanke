@@ -1,0 +1,32 @@
+name: TV spored risank
+
+on:
+  schedule:
+    - cron: "23 */2 * * *"
+  push:
+    branches: [main]
+    paths: [tools/spored.py, .github/workflows/spored.yml]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: spored
+  cancel-in-progress: false
+
+jobs:
+  spored:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Preberi spored RTV SLO
+        run: python3 tools/spored.py
+      - name: Shrani spremembe
+        run: |
+          git add spored.json
+          if git diff --cached --quiet; then echo "Ni sprememb."; exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Posodobi TV spored risank"
+          git pull --rebase -q && git push

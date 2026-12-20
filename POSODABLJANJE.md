@@ -50,3 +50,7 @@ Vrstni red: zvočni učinki, glasba, količina govora, vizualna nasičenost, kon
 - Ko najdeš preverjeno stran risanke na platformi, jo dodaj kot `"pu": {"<ključ ponudnika>": "<URL>"}`. Če ima risanka pri ponudniku drug naslov (npr. Bluey = Brina na RTV), dodaj `"pq": {"rtv": "Brina"}`.
 - URL-jev ne ugibaj: dodaj samo tiste, ki jih najdeš v iskanju ali na strani ponudnika.
 - Jezik po ponudnikih: `lang` je privzeti jezik risanke; če je pri posameznem ponudniku drugačen (npr. na VOYO sinhronizirano, na YouTubu v izvirniku), dodaj `"pl": {"voyo": "sinh", "yt": "tuje"}`. Vrednosti: slo, sinh, brez, tuje, preveri. Samo s preverjenim virom.
+
+## TV spored
+- `spored.json` samodejno osvežuje workflow „TV spored risank“ (vsaki 2 uri) iz javnega sporeda RTV SLO. Ne urejaj ga ročno; pred pushem naredi `git pull --rebase`.
+- Risanke iz sporeda, ki jih še ni v `cartoons` (na strani piše »še ni ocenjena«), so dobri kandidati za dodajanje — preberi `spored.json` in jih oceni z viri.
