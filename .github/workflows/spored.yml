@@ -20,6 +20,14 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+      - name: Poišči spored Kanala OTO (začasno)
+        continue-on-error: true
+        run: |
+          for u in https://tv-spored.siol.net/kanal/oto https://tv-spored.siol.net/ https://www.24ur.com/tv-spored https://www.24ur.com/tv-spored/oto https://voyo.si/tv-spored https://www.tvprogram.si/ https://www.tvspored.si/ https://tvspored.24ur.com/; do
+            c=$(curl -sSL -A "Mozilla/5.0" -o p.html -w "%{http_code} %{url_effective}" "$u"); echo "== $u -> $c $(wc -c <p.html)"
+            grep -io '[^<>"]\{0,80\}oto[^<>"]\{0,80\}' p.html | grep -iv 'photo\|foto\|proto\|lotos\|otok\|kroto\|motor\|toto' | head -8
+            grep -o 'href="[^"]*\(oto\|spored\|kanal\)[^"]*"' p.html | sort -u | head -15
+          done
       - name: Preberi spored RTV SLO
         run: python3 tools/spored.py
       - name: Shrani spremembe
