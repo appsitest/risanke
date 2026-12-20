@@ -5,6 +5,12 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Kaj naj gleda otrok</title>
 <meta name="description" content="Vodič za starše po risankah za otroke v Sloveniji: ocena mirnosti, primernost pred spanjem in kje gledati. A parents' guide to calm cartoons in Slovenia.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Kaj naj gleda otrok? – mirne risanke za otroke">
+<meta property="og:description" content="Vodič za starše: ocena mirnosti, primernost pred spanjem in kje gledati risanke v Sloveniji.">
+<meta property="og:url" content="https://appsitest.github.io/risanke/">
+<meta property="og:image" content="https://appsitest.github.io/risanke/og.png">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📺</text></svg>">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
@@ -540,8 +546,10 @@ $("age").addEventListener("input",()=>{$("ageOn").checked=true;draw()});
 $("tonight").addEventListener("click",()=>{const was=$("tonight").getAttribute("aria-pressed")=="true";
  mode="r";on.clear();$("free").checked=false;eras.clear();beds.clear();$("q").value="";if(!was)beds.add("yes");draw()});
 $("list").addEventListener("click",async e=>{const b=e.target.closest(".share");if(!b)return;
- const d=D.find(x=>x.slug==b.dataset.s),u=location.origin+location.pathname+(LG=="en"?"?lang=en":"")+"#r-"+d.slug;
- try{if(navigator.share&&matchMedia("(pointer:coarse)").matches){await navigator.share({title:L(d,"t"),text:L(d,"y"),url:u});return}await navigator.clipboard.writeText(u);toast(t("copied"))}catch(err){if(err&&err.name=="AbortError")return;prompt(t("share"),u)}});
+ const d=D.find(x=>x.slug==b.dataset.s),gh=location.hostname.endsWith("github.io");
+ const u=gh?location.origin+location.pathname.replace(/[^/]*$/,"")+"r/"+d.slug+"/"+(LG=="en"?"en/":""):location.origin+location.pathname+(LG=="en"?"?lang=en":"")+"#r-"+d.slug;
+ const st=`${d.e||"🎬"} ${L(d,"t")} – ${t("ageT")(d.a[0],d.a[1])} · ${"⭐".repeat(d.m)} ${t("MOOD")[d.m].replace(/^\S+ /,"")}`;
+ try{if(navigator.share&&matchMedia("(pointer:coarse)").matches){await navigator.share({title:st,text:st+"\n"+L(d,"y"),url:u});return}await navigator.clipboard.writeText(u);toast(t("copied"))}catch(err){if(err&&err.name=="AbortError")return;prompt(t("share"),u)}});
 $("clr").addEventListener("click",()=>{on.clear();eras.clear();beds.clear();["ageOn","free"].forEach(i=>$(i).checked=false);$("q").value="";draw()});
 $("plist").addEventListener("click",e=>{
  const r=e.target.closest(".rl"),sh=e.target.closest(".pshow");

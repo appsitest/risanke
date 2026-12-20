@@ -42,4 +42,5 @@ Vrstni red: zvočni učinki, glasba, količina govora, vizualna nasičenost, kon
 - Na začetek seznamov `changes` in `changesEn` dodaj kratek opis sprememb, nastavi `updated` na današnji datum.
 - Spremembe naredi samo, če si kaj zares dopolnil. Sicer ne objavljaj ničesar.
 - Pred objavo preveri, da je `data.json` veljaven JSON in da vsaka risanka v `p` uporablja ključe, ki obstajajo v `platforms`.
+- Pred objavo zaženi `python3 tools/share_pages.py`, ki obnovi strani za deljenje v mapi `r/`. Če tega ne narediš, jih po objavi obnovi delovni tok »Strani za deljenje«.
 - Objavi z `git commit` in `git push origin main`. GitHub Pages se objavi sam.
