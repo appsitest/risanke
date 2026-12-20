@@ -1,6 +1,7 @@
 {
  "updated": "2026-12-20",
  "changes": [
+  "Dodan Mali Huhu (okvirna ocena po opisih RTV).",
   "Ocenjenih 11 risank iz TV sporeda: Zbiralec zvokov, Pokec, Mala kraljična, Minuta v muzeju, Pošastki ter okvirno (po opisu RTV) Slastne medvedje zgodbe, Kuhar Štef, Mini papirni dol, Kavboj Vili, Zmedi gre v Zakajzato in Tigrček Taček.",
   "Novo: »📺 Zdaj na TV« — kaj se trenutno predvaja na TV SLO (Živ žav) in kako mirno je.",
   "Jezik je zdaj ločen po ponudnikih: Heidi je na VOYO sinhronizirana v slovenščino; Mumini (Mumindol) so tudi na RTV Živ žav.",
@@ -5807,6 +5808,54 @@
    },
    "src": "v5",
    "lang": "sinh"
+  },
+  {
+   "t": "Mali Huhu",
+   "o": "tuja risanka na TV SLO (Živ žav)",
+   "e": "🦉",
+   "a": [
+    2,
+    6
+   ],
+   "p": [
+    "tvslo",
+    "rtv"
+   ],
+   "r": [
+    2,
+    3,
+    2,
+    2,
+    1,
+    3,
+    2
+   ],
+   "lang": "sinh",
+   "sl": 1,
+   "src": "v5",
+   "y": "Huhu in njegov prijatelj Pikec doživljata prijazne prigode: z biologinjo očistita onesnaženo jezero, pomagata, ko plaz zasuje železniški predor, in s prijatelji pojeta pesmice.",
+   "w": "Ocena je okvirna, narejena po opisih epizod v sporedu RTV — preverite jo ob prvem ogledu. Nekatere epizode imajo rahlo napete reševalne prizore (npr. snežni plaz).",
+   "q": "Mali Huhu",
+   "s": [
+    {
+     "n": "RTV SLO – TV spored, TV SLO 1 (19. 12. 2026): Huhu in božični vlak",
+     "u": "https://www.rtvslo.si/tv/spored/tvs1/2026-12-19"
+    },
+    {
+     "n": "RTV SLO – TV spored, TV SLO 1 (21. 12. 2026)",
+     "u": "https://www.rtvslo.si/tv/spored/tvs1/2026-12-21"
+    },
+    {
+     "n": "RTV 365 – Živ žav (3–8 let)",
+     "u": "https://365.rtvslo.si/oddaje/seznam/225?group=show_covers&imageType=poster&clip=show&page=za-otroke"
+    }
+   ],
+   "en": {
+    "t": "Mali Huhu",
+    "o": "foreign cartoon on TV SLO (Živ žav)",
+    "y": "Huhu and his friend Pikec have gentle adventures: they clean up a polluted lake with a biologist, help when an avalanche blocks a railway tunnel, and sing songs with friends.",
+    "w": "The rating is approximate, based on RTV's episode descriptions — check it the first time you watch. Some episodes have mildly tense rescue scenes (e.g. an avalanche)."
+   }
   }
  ],
  "review": [
@@ -5838,16 +5887,6 @@
    "en": {
     "kje": "",
     "zakaj": "source: Alani catalogue"
-   }
-  },
-  {
-   "t": "Mali Huhu",
-   "o": "",
-   "kje": "RTV Živ žav",
-   "zakaj": "vir: RTV Živ žav – Risanke",
-   "en": {
-    "kje": "RTV Živ žav",
-    "zakaj": "source: RTV Živ žav – Cartoons"
    }
   },
   {
@@ -5959,6 +5998,7 @@
   "Tuji TV kanali": "Foreign TV channels"
  },
  "changesEn": [
+  "Added Mali Huhu (approximate rating from RTV descriptions).",
   "Rated 11 cartoons from the TV schedule: The Sound Collector, Pocoyo, Little Princess, 1 Minute in a Museum, Momonsters, plus approximate ratings (from RTV descriptions) for six more.",
   "New: “📺 On TV now” — what's on TV SLO (Živ žav) right now and how calm it is.",
   "Language is now shown per provider: Heidi is dubbed into Slovenian on VOYO; Moomins (Mumindol) are also on RTV Živ žav.",
