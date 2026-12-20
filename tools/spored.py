@@ -90,9 +90,12 @@ def main():
             page = fetch_oto(d); o = parse_oto(page, d); items += o; ok += 1
             print("OTO", d, len(o), "oddaj")
             if not o:  # diagnostika za dnevnik, ko se zgradba strani spremeni
-                i = page.find("/kanal/oto/oddaja/")
-                print("OTO diag: prva povezava na oddajo pri", i, file=sys.stderr)
-                print(page[max(0, i - 1500):i + 1500] if i >= 0 else page[page.find("<main"):][:3000], file=sys.stderr)
+                hr = sorted(set(re.findall(r'href="([^"]*oto[^"]*)"', page)))
+                print("OTO diag: povezave", len(hr), hr[:25], file=sys.stderr)
+                m = re.search(r">\s*0[6-9][:.][0-5]\d\s*<", page)
+                i = m.start() if m else -1
+                print("OTO diag: prva ura pri", i, file=sys.stderr)
+                print(page[max(0, i - 1200):i + 1800] if i >= 0 else "", file=sys.stderr)
         except Exception as e:
             print("napaka OTO", d, e, file=sys.stderr)
     if not ok:
