@@ -128,6 +128,33 @@ header p{margin:6px auto 0;max-width:54ch;color:var(--mute);font-weight:600}
 .fab b{background:var(--pink);color:#fff;border-radius:999px;min-width:24px;height:24px;display:grid;place-items:center;font-size:13px;padding:0 6px}
 .fab b:empty{display:none}
 
+/* screen-time timer */
+.tmb{position:fixed;right:16px;bottom:16px;z-index:6;border:3px solid var(--ink);border-radius:999px;min-height:52px;padding:8px 16px;background:var(--sun);color:#2b2350;font:800 17px Nunito,sans-serif;box-shadow:0 4px 0 var(--ink);cursor:pointer;display:flex;gap:6px;align-items:center;font-variant-numeric:tabular-nums}
+.tmb.run{background:var(--mint)}.tmb.low{background:var(--pink);color:#fff}.tmb.pz{background:var(--card);color:var(--ink)}
+.tmd{border:3px solid var(--ink);border-radius:22px;padding:18px 18px 16px;width:min(440px,calc(100vw - 24px));max-height:calc(100dvh - 24px);background:var(--card);color:var(--ink);box-shadow:0 8px 0 var(--ink)}
+.tmd::backdrop{background:rgb(20 16 40/.5)}
+.tmd .th{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:8px}
+.tmd h2{margin:0;font-size:22px}
+.tmd .x{border:2px solid var(--ink);background:var(--card);color:var(--ink);border-radius:999px;width:38px;height:38px;font-size:18px;cursor:pointer;flex:none}
+.tmd .lb{font-weight:800;font-size:14px;color:var(--mute);margin:12px 0 6px}
+.tmd .row{display:flex;flex-wrap:wrap;gap:6px}
+.tmd .rec{background:var(--soft);border-radius:14px;padding:10px 12px;margin-top:10px;font-size:15px}
+.tmd .rec p{margin:4px 0 0;font-size:13px;color:var(--mute)}
+.tmd .used{font-weight:800;font-size:14px;margin-top:8px}.tmd .used.over{color:var(--hot)}
+.tmd .go{width:100%;margin-top:14px;border:3px solid var(--ink);background:var(--mint);color:#1d2340;border-radius:16px;min-height:52px;font:800 19px Nunito,sans-serif;cursor:pointer;box-shadow:0 4px 0 var(--ink)}
+.tmd .big{font:800 64px/1.1 Nunito,sans-serif;text-align:center;font-variant-numeric:tabular-nums;margin:6px 0 2px}
+.tmd .sub{text-align:center;color:var(--mute);font-weight:800;margin:0 0 10px}
+.tmd .pbar{height:10px;border-radius:10px;background:var(--soft);overflow:hidden;margin-bottom:12px}.tmd .pbar i{display:block;height:100%;background:var(--mint);transition:width 1s linear}
+.tmd .ctl3{display:grid;grid-template-columns:1fr 1fr 1fr;gap:6px}
+.tmd .ctl3 button{border:2.5px solid var(--ink);background:var(--card);color:var(--ink);border-radius:14px;min-height:48px;font:800 16px Nunito,sans-serif;cursor:pointer;box-shadow:0 3px 0 var(--ink)}
+.tmd .note{font-size:12px;color:var(--mute);margin:12px 0 0}
+.tmd .note a{color:var(--deep)}
+.tmd .lnk{border:0;background:none;color:var(--deep);text-decoration:underline;font:700 13px Nunito,sans-serif;cursor:pointer;padding:0;margin-top:6px}
+.tmo{position:fixed;inset:0;z-index:30;background:#2b2350;color:#fff;display:grid;place-items:center;text-align:center;padding:24px}
+.tmo[hidden]{display:none}
+.tmo b{font-size:90px;display:block;line-height:1}.tmo h2{font-size:30px;margin:12px 0 6px;color:#ffe9a8}.tmo p{font-size:19px;max-width:28em;margin:0 auto 22px}
+.tmo button{border:3px solid #fff;background:var(--sun);color:#2b2350;border-radius:999px;min-height:54px;padding:8px 28px;font:800 19px Nunito,sans-serif;cursor:pointer}
+
 /* list */
 main{padding:18px 0 34px}
 .pick{background:var(--card);border:3px solid var(--ink);border-radius:24px;padding:18px;margin-bottom:18px;box-shadow:0 5px 0 var(--grape)}
@@ -390,6 +417,9 @@ footer .wrap{border-top:2px dashed currentColor;padding-top:16px}
 </section>
 <div class="toast" id="toast" role="status"></div>
 <button class="top" id="top" tabindex="-1">⬆</button>
+<button class="tmb" id="tmb" aria-haspopup="dialog"><span aria-hidden="true">⏳</span><span id="tmbT"></span></button>
+<dialog class="tmd" id="tmd" aria-labelledby="tmH"><div id="tmc"></div></dialog>
+<div class="tmo" id="tmo" hidden role="alertdialog" aria-labelledby="tmoH"><div><b aria-hidden="true">🌙</b><h2 id="tmoH"></h2><p id="tmoP"></p><button id="tmoB"></button></div></div>
 <footer><div class="wrap" data-i="foot"></div></footer>
 
 <script>
@@ -641,7 +671,7 @@ function setMode(m){
 }
 function setLang(l){if(l==LG)return;LG=l;try{localStorage.setItem("risanke-lang",l)}catch(e){}
  const u=new URL(location);u.searchParams.delete("lang");history.replaceState(null,"",u);
- staticText();renderStatic();draw();if(window.air)air();}
+ staticText();renderStatic();draw();if(window.air)air();if(window.tmrDraw)tmrDraw();}
 document.querySelectorAll(".lang button").forEach(b=>b.addEventListener("click",()=>setLang(b.dataset.l)));
 document.querySelectorAll(".mb").forEach(b=>b.addEventListener("click",()=>setMode(b.dataset.m)));
 $("pick").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;if(b.dataset.m=="t"){$("tonight").click();return}setMode(b.dataset.m);window.openFilters?.();$("ctl").scrollIntoView({block:"start"})});
@@ -742,6 +772,79 @@ $("btop").addEventListener("click",()=>{scrollTo({top:Math.max(0,barTop()-8),beh
 $("best").addEventListener("click",e=>{const a=e.target.closest('a[href="#programi"]'),bt=e.target.closest(".bt");if(!a&&!bt)return;
  if(a)e.preventDefault();
  setTimeout(()=>{lock=0;setOpen(false);if(a){const el=$("programi");scrollTo({top:el.getBoundingClientRect().top+scrollY-10,behavior:"smooth"});history.replaceState(null,"","#programi")}},0)});
+}
+
+// screen-time timer (recommendations: Smernice za uporabo zaslonov ZZS/NIJZ 2021, WHO 2019)
+{
+const REC=[["0",0],["2",15,1],["3",20],["4",30],["5",45,1],["6",60],["10",90]];
+const AL={sl:{"0":"0–2 leti","2":"2 leti","3":"3 leta","4":"4 leta","5":"5 let","6":"6–9 let","10":"10–12 let"},en:{"0":"0–2 yrs","2":"2 yrs","3":"3 yrs","4":"4 yrs","5":"5 yrs","6":"6–9 yrs","10":"10–12 yrs"}};
+const TX={sl:{btn:"Časovnik",h:"⏳ Časovnik za risanke",age:"Starost otroka",rec:m=>m?`Priporočilo: največ <b>${m} min</b> zaslonov na dan`:"Priporočilo: <b>brez zaslonov</b>",
+ n0:"Do 2. leta zasloni niso priporočeni, tudi risanke ne. Če že, naj bo res kratko in skupaj z odraslim.",n25:"Od 2. do 5. leta manj kot 1 ura na dan, vedno ob prisotnosti odraslega.",nx:" Vrednost za to starost je okvirna (med priporočili NIJZ).",n6:"Velja za zabavo v prostem času, ne za šolsko delo.",
+ used:(u,l)=>`Danes že ${u} min · ostane še ${l} min`,over:u=>`Danes že ${u} min — dnevno priporočilo je doseženo.`,dur:"Koliko časa?",rest:l=>`⭐ ${l} min (preostanek)`,start:m=>`▶ Začni · ${m} min`,
+ pause:"⏸ Pavza",resume:"▶ Naprej",add:"+5 min",stop:"■ Ustavi",left:"do konca risank",paused:"na pavzi",warn:"Še 2 minuti risank ⏳",
+ endH:"Čas za risanke je potekel",endP:"Ugasni TV in pojdi se igrat, brat ali ven. 🌳",ok:"V redu 👍",close:"Zapri",clr:"Ponastavi današnji čas",
+ src:'Viri: <a href="https://nijz.si/wp-content/uploads/2022/11/uporaba_zaslonov_smernice_za_splet_150_vecje_ilustracije.pdf" target="_blank" rel="noopener">Smernice za uporabo zaslonov (Zdravniška zbornica Slovenije, NIJZ)</a> in <a href="https://www.who.int/news/item/24-04-2019-to-grow-up-healthy-children-need-to-sit-less-and-play-more" target="_blank" rel="noopener">SZO</a>. Pusti stran odprto, da te časovnik opozori; zaslon telefona ostane prižgan.'},
+en:{btn:"Timer",h:"⏳ Cartoon timer",age:"Child's age",rec:m=>m?`Recommended: at most <b>${m} min</b> of screens a day`:"Recommended: <b>no screens</b>",
+ n0:"Screens are not recommended before age 2, cartoons included. If at all, keep it very short and together with an adult.",n25:"Ages 2–5: less than 1 hour a day, always with an adult present.",nx:" The value for this age is approximate (between the Slovenian NIJZ figures).",n6:"Applies to leisure time, not schoolwork.",
+ used:(u,l)=>`Today so far ${u} min · ${l} min left`,over:u=>`Today so far ${u} min — the daily recommendation is reached.`,dur:"How long?",rest:l=>`⭐ ${l} min (remaining)`,start:m=>`▶ Start · ${m} min`,
+ pause:"⏸ Pause",resume:"▶ Resume",add:"+5 min",stop:"■ Stop",left:"of cartoons left",paused:"paused",warn:"2 minutes of cartoons left ⏳",
+ endH:"Cartoon time is over",endP:"Turn off the TV and go play, read or outside. 🌳",ok:"OK 👍",close:"Close",clr:"Reset today's time",
+ src:'Sources: <a href="https://nijz.si/wp-content/uploads/2022/11/uporaba_zaslonov_smernice_za_splet_150_vecje_ilustracije.pdf" target="_blank" rel="noopener">Slovenian screen-use guidelines (Medical Chamber of Slovenia, NIJZ)</a> and <a href="https://www.who.int/news/item/24-04-2019-to-grow-up-healthy-children-need-to-sit-less-and-play-more" target="_blank" rel="noopener">WHO</a>. Keep this page open so the timer can alert you; the phone screen stays on.'}};
+const X=k=>TX[LG][k],K="risanke-tmr",KU="risanke-used",today=()=>new Date().toLocaleDateString("sv");
+const ld=(k,d)=>{try{return JSON.parse(localStorage.getItem(k))||d}catch(e){return d}},sv=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}};
+let S=ld(K,{}),U=ld(KU,{d:today(),s:0}),dur=null,wl=null,ac=null,warned=false;
+const fixU=()=>{if(U.d!=today())U={d:today(),s:0}};
+const usedS=()=>{fixU();return U.s+(S.run?Math.max(0,Math.min(Date.now(),S.end)-S.seg)/1000:0)};
+const commit=()=>{if(S.run){fixU();U.s+=Math.max(0,Math.min(Date.now(),S.end)-S.seg)/1000;sv(KU,U)}};
+const ageKey=()=>{if(S.age)return S.age;if($("ageOn").checked){const a=+$("age").value;return a<2?"0":a<=5?String(a):a<=9?"6":"10"}return "4"};
+const recOf=k=>REC.find(r=>r[0]==k);
+const leftMs=()=>S.run?S.end-Date.now():S.left||0;
+const fmt=ms=>{const t=Math.max(0,Math.ceil(ms/1000)),h=Math.floor(t/3600),m=Math.floor(t%3600/60),s=t%60;return (h?h+":"+String(m).padStart(2,"0"):m)+":"+String(s).padStart(2,"0")};
+const lock=async on=>{try{if(on&&!wl&&navigator.wakeLock){wl=await navigator.wakeLock.request("screen");wl.addEventListener("release",()=>wl=null)}else if(!on&&wl){await wl.release();wl=null}}catch(e){}};
+document.addEventListener("visibilitychange",()=>{if(document.visibilityState=="visible"&&S.run)lock(true)});
+const chime=()=>{try{ac=ac||new (window.AudioContext||window.webkitAudioContext)();ac.resume();[523.25,659.25,783.99,1046.5].forEach((f,i)=>{const o=ac.createOscillator(),g=ac.createGain(),t0=ac.currentTime+i*.35;o.type="sine";o.frequency.value=f;g.gain.setValueAtTime(0,t0);g.gain.linearRampToValueAtTime(.25,t0+.04);g.gain.exponentialRampToValueAtTime(.001,t0+1.2);o.connect(g).connect(ac.destination);o.start(t0);o.stop(t0+1.3)})}catch(e){}};
+const save=()=>sv(K,S);
+function start(min){try{ac=ac||new (window.AudioContext||window.webkitAudioContext)()}catch(e){}
+ const n=Date.now();S={age:S.age,run:1,end:n+min*6e4,seg:n,tot:min*6e4};warned=min<=2;save();lock(true);tick()}
+function pause(){commit();S.left=S.end-Date.now();S.run=0;S.pz=1;save();lock(false);tick()}
+function resume(){const n=Date.now();S.end=n+S.left;S.seg=n;S.run=1;S.pz=0;save();lock(true);tick()}
+function add5(){if(S.run)S.end+=3e5;else S.left+=3e5;S.tot+=3e5;if(leftMs()>12e4)warned=false;save();tick()}
+function stop(){commit();S={age:S.age};save();lock(false);tick()}
+function finish(){commit();S={age:S.age};save();lock(false);chime();navigator.vibrate?.([300,150,300,150,600]);
+ $("tmd").open&&$("tmd").close();$("tmoH").textContent=X("endH");$("tmoP").textContent=X("endP");$("tmoB").textContent=X("ok");$("tmo").hidden=false;$("tmoB").focus();tick()}
+$("tmoB").addEventListener("click",()=>{$("tmo").hidden=true;$("tmb").focus()});
+function render(){const c=$("tmc"),act=S.run||S.pz;
+ let h=`<div class="th"><h2 id="tmH">${X("h")}</h2><button class="x" data-a="close" aria-label="${X("close")}">✕</button></div>`;
+ if(act){const l=leftMs(),pc=S.tot?Math.min(100,Math.max(0,(1-l/S.tot)*100)):0;
+  h+=`<div class="big" id="tmBig">${fmt(l)}</div><p class="sub">${S.run?X("left"):X("paused")}</p><div class="pbar"><i id="tmBar" style="width:${pc}%"></i></div>
+  <div class="ctl3"><button data-a="${S.run?"pause":"resume"}">${S.run?X("pause"):X("resume")}</button><button data-a="add">${X("add")}</button><button data-a="stop">${X("stop")}</button></div>`;
+ }else{const k=ageKey(),r=recOf(k),m=r[1],u=Math.round(usedS()/60),l=Math.max(0,m-u);
+  const opts=[...new Set([...(l>0&&m?[l]:[]),10,15,20,30,45,60])];if(dur==null||!opts.includes(dur))dur=l>0&&m?l:(m?Math.min(m,20):10);
+  h+=`<div class="lb">${X("age")}</div><div class="row" data-g="age">${REC.map(([a])=>`<button class="chip" data-age="${a}" aria-pressed="${a==k}">${AL[LG][a]}</button>`).join("")}</div>
+  <div class="rec">${X("rec")(m)}<p>${k=="0"?X("n0"):["2","3","4","5"].includes(k)?X("n25"):X("n6")}${r[2]?X("nx"):""}</p></div>
+  <div class="used${m&&u>=m?" over":""}">${m&&u>=m?X("over")(u):X("used")(u,l)}${u?` <button class="lnk" data-a="clr">${X("clr")}</button>`:""}</div>
+  <div class="lb">${X("dur")}</div><div class="row">${opts.map(v=>`<button class="chip" data-min="${v}" aria-pressed="${v==dur}">${v==l&&m&&l>0&&![10,15,20,30,45,60].includes(v)?X("rest")(v):v+" min"}</button>`).join("")}</div>
+  <button class="go" data-a="go">${X("start")(dur)}</button>`}
+ h+=`<p class="note">${X("src")}</p>`;c.innerHTML=h}
+$("tmc").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;
+ if(b.dataset.age){S.age=b.dataset.age;dur=null;save();render();return}
+ if(b.dataset.min){dur=+b.dataset.min;render();return}
+ const a=b.dataset.a;if(a=="close")$("tmd").close();else if(a=="go")start(dur);else if(a=="pause")pause();else if(a=="resume")resume();else if(a=="add")add5();else if(a=="stop")stop();else if(a=="clr"){U={d:today(),s:0};sv(KU,U);render()}
+ if(a&&a!="close"&&$("tmd").open)render()});
+$("tmd").addEventListener("click",e=>{if(e.target==$("tmd"))$("tmd").close()});
+$("tmb").addEventListener("click",()=>{render();$("tmd").showModal()});
+let iv=null;
+function tick(){const act=S.run||S.pz,l=leftMs(),b=$("tmb");
+ if(S.run&&l<=0){finish();return}
+ if(S.run&&!warned&&l<=12e4){warned=true;toast(X("warn"));navigator.vibrate?.(200)}
+ b.classList.toggle("run",!!S.run&&l>12e4);b.classList.toggle("low",!!S.run&&l<=12e4);b.classList.toggle("pz",!!S.pz&&!S.run);
+ $("tmbT").textContent=act?fmt(l):X("btn");b.setAttribute("aria-label",X("h").replace(/^\S+ /,"")+(act?" "+fmt(l):""));
+ if($("tmd").open){const g=$("tmBig");if(g&&act){g.textContent=fmt(l);const br=$("tmBar");if(br&&S.tot)br.style.width=Math.min(100,(1-l/S.tot)*100)+"%"}}
+ if(act&&!iv)iv=setInterval(tick,1000);else if(!act&&iv){clearInterval(iv);iv=null}}
+window.tmrDraw=()=>{tick();if($("tmd").open)render()};
+if(S.run&&leftMs()<=0){commit();S={age:S.age};save()}
+if(S.run)lock(true);
+tick();
 }
 </script>
 </body>
