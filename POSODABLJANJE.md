@@ -22,7 +22,9 @@ Navodila za samodejno dnevno posodobitev `data.json`.
    - `alani` in `s` sta viri, oblike `{n, u}`;
    - `en` je angleški prevod polj `t`, `o`, `y` in `w`.
 3. Za ponudnike brez risank, trenutno RTV 365 – Čist hudo (`rtvch`), poišči risanke, ki jih ponudnik zares predvaja, in jih dodaj v `p` obstoječih ali novih risank.
-4. Lahko dodaš tudi nove risanke s ponudbe RTV 365 (Živ žav), VOYO, OTO in iz kataloga Alani, ki jih še ni.
+4. **Ponudba:** veliko risank ima kot ponudnika le YouTube (`"p": ["yt"]`). Vsak dan preveri nekaj teh, ali jih predvajajo tudi RTV 365, VOYO, OTO, Netflix, Disney+ ali HBO Max v Sloveniji, in ponudnika dodaj samo z virom v `s`. Katalog Alani pri risankah navaja tudi platforme.
+5. **Povezave Alani:** kjer `alani.u` kaže le na katalog (`/risanke`), poišči stran posamezne risanke (`/risanke/<ime>`) in jo zamenjaj; `alani.l` nastavi na `"stran risanke"`.
+6. Lahko dodaš tudi nove risanke s ponudbe RTV 365 (Živ žav), VOYO, OTO in iz kataloga Alani, ki jih še ni.
 
 ## Ocena dražljajev `r` (7 števil, 1 = mirno … 5 = zelo intenzivno)
 

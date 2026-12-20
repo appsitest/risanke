@@ -1,7 +1,7 @@
 {
  "updated": "2026-12-20",
  "changes": [
-  "Neocenjene risanke in ponudniki brez risank so skriti; dodana Medved Bojan in Medvedek Uhec.",
+  "Neocenjene risanke in ponudniki brez risank so skriti; dodana Medved Bojan in Medvedek Uhec; gumb Deli in hitri filter Za nocoj; Oktonavti na VOYO, Ovčka Shaun na Netflixu.",
   "Angleščina, čistejši videz, popravljena slovnica, filtri se ob odprtju ponastavijo, gumb za skok na vrh.",
   "RTV razdeljen na TV Slovenija, Živ žav, Čist hudo, Radio in ZKP; dodanih 32 risank z Alani, RTV 365 in VOYO; 21 najdenih čaka na oceno.",
   "Ocene programov (RTV 365 – Živ žav, YouTube, Netflix …) z viri; Živ žav je zdaj na RTV 365; viri Alani.",
@@ -921,6 +921,7 @@
     10
    ],
    "p": [
+    "netflix",
     "yt"
    ],
    "ytq": "Shaun the Sheep & Friends official",
@@ -942,7 +943,13 @@
     "t": "Shaun the Sheep",
     "o": "Aardman",
     "y": "A claymation comedy on a farm without dialogue. The official channel has full episodes."
-   }
+   },
+   "s": [
+    {
+     "n": "PinMovies: Shaun the Sheep na Netflixu (Slovenija)",
+     "u": "https://pinmovies.com/movie/shaun-the-sheep-70155567"
+    }
+   ]
   },
   {
    "t": "Barbapapa",
@@ -1688,7 +1695,13 @@
     "t": "Winnie the Pooh",
     "o": "Disney",
     "y": "Gentle stories about friendship in the Hundred Acre Wood; slow pace and a warm narrator."
-   }
+   },
+   "s": [
+    {
+     "n": "Alani – katalog risank (platforme)",
+     "u": "https://www.alaniroots.com/risanke"
+    }
+   ]
   },
   {
    "t": "Mumini",
@@ -2307,6 +2320,7 @@
     7
    ],
    "p": [
+    "voyo",
     "netflix",
     "yt"
    ],
@@ -2335,7 +2349,13 @@
     "o": "Oktonavti",
     "y": "An underwater rescue team: real animals and facts about the sea.",
     "w": "Rescue missions and storms can be tense."
-   }
+   },
+   "s": [
+    {
+     "n": "Alani – katalog risank (platforme)",
+     "u": "https://www.alaniroots.com/risanke"
+    }
+   ]
   },
   {
    "t": "Gabbyjina hišica za lutke",
@@ -5339,7 +5359,7 @@
   "Tuji TV kanali": "Foreign TV channels"
  },
  "changesEn": [
-  "Unrated cartoons and providers without cartoons are hidden; added Bojan the Bear and Little Uszatek Bear.",
+  "Unrated cartoons and providers without cartoons are hidden; added Bojan the Bear and Little Uszatek Bear; Share button and For tonight filter; Octonauts on VOYO, Shaun the Sheep on Netflix.",
   "English version, cleaner layout, grammar fixes, filters reset on load, back-to-top button."
  ]
 }
