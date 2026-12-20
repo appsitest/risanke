@@ -136,17 +136,35 @@ main{padding:18px 0 34px}
 .pk button+button{background:color-mix(in srgb,var(--mint) 24%,var(--card))}
 .pk b{font:800 22px "Baloo 2",sans-serif}
 .pk span{font-weight:600;color:var(--mute);font-size:14px}
-.air{border:2.5px solid var(--ink);border-radius:18px;background:var(--card);padding:10px 14px;margin-bottom:14px;box-shadow:0 3px 0 var(--ink)}
-.air h3{font-size:15px;margin:0 0 4px;display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.air{border:2.5px solid var(--ink);border-radius:18px;background:var(--card);padding:12px 14px;margin-bottom:14px;box-shadow:0 3px 0 var(--ink)}
+.air .ah{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:8px}
+.air h3{font-size:16px;margin:0;display:flex;gap:8px;align-items:center}
 .air .live{background:var(--hot);color:#fff;border-radius:999px;padding:1px 9px;font-size:11px;letter-spacing:.04em}
-.air .it{display:flex;gap:6px 10px;align-items:center;flex-wrap:wrap;padding:5px 0;border:0;background:none;text-align:left;width:100%;font:inherit;color:inherit}
+.air .calmf{margin-left:auto;font-size:13px;font-weight:800;display:flex;gap:6px;align-items:center;cursor:pointer}
+.air .tabs{display:flex;gap:6px;overflow-x:auto;padding:2px 0 8px;scrollbar-width:none}.air .tabs::-webkit-scrollbar{display:none}
+.air .tab{flex:none;border:2px solid var(--line);background:var(--card);border-radius:999px;padding:4px 12px;font:inherit;font-size:13px;font-weight:800;cursor:pointer;color:var(--ink);min-height:34px}
+.air .tab[aria-pressed=true]{background:var(--ink);color:var(--card);border-color:var(--ink)}
+.air .tiles{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:10px}
+.air .tile{border:2px solid var(--line);border-radius:14px;padding:9px 11px;text-align:left;font:inherit;color:inherit;background:var(--card);display:flex;flex-direction:column;gap:3px;border-left:6px solid var(--tc,var(--line))}
+.air button.tile{cursor:pointer}.air button.tile:hover{border-color:var(--ink);border-left-color:var(--tc)}
+.air .tile.lo{--tc:var(--mint)}.air .tile.md{--tc:var(--sun)}.air .tile.hi{--tc:var(--pink)}
+.air .tch{font-size:12px;font-weight:800;color:var(--mute);display:flex;justify-content:space-between;gap:6px}
+.air .tnm{font-weight:800;font-size:16px;line-height:1.2}
+.air .tsum{display:flex;gap:6px;align-items:center;flex-wrap:wrap;font-size:13px}
+.air .bar{height:4px;border-radius:4px;background:var(--soft);overflow:hidden;margin:2px 0}.air .bar i{display:block;height:100%;background:var(--grape)}
+.air .tnx{font-size:12px;color:var(--mute);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.air .rows{display:flex;flex-direction:column}
+.air .it{display:grid;grid-template-columns:52px 1fr;gap:3px 10px;align-items:center;padding:6px 4px;border:0;border-bottom:1px dashed var(--line);background:none;text-align:left;width:100%;font:inherit;color:inherit}
 .air button.it{cursor:pointer}.air button.it:hover .nm{text-decoration:underline}
-.air time{font-weight:800;font-variant-numeric:tabular-nums}
-.air .nm{font-weight:800}.air .ep,.air .ch{color:var(--mute);font-size:13px}
-.air .st{color:var(--sun);letter-spacing:1px}.air .nr{font-size:12px;color:var(--mute)}
-.air details summary{cursor:pointer;font-size:13px;font-weight:800;color:var(--grape);margin-top:4px}
-.air .past{opacity:.55}
-.air .src{font-size:11px;color:var(--mute);margin:4px 0 0}
+.air .it time{font-weight:800;font-variant-numeric:tabular-nums;grid-row:span 2;align-self:start;padding-top:1px}
+.air .it .nm{font-weight:800}.air .it .ep{display:block;font-weight:400;color:var(--mute);font-size:12px}
+.air .it .rt{display:flex;gap:6px;align-items:center;flex-wrap:wrap;font-size:13px}
+.air .it.now{background:var(--soft);border-radius:10px}
+.air .st{color:var(--sun);letter-spacing:1px;white-space:nowrap}.air .nr{font-size:12px;color:var(--mute)}
+.air .past{opacity:.5}
+.air .day{font-size:12px;font-weight:800;color:var(--mute);margin:8px 0 2px;text-transform:uppercase;letter-spacing:.04em}
+.air .src{font-size:11px;color:var(--mute);margin:8px 0 0}
+@media(max-width:700px){.air .tiles{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:4px}.air .tile{flex:0 0 80%;scroll-snap-align:start}}
 .banner{background:var(--hot);color:#fff;border-radius:18px;padding:12px 16px;margin-bottom:14px;font-weight:800}
 .lhead{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:4px 16px;margin:0 0 14px}
 .cnt{font:800 22px "Baloo 2",sans-serif;margin:0}
@@ -423,7 +441,7 @@ sl:{title:"Kaj naj gleda otrok?",doc:"Kaj naj gleda otrok",
  na:"ni podatka",scoreA:s=>`Ocena ${s} od 5`,crit:"Merila ocene",calmX:n=>n?`Povprečje ${n} risank s te strani.`:"Na tej strani ni risank tega ponudnika.",
  onProv:n=>`Risanke pri tem ponudniku (${n})`,showOnly:n=>`Pokaži samo risanke pri ponudniku ${n}`,srcs:"📚 Viri:",noSrc:"uradnih podatkov o ponudniku nismo našli.",
  loadErr:"Podatkov ni bilo mogoče naložiti — osvežite stran.",
- airNow:"Zdaj na TV",airNext:"Naslednja risanka na TV",airLive:"V ŽIVO",airSoon:"kmalu",airToday:"današnji spored risank",airTomL:"jutri",airPast:"✓ že predvajano",airNone:"Naslednja risanka še ni v sporedu.",airNR:"❔ še ni ocenjena",airTom:"jutri",airSrc:"Spored: RTV Slovenija in TV spored Siol.net, osvežuje se samodejno vsaki 2 uri."},
+ airNow:"Zdaj na TV",airNext:"Naslednja risanka na TV",airLive:"V ŽIVO",airTabNow:"⏱️ Zdaj",airAt:"ob",airThen:"Nato",airCalm:"🌙 Samo mirne",airNoCalm:"Trenutno ni mirnih risank na sporedu.",airTodayL:"Danes",airTomL:"Jutri",airPast:"✓ že predvajano",airNone:"Naslednja risanka še ni v sporedu.",airNR:"❔ še ni ocenjena",airTom:"jutri",airSrc:"Spored: RTV Slovenija in TV spored Siol.net, osvežuje se samodejno vsaki 2 uri."},
 en:{title:"What should my child watch?",doc:"What should my child watch",
  sub:"Calm cartoons for children: calmness rating, bedtime suitability and where to watch them in Slovenia.",noteS:"ℹ️ How are cartoons rated?",
  search:"Search, e.g. Pokémon",searchL:"Search for a cartoon",
@@ -470,7 +488,7 @@ en:{title:"What should my child watch?",doc:"What should my child watch",
  na:"no data",scoreA:s=>`Rating ${s} out of 5`,crit:"Rating criteria",calmX:n=>n?`Average of ${n} cartoons on this page.`:"No cartoons from this provider on this page.",
  onProv:n=>`Cartoons on this provider (${n})`,showOnly:n=>`Show only cartoons on ${n}`,srcs:"📚 Sources:",noSrc:"we found no official information about this provider.",
  loadErr:"Couldn't load the data — please refresh the page.",
- airNow:"On TV now",airNext:"Next cartoon on TV",airLive:"LIVE",airSoon:"coming up",airToday:"today\u2019s cartoons",airTomL:"tomorrow",airPast:"✓ already aired",airNone:"The next cartoon isn\u2019t in the schedule yet.",airNR:"❔ not rated yet",airTom:"tomorrow",airSrc:"Schedule: RTV Slovenija and Siol.net TV guide, updated automatically every 2 hours."}};
+ airNow:"On TV now",airNext:"Next cartoon on TV",airLive:"LIVE",airTabNow:"⏱️ Now",airAt:"at",airThen:"Next",airCalm:"🌙 Calm only",airNoCalm:"No calm cartoons on right now.",airTodayL:"Today",airTomL:"Tomorrow",airPast:"✓ already aired",airNone:"The next cartoon isn\u2019t in the schedule yet.",airNR:"❔ not rated yet",airTom:"tomorrow",airSrc:"Schedule: RTV Slovenija and Siol.net TV guide, updated automatically every 2 hours."}};
 
 let LG=(()=>{const u=new URLSearchParams(location.search).get("lang");if(u=="en"||u=="sl")return u;try{return localStorage.getItem("risanke-lang")||"sl"}catch(e){return "sl"}})();
 const t=k=>I18N[LG][k];
@@ -659,20 +677,38 @@ renderStatic();draw();
 {const nz=s=>s.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"").replace(/[^a-z0-9]+/g,"");
  const MT={};for(const d of D){MT[nz(d.t)]=d;for(const v of [...Object.values(d.pq||{}),...(d.al||[])])MT[nz(v)]=d}
  let SP=null;const tz={timeZone:"Europe/Ljubljana"},hm=x=>new Date(x).toLocaleTimeString("sl-SI",{...tz,hour:"2-digit",minute:"2-digit"}),day=x=>new Date(x).toLocaleDateString("sv-SE",tz);
- const row=(x,today,ps)=>{const d=MT[nz(x.name)],tm=`<time>${day(x.start)!=today?t("airTom")+" ":""}${hm(x.start)}</time>${ps?`<span class="nr">${t("airPast")}</span>`:""}`,txt=`${tm}<span class="nm">${esc(d?L(d,"t"):x.name)}</span>${x.ep?`<span class="ep">${esc(x.ep)}</span>`:""}<span class="ch">${esc(x.ch)}</span>`;
-  return d?`<button class="it${ps?" past":""}" data-s="${d.slug}" title="${esc(x.desc||"")}">${txt}<span class="st" aria-label="${t("calmA")(d.m)}">${"★".repeat(d.m)}</span>${bed(d)}</button>`:`<div class="it${ps?" past":""}" title="${esc(x.desc||"")}">${txt}<span class="nr">${t("airNR")}</span></div>`};
- const RTVCH=["TV SLO 1","TV SLO 2"];
+ const RTVCH=["TV SLO 1","TV SLO 2"],CHO=["TV SLO 1","TV SLO 2","Minimax","JimJam","BabyTV","Disney Channel","Cartoon Network","Boomerang"];
+ const lvl=d=>d?(d.m>=4?"lo":d.m==3?"md":"hi"):"";
+ const sum=d=>d?`<span class="st" aria-label="${t("calmA")(d.m)}">${"★".repeat(d.m)}</span>${bed(d)}`:`<span class="nr">${t("airNR")}</span>`;
+ const row=(x,today,now)=>{const d=MT[nz(x.name)],ps=Date.parse(x.end)<=now,on=!ps&&Date.parse(x.start)<=now;
+  const inner=`<time>${hm(x.start)}</time><span><span class="nm">${esc(d?L(d,"t"):x.name)}</span>${x.ep?`<span class="ep">${esc(x.ep)}</span>`:""}</span><span class="rt">${on?`<span class="live">${t("airLive")}</span>`:ps?`<span class="nr">${t("airPast")}</span>`:""}${sum(d)}</span>`;
+  const cl=`it${ps?" past":""}${on?" now":""}`;
+  return d?`<button class="${cl}" data-s="${d.slug}" title="${esc(x.desc||"")}">${inner}</button>`:`<div class="${cl}" title="${esc(x.desc||"")}">${inner}</div>`};
+ let TAB="now",CALM=false;
  window.air=()=>{const el=$("air");if(!SP||!SP.items||!SP.items.length){el.innerHTML="";return}
-  const now=Date.now(),today=day(now),A=SP.items.filter(x=>day(x.start)>=today),past=x=>Date.parse(x.end)<=now;
-  const chs=[...new Set(A.map(x=>x.ch))].sort((a,b)=>(RTVCH.indexOf(a)+99)%99-(RTVCH.indexOf(b)+99)%99||a.localeCompare(b));
-  const cur=chs.map(c=>A.find(x=>x.ch==c&&Date.parse(x.start)<=now&&!past(x))).filter(Boolean);
-  const next=A.find(x=>Date.parse(x.start)>now);
-  const head=cur.length?cur:next?[next]:[];
-  const det=(xs,lbl,open)=>xs.length?`<details${open?" open":""}><summary>${esc(lbl)} (${xs.length})</summary>${xs.map(x=>row(x,today,past(x))).join("")}</details>`:"";
-  const rtv=A.filter(x=>RTVCH.includes(x.ch)),rt=rtv.filter(x=>day(x.start)==today),rm=rtv.filter(x=>day(x.start)>today);
-  const cab=chs.filter(c=>!RTVCH.includes(c)).map(c=>det(A.filter(x=>x.ch==c&&!past(x)).slice(0,20),`${c} — ${t("airSoon")}`,false)).join("");
-  el.innerHTML=`<div class="air"><h3>📺 ${cur.length?`${t("airNow")} <span class="live">${t("airLive")}</span>`:t("airNext")}</h3>${head.map(x=>row(x,today,false)).join("")||`<p class="nr">${t("airNone")}</p>`}${det(rt,`TV SLO — ${t("airToday")}`,!cur.length)}${det(rm,`TV SLO — ${t("airTomL")}`,false)}${cab}<p class="src">${t("airSrc")}</p></div>`};
- $("air").addEventListener("click",e=>{const b=e.target.closest("button.it");if(!b)return;const d=D.find(x=>x.slug==b.dataset.s);if(!d)return;
+  const now=Date.now(),today=day(now),ok=x=>!CALM||MT[nz(x.name)]?.calm;
+  const A=SP.items.filter(x=>day(x.start)>=today&&ok(x));
+  const chs=[...new Set(SP.items.map(x=>x.ch))].sort((a,b)=>(CHO.indexOf(a)+99)%99-(CHO.indexOf(b)+99)%99||a.localeCompare(b));
+  if(TAB!="now"&&!chs.includes(TAB))TAB="now";
+  const tabs=`<div class="tabs" role="group">${["now",...chs].map(c=>`<button class="tab" data-t="${esc(c)}" aria-pressed="${TAB==c}">${c=="now"?t("airTabNow"):esc(c)}</button>`).join("")}</div>`;
+  let body="";
+  if(TAB=="now"){
+   const tiles=chs.map(c=>A.filter(x=>x.ch==c&&Date.parse(x.end)>now)).filter(xs=>xs.length).sort((a,b)=>(Date.parse(a[0].start)>now)-(Date.parse(b[0].start)>now)).map(xs=>{const c=xs[0].ch;
+    const x=xs[0],on=Date.parse(x.start)<=now,d=MT[nz(x.name)],n=xs[1],dn=n&&MT[nz(n.name)];
+    const pc=on?Math.min(100,Math.round((now-Date.parse(x.start))/(Date.parse(x.end)-Date.parse(x.start))*100)):0;
+    const tag=d?"button":"div";
+    return `<${tag} class="tile ${lvl(d)}"${d?` data-s="${d.slug}"`:""} title="${esc(x.desc||"")}"><span class="tch"><span>${esc(c)}</span><span>${on?`${hm(x.start)}–${hm(x.end)}`:`${day(x.start)!=today?t("airTom")+" ":""}${t("airAt")} ${hm(x.start)}`}</span></span><span class="tnm">${esc(d?L(d,"t"):x.name)}</span>${on?`<span class="bar"><i style="width:${pc}%"></i></span>`:""}<span class="tsum">${sum(d)}</span>${n?`<span class="tnx">${t("airThen")} ${hm(n.start)} · ${esc(dn?L(dn,"t"):n.name)}${dn?" "+"★".repeat(dn.m):""}</span>`:""}</${tag}>`}).filter(Boolean);
+   body=tiles.length?`<div class="tiles">${tiles.join("")}</div>`:`<p class="nr">${t(CALM?"airNoCalm":"airNone")}</p>`;
+  }else{
+   const xs=A.filter(x=>x.ch==TAB&&(RTVCH.includes(TAB)||Date.parse(x.end)>now)),td=xs.filter(x=>day(x.start)==today),tm=xs.filter(x=>day(x.start)>today);
+   const blk=(ys,lbl)=>ys.length?`<p class="day">${lbl}</p><div class="rows">${ys.slice(0,60).map(x=>row(x,today,now)).join("")}</div>`:"";
+   body=blk(td,t("airTodayL"))+blk(tm,t("airTomL"))||`<p class="nr">${t(CALM?"airNoCalm":"airNone")}</p>`;
+  }
+  const anyNow=SP.items.some(x=>Date.parse(x.start)<=now&&Date.parse(x.end)>now);
+  el.innerHTML=`<div class="air"><div class="ah"><h3>📺 ${t("airNow")}${anyNow?` <span class="live">${t("airLive")}</span>`:""}</h3><label class="calmf"><input type="checkbox" id="airCalm"${CALM?" checked":""}> ${t("airCalm")}</label></div>${tabs}${body}<p class="src">${t("airSrc")}</p></div>`};
+ $("air").addEventListener("change",e=>{if(e.target.id=="airCalm"){CALM=e.target.checked;air()}});
+ $("air").addEventListener("click",e=>{const tb=e.target.closest(".tab");if(tb){TAB=tb.dataset.t;air();return}
+  const b=e.target.closest("button[data-s]");if(!b)return;const d=D.find(x=>x.slug==b.dataset.s);if(!d)return;
   $("q").value=L(d,"t");draw();setTimeout(()=>{const c=document.getElementById("r-"+d.slug);c?.classList.add("hl","open");c?.scrollIntoView({block:"center",behavior:"smooth"})},60)});
  const gj=u=>fetch(u,{cache:"no-store"}).then(r=>r.ok?r.json():Promise.reject());
  gj("spored.json").catch(()=>gj("https://appsitest.github.io/risanke/spored.json")).then(j=>{SP=j;air()}).catch(()=>{});
