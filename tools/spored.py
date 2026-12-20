@@ -92,10 +92,12 @@ def main():
             if not o:  # diagnostika za dnevnik, ko se zgradba strani spremeni
                 hr = sorted(set(re.findall(r'href="([^"]*oto[^"]*)"', page)))
                 print("OTO diag: povezave", len(hr), hr[:25], file=sys.stderr)
-                m = re.search(r">\s*0[6-9][:.][0-5]\d\s*<", page)
-                i = m.start() if m else -1
-                print("OTO diag: prva ura pri", i, file=sys.stderr)
-                print(page[max(0, i - 1200):i + 1800] if i >= 0 else "", file=sys.stderr)
+                for pat in (r"risank", r"Pepa|Smrk|Tačke|Maša", r"\b[0-2]\d:[0-5]\d\b", r"startTime|\"start\"|zacetek|__NEXT_DATA__|application/ld\+json|api[./]"):
+                    m = re.search(pat, page)
+                    i = m.start() if m else -1
+                    print("OTO diag:", pat, "pri", i, file=sys.stderr)
+                    if i >= 0:
+                        print(page[max(0, i - 700):i + 900].replace("\n", " "), file=sys.stderr)
         except Exception as e:
             print("napaka OTO", d, e, file=sys.stderr)
     if not ok:
