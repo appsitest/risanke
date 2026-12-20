@@ -1,6 +1,7 @@
 {
- "updated": "2026-12-19",
+ "updated": "2026-12-20",
  "changes": [
+  "Angleščina, čistejši videz, popravljena slovnica, filtri se ob odprtju ponastavijo, gumb za skok na vrh.",
   "RTV razdeljen na TV Slovenija, Živ žav, Čist hudo, Radio in ZKP; dodanih 32 risank z Alani, RTV 365 in VOYO; 21 najdenih čaka na oceno.",
   "Ocene programov (RTV 365 – Živ žav, YouTube, Netflix …) z viri; Živ žav je zdaj na RTV 365; viri Alani.",
   "Dodanih 25 risank (Totoro, Thomas lokomotiva, Ledeno kraljestvo …) in viri pri vsaki risanki.",
@@ -15,7 +16,7 @@
    "pr": "brezplačno",
    "u": "https://www.rtvslo.si/tv/otroski",
    "rate": {
-    "o": "Otroški spored na TV SLO 1 (blok Živ žav ob jutrih in koncih tedna). Linearni program — risanke tečejo po sporedu.",
+    "o": "Otroški spored na TV SLO 1 (blok Živ žav ob jutrih in koncih tedna). Linearni program — risanke se predvajajo po sporedu.",
     "k": {
      "slo": 5,
      "ads": null,
@@ -41,7 +42,19 @@
      }
     ]
    },
-   "g": "RTV Slovenija"
+   "g": "RTV Slovenija",
+   "en": {
+    "n": "TV Slovenia – children's schedule",
+    "pr": "free",
+    "o": "Children's programming on TV SLO 1 (the Živ žav block on mornings and weekends). Linear TV — cartoons run on a schedule.",
+    "x": {
+     "slo": "Cartoons are dubbed or in Slovenian.",
+     "ads": "No data.",
+     "kid": "Linear TV — the schedule decides what's on.",
+     "auto": "The schedule runs on without a break.",
+     "price": "Free (RTV licence fee)."
+    }
+   }
   },
   "rtv": {
    "n": "RTV 365 – Živ žav (3–8 let)",
@@ -84,7 +97,19 @@
      }
     ]
    },
-   "g": "RTV Slovenija"
+   "g": "RTV Slovenija",
+   "en": {
+    "n": "RTV 365 – Živ žav (ages 3–8)",
+    "pr": "free",
+    "o": "RTV 365's children's profile for ages 3–8 (formerly the RTV Živ žav app), on the web, phone and smart TV. Cartoons, shows, stories and radio plays on demand.",
+    "x": {
+     "slo": "Mostly Slovenian or dubbed.",
+     "ads": "No data.",
+     "kid": "Separate children's profiles Živ žav (3–8) and Čist hudo (9–14); RTV describes it as a 'completely safe digital space'.",
+     "auto": "No data.",
+     "price": "Free; some cartoons are available only in Slovenia due to rights."
+    }
+   }
   },
   "rtvch": {
    "n": "RTV 365 – Čist hudo (9–14 let)",
@@ -93,7 +118,7 @@
    "pr": "brezplačno",
    "u": "https://365.rtvslo.si/za-otroke",
    "rate": {
-    "o": "Profil RTV 365 za šolarje 9–14 let: oddaje (npr. Krompir), serije in filmi. Risank za to starost je malo.",
+    "o": "Profil RTV 365 za šolarje od 9 do 14 let: oddaje (npr. Krompir), serije in filmi. Risank za to starost je malo.",
     "k": {
      "slo": 5,
      "ads": null,
@@ -119,7 +144,19 @@
      }
     ]
    },
-   "g": "RTV Slovenija"
+   "g": "RTV Slovenija",
+   "en": {
+    "n": "RTV 365 – Čist hudo (ages 9–14)",
+    "pr": "free",
+    "o": "RTV 365's profile for schoolchildren aged 9–14: shows (e.g. Krompir), series and films. Few cartoons for this age.",
+    "x": {
+     "slo": "Mostly Slovenian.",
+     "ads": "No data.",
+     "kid": "Separate profile for ages 9–14.",
+     "auto": "No data.",
+     "price": "Free."
+    }
+   }
   },
   "radio": {
    "n": "Radio Slovenija – podkast",
@@ -150,7 +187,19 @@
      }
     ]
    },
-   "g": "RTV Slovenija"
+   "g": "RTV Slovenija",
+   "en": {
+    "n": "Radio Slovenia – podcast",
+    "pr": "free",
+    "o": "The Goodnight, Children! radio stories and educational programmes, live and as a podcast. No screen.",
+    "x": {
+     "slo": "In Slovenian.",
+     "ads": "No data.",
+     "kid": "Not needed — audio only.",
+     "auto": "No data.",
+     "price": "Free."
+    }
+   }
   },
   "yt": {
    "n": "YouTube",
@@ -159,7 +208,7 @@
    "pr": "brezplačno, z oglasi",
    "u": "https://www.youtube.com/",
    "rate": {
-    "o": "Brezplačno z oglasi. Za otroke uporabi aplikacijo YouTube Kids: starš lahko blokira kanale in izklopi samodejno predvajanje.",
+    "o": "Brezplačno z oglasi. Za otroke uporabite aplikacijo YouTube Kids: starši lahko blokirajo kanale in izklopijo samodejno predvajanje.",
     "k": {
      "slo": 2,
      "ads": 1,
@@ -171,7 +220,7 @@
      "slo": "Slovenskih sinhronizacij malo; veliko vsebin brez besed ali v angleščini.",
      "ads": "Oglasi pred in med videi.",
      "kid": "YouTube Kids: blokiranje kanalov, nadzor prek Family Link.",
-     "auto": "V YouTube Kids je privzeto izklopljeno in ga starš lahko zaklene; v navadnem YouTubu je vklopljeno.",
+     "auto": "V YouTube Kids je privzeto izklopljeno in ga starši lahko zaklenejo; v navadnem YouTubu je vklopljeno.",
      "price": "Brezplačno."
     },
     "s": [
@@ -185,7 +234,19 @@
      }
     ]
    },
-   "g": "Splet"
+   "g": "Splet",
+   "en": {
+    "n": "YouTube",
+    "pr": "free, with ads",
+    "o": "Free with ads. For children, use the YouTube Kids app: parents can block channels and turn off autoplay.",
+    "x": {
+     "slo": "Few Slovenian dubs; lots of wordless or English content.",
+     "ads": "Ads before and during videos.",
+     "kid": "YouTube Kids: channel blocking, controls via Family Link.",
+     "auto": "Off by default in YouTube Kids and can be locked by a parent; on in regular YouTube.",
+     "price": "Free."
+    }
+   }
   },
   "zkp": {
    "n": "ZKP RTV (najem)",
@@ -216,7 +277,19 @@
      }
     ]
    },
-   "g": "RTV Slovenija"
+   "g": "RTV Slovenija",
+   "en": {
+    "n": "ZKP RTV (rental)",
+    "pr": "paid rental",
+    "o": "Paid rental of Slovenian films, including puppet and animated classics.",
+    "x": {
+     "slo": "Slovenian films.",
+     "ads": "No data.",
+     "kid": "No data.",
+     "auto": "No data.",
+     "price": "Paid rental per film."
+    }
+   }
   },
   "oto": {
    "n": "Kanal OTO",
@@ -237,8 +310,8 @@
      "slo": "Risanke so sinhronizirane v slovenščino.",
      "ads": "Komercialni kanal; obseg oglasov ni preverjen.",
      "kid": "Linearni TV kanal — izbira je v rokah sporeda, ne staršev.",
-     "auto": "Spored teče brez premora, od jutra do večera (okoli 6.00–23.30).",
-     "price": "Del TV paketa; cena odvisna od paketa."
+     "auto": "Spored teče brez premora od jutra do večera (približno od 6.00 do 23.30).",
+     "price": "Del TV paketa; cena je odvisna od paketa."
     },
     "s": [
      {
@@ -251,7 +324,19 @@
      }
     ]
    },
-   "g": "Pro Plus"
+   "g": "Pro Plus",
+   "en": {
+    "n": "OTO channel",
+    "pr": "in TV package",
+    "o": "Pro Plus's all-day children's channel with cartoons dubbed into Slovenian; part of an operator's TV package.",
+    "x": {
+     "slo": "Cartoons are dubbed into Slovenian.",
+     "ads": "Commercial channel; amount of advertising not verified.",
+     "kid": "Linear TV channel — the schedule decides, not the parents.",
+     "auto": "Runs non-stop from morning to evening (about 6:00–23:30).",
+     "price": "Part of a TV package; price depends on the package."
+    }
+   }
   },
   "voyo": {
    "n": "VOYO",
@@ -269,7 +354,7 @@
      "price": 3
     },
     "x": {
-     "slo": "Vse risanke sinhronizirane v slovenščino.",
+     "slo": "Vse risanke so sinhronizirane v slovenščino.",
      "ads": "Ni podatka.",
      "kid": "Ni preverjenega podatka o otroškem profilu.",
      "auto": "Ni podatka.",
@@ -294,7 +379,19 @@
      }
     ]
    },
-   "g": "Pro Plus"
+   "g": "Pro Plus",
+   "en": {
+    "n": "VOYO",
+    "pr": "€7.99/month",
+    "o": "Pro Plus's Slovenian streaming platform; all cartoons are dubbed into Slovenian.",
+    "x": {
+     "slo": "All cartoons dubbed into Slovenian.",
+     "ads": "No data.",
+     "kid": "No verified information about a kids' profile.",
+     "auto": "No data.",
+     "price": "€7.99/month or €79.90/year; may already be included in a TV package."
+    }
+   }
   },
   "disney": {
    "n": "Disney+",
@@ -312,7 +409,7 @@
      "price": 3
     },
     "x": {
-     "slo": "Del risank sinhroniziran, del podnaslovljen — preveri pri risanki.",
+     "slo": "Del risank je sinhroniziran, del podnaslovljen — preverite pri posamezni risanki.",
      "ads": "Najcenejši paket je z oglasi.",
      "kid": "Način Junior, nastavitve za vsak profil posebej.",
      "auto": "Ni potrjenega podatka za otroški profil.",
@@ -329,7 +426,19 @@
      }
     ]
    },
-   "g": "Pretočne platforme"
+   "g": "Pretočne platforme",
+   "en": {
+    "n": "Disney+",
+    "pr": "from €6/month",
+    "o": "Disney, Pixar and Disney Junior. Junior Mode offers a simple interface with age-appropriate content only.",
+    "x": {
+     "slo": "Some cartoons dubbed, some subtitled — check per title.",
+     "ads": "The cheapest plan has ads.",
+     "kid": "Junior Mode, settings per profile.",
+     "auto": "No confirmed information for kids' profiles.",
+     "price": "From €6/month (plan with ads)."
+    }
+   }
   },
   "netflix": {
    "n": "Netflix",
@@ -350,7 +459,7 @@
      "slo": "Del vsebin sinhroniziran ali s slovenskimi podnapisi.",
      "ads": "Odvisno od paketa.",
      "kid": "Otroški profil, starostne omejitve, blokiranje naslovov, PIN za profile.",
-     "auto": "Samodejno naslednjo epizodo in predoglede lahko izklopiš za vsak profil.",
+     "auto": "Samodejno predvajanje naslednje epizode in predoglede lahko izklopite za vsak profil posebej.",
      "price": "Mesečna naročnina, cena po paketu."
     },
     "s": [
@@ -368,7 +477,19 @@
      }
     ]
    },
-   "g": "Pretočne platforme"
+   "g": "Pretočne platforme",
+   "en": {
+    "n": "Netflix",
+    "pr": "subscription",
+    "o": "A large choice of cartoons and films (including Studio Ghibli). Kids' profile, age limits and blocking of individual titles.",
+    "x": {
+     "slo": "Some content dubbed or with Slovenian subtitles.",
+     "ads": "Depends on the plan.",
+     "kid": "Kids' profile, age limits, title blocking, profile PIN.",
+     "auto": "Autoplay of the next episode and previews can be turned off per profile.",
+     "price": "Monthly subscription, price depends on the plan."
+    }
+   }
   },
   "max": {
    "n": "HBO Max",
@@ -389,7 +510,7 @@
      "slo": "Ni preverjeno, koliko je sinhroniziranega.",
      "ads": "Ni podatka.",
      "kid": "Otroški profil s starostno omejitvijo; za izhod iz profila je potrebna starševska koda.",
-     "auto": "Naslednja epizoda se privzeto predvaja sama, a jo lahko izklopiš.",
+     "auto": "Naslednja epizoda se privzeto predvaja sama, a to lahko izklopite.",
      "price": "Mesečna naročnina."
     },
     "s": [
@@ -399,7 +520,19 @@
      }
     ]
    },
-   "g": "Pretočne platforme"
+   "g": "Pretočne platforme",
+   "en": {
+    "n": "HBO Max",
+    "pr": "subscription",
+    "o": "Warner Bros. classics (Tom and Jerry, Looney Tunes, Scooby-Doo) and Cartoon Network.",
+    "x": {
+     "slo": "Not verified how much is dubbed.",
+     "ads": "No data.",
+     "kid": "Kids' profile with age limit; a parental code is needed to leave the profile.",
+     "auto": "The next episode plays automatically by default, but you can turn it off.",
+     "price": "Monthly subscription."
+    }
+   }
   },
   "nick": {
    "n": "Nickelodeon / Nick Jr.",
@@ -425,7 +558,19 @@
     },
     "s": []
    },
-   "g": "Tuji TV kanali"
+   "g": "Tuji TV kanali",
+   "en": {
+    "n": "Nickelodeon / Nick Jr.",
+    "pr": "in TV package",
+    "o": "Foreign children's channels in operators' packages.",
+    "x": {
+     "slo": "Not verified.",
+     "ads": "No data.",
+     "kid": "Linear TV channel.",
+     "auto": "Runs without a break.",
+     "price": "Part of a TV package."
+    }
+   }
   },
   "cn": {
    "n": "Cartoon Network / Cartoonito",
@@ -451,7 +596,19 @@
     },
     "s": []
    },
-   "g": "Tuji TV kanali"
+   "g": "Tuji TV kanali",
+   "en": {
+    "n": "Cartoon Network / Cartoonito",
+    "pr": "in TV package",
+    "o": "Foreign children's channels in operators' packages; Cartoonito for younger children, Cartoon Network for schoolchildren.",
+    "x": {
+     "slo": "Not verified.",
+     "ads": "No data.",
+     "kid": "Linear TV channel.",
+     "auto": "Runs without a break.",
+     "price": "Part of a TV package."
+    }
+   }
   }
  },
  "priceNotes": [
@@ -527,7 +684,12 @@
    "e": "🌙",
    "q": "Lahko noč, otroci",
    "sl": 1,
-   "src": "v1"
+   "src": "v1",
+   "en": {
+    "t": "Goodnight, Children!",
+    "o": "Radio Slovenia bedtime stories",
+    "y": "One of the oldest children's programmes. No screen — an ideal evening ritual, even for the youngest."
+   }
   },
   {
    "t": "Zverinice",
@@ -554,7 +716,12 @@
    "e": "🦔",
    "q": "Zverinice Radio Slovenija",
    "sl": 1,
-   "src": "v1"
+   "src": "v1",
+   "en": {
+    "t": "Zverinice",
+    "o": "educational stories about animals",
+    "y": "A podcast about lesser-known animals. Also on RTV 365 in the Živ žav profile."
+   }
   },
   {
    "t": "Zvezdica Zaspanka",
@@ -583,7 +750,13 @@
    "e": "⭐",
    "q": "Zvezdica Zaspanka",
    "sl": 1,
-   "src": "v1"
+   "src": "v1",
+   "en": {
+    "t": "The Sleepy Little Star",
+    "o": "Zvezdica Zaspanka, Jože Pengov, 1965",
+    "y": "The first Slovenian feature-length puppet film, based on Frane Milčinski Ježek's radio play. A gentle tale about responsibility.",
+    "w": "Runs 55 minutes — split it over two evenings for little ones."
+   }
   },
   {
    "t": "Mali krt",
@@ -608,14 +781,20 @@
     1
    ],
    "lang": "brez",
-   "y": "Brez dialoga, krt pomaga živalim in raziskuje svet. Kratke epizode, mehka glasba.",
-   "w": "Na YouTubu je veliko neuradnih nalaganj — gledaj skupaj in preskoči oglase.",
+   "y": "Brez dialogov: krtek pomaga živalim in raziskuje svet. Kratke epizode, mehka glasba.",
+   "w": "Na YouTubu je veliko neuradnih posnetkov — glejte skupaj in preskočite oglase.",
    "e": "🐾",
    "q": "Krtek",
    "src": "v1",
    "alani": {
     "u": "https://www.alaniroots.com/risanke",
     "l": "omenjena v katalogu"
+   },
+   "en": {
+    "t": "The Little Mole",
+    "o": "Krtek, Zdeněk Miler",
+    "y": "No dialogue: the little mole helps animals and explores the world. Short episodes, soft music.",
+    "w": "There are many unofficial uploads on YouTube — watch together and skip the ads."
    }
   },
   {
@@ -641,7 +820,7 @@
     1
    ],
    "lang": "brez",
-   "y": "Izmišljen »pingvinski« jezik, zato razume vsak otrok. Družina, igra, prepiri in sprave.",
+   "y": "Izmišljeni »pingvinji« jezik, zato ga razume vsak otrok. Družina, igra, prepiri in sprave.",
    "w": "Pingu včasih trmari in kriči — dober povod za pogovor o čustvih.",
    "e": "🐧",
    "q": "Pingu",
@@ -649,6 +828,12 @@
    "alani": {
     "u": "https://www.alaniroots.com/risanke",
     "l": "omenjena v katalogu"
+   },
+   "en": {
+    "t": "Pingu",
+    "o": "Swiss claymation series",
+    "y": "An invented 'penguin' language that every child understands. Family, play, quarrels and making up.",
+    "w": "Pingu is sometimes stubborn and shouts — a good starting point for talking about feelings."
    }
   },
   {
@@ -674,14 +859,20 @@
     1
    ],
    "lang": "brez",
-   "y": "Dva nerodna mojstra in vztrajnost: vsak problem rešita, le ne tako, kot bi pričakoval. Brez besed, uradni kanal.",
-   "w": "Slapstick z orodjem in elektriko — povej, da tega doma ne posnemamo.",
+   "y": "Dva nerodna mojstra in vztrajnost: vsak problem rešita, le ne tako, kot bi pričakovali. Brez besed, uradni kanal.",
+   "w": "Slapstick z orodjem in elektriko — otroku povejte, da tega doma ne posnemamo.",
    "e": "🔨",
    "q": "Pat & Mat",
    "src": "v1",
    "alani": {
     "u": "https://www.alaniroots.com/risanke",
     "l": "omenjena v katalogu"
+   },
+   "en": {
+    "t": "Pat & Mat",
+    "o": "Pat a Mat, Lubomír Beneš",
+    "y": "Two clumsy handymen and perseverance: they solve every problem, just not the way you'd expect. No words, official channel.",
+    "w": "Slapstick with tools and electricity — tell your child we don't copy this at home."
    }
   },
   {
@@ -711,7 +902,13 @@
    "w": "Starejše serije so brez besed, novejše v poljščini; v seriji Divji zahod so pištole.",
    "e": "🧢",
    "q": "Bolek and Lolek",
-   "src": "v1"
+   "src": "v1",
+   "en": {
+    "t": "Bolek and Lolek",
+    "o": "Studio Filmów Rysunkowych, 1962–86",
+    "y": "Two brothers who play out books and films. The studio has published the whole collection for free on YouTube.",
+    "w": "Older series have no words, newer ones are in Polish; the Wild West series has guns."
+   }
   },
   {
    "t": "Ovčka Shaun",
@@ -736,14 +933,19 @@
     1
    ],
    "lang": "brez",
-   "y": "Plastelinska komedija brez dialoga na kmetiji. Uradni kanal ima cele epizode.",
+   "y": "Plastelinska komedija brez dialogov na kmetiji. Uradni kanal ima cele epizode.",
    "e": "🐑",
    "q": "Shaun the Sheep",
-   "src": "v1"
+   "src": "v1",
+   "en": {
+    "t": "Shaun the Sheep",
+    "o": "Aardman",
+    "y": "A claymation comedy on a farm without dialogue. The official channel has full episodes."
+   }
   },
   {
    "t": "Barbapapa",
-   "o": "klasika iz 1974",
+   "o": "klasika iz leta 1974",
    "yr": 1974,
    "old": 1,
    "a": [
@@ -775,7 +977,12 @@
      "n": "VOYO blog – Za otroke",
      "u": "https://voyo.si/blog/za-otroke"
     }
-   ]
+   ],
+   "en": {
+    "t": "Barbapapa",
+    "o": "classic from 1974",
+    "y": "A slow, repetitive classic about a family that can turn into anything. Dubbed into Slovenian on OTO, officially in English on YouTube."
+   }
   },
   {
    "t": "Čebelica Maja",
@@ -799,7 +1006,7 @@
    ],
    "lang": "sinh",
    "y": "Prijateljstvo, narava in naravni cikli. Sinhronizirano.",
-   "w": "Občasno nevarnosti (pajki, ose) — za občutljive malčke gledaj zraven.",
+   "w": "Občasno so prisotne nevarnosti (pajki, ose) — z občutljivimi malčki glejte skupaj.",
    "e": "🐝",
    "q": "Maya the Bee",
    "src": "v1",
@@ -812,7 +1019,13 @@
      "n": "24ur: Najbolj priljubljene risanke na VOYO",
      "u": "https://www.24ur.com/tv-oddaje/najbolj-priljubljene-risanke-na-voyo-zabava-za-otroke-in-druzino.html"
     }
-   ]
+   ],
+   "en": {
+    "t": "Maya the Bee",
+    "o": "Čebelica Maja",
+    "y": "Friendship, nature and natural cycles. Dubbed into Slovenian.",
+    "w": "Occasional dangers (spiders, wasps) — watch together with sensitive toddlers."
+   }
   },
   {
    "t": "Smrkci",
@@ -837,7 +1050,7 @@
    ],
    "lang": "sinh",
    "y": "Skupnost in sodelovanje, vsak ima svojo vlogo.",
-   "w": "Gargamel zna prestrašiti mlajše.",
+   "w": "Gargamel lahko mlajše prestraši.",
    "e": "🍄",
    "q": "The Smurfs (1981 TV series)",
    "src": "v1",
@@ -850,7 +1063,13 @@
      "n": "24ur: Najbolj priljubljene risanke na VOYO",
      "u": "https://www.24ur.com/tv-oddaje/najbolj-priljubljene-risanke-na-voyo-zabava-za-otroke-in-druzino.html"
     }
-   ]
+   ],
+   "en": {
+    "t": "The Smurfs",
+    "o": "Smrkci",
+    "y": "Community and cooperation; everyone has a role.",
+    "w": "Gargamel can scare younger children."
+   }
   },
   {
    "t": "Koyaa",
@@ -873,11 +1092,16 @@
     1
    ],
    "lang": "brez",
-   "y": "Epizode po 2 minuti 45 sekund, brez besed: nagajivi predmeti in mirno reševanje težav. Priporočeno od 3. leta.",
+   "y": "Epizode po 2 minuti in 45 sekund, brez besed: nagajivi predmeti in mirno reševanje težav. Priporočena od 3. leta.",
    "e": "🐦",
    "q": "Koyaa Kolja Saksida",
    "sl": 1,
-   "src": "v1"
+   "src": "v1",
+   "en": {
+    "t": "Koyaa",
+    "o": "Kolja Saksida, Slovenian animation",
+    "y": "Episodes of 2 minutes 45 seconds, no words: mischievous objects and calm problem solving. Recommended from age 3."
+   }
   },
   {
    "t": "Egon in Ajda",
@@ -903,7 +1127,12 @@
    "e": "🐿️",
    "q": "Egon in Ajda risanka",
    "sl": 1,
-   "src": "v1"
+   "src": "v1",
+   "en": {
+    "t": "Egon and Ajda",
+    "o": "a squirrel and a little bear",
+    "y": "They grow up like brother and sister in a chestnut tree; nature, seasons and sibling relationships."
+   }
   },
   {
    "t": "Tjaša Maša",
@@ -925,11 +1154,16 @@
     1
    ],
    "lang": "sinh",
-   "y": "Domišljija in igra s pravljicami — npr. kaj, če princesa ne potrebuje rešitve.",
+   "y": "Domišljija in igra s pravljicami — na primer, kaj če princesa ne potrebuje rešitve.",
    "e": "👑",
    "q": "Tjaša Maša risanka",
    "sl": 1,
-   "src": "v1"
+   "src": "v1",
+   "en": {
+    "t": "Tjaša Maša",
+    "o": "cartoon on RTV Slovenia",
+    "y": "Imagination and playing with fairy tales — for example, what if the princess doesn't need rescuing?"
+   }
   },
   {
    "t": "Lov na medveda",
@@ -955,7 +1189,13 @@
    "w": "Srečanje z medvedom v votlini je za najmlajše napeto.",
    "e": "🐻",
    "q": "We're Going on a Bear Hunt (film)",
-   "src": "v1"
+   "src": "v1",
+   "en": {
+    "t": "We're Going on a Bear Hunt",
+    "o": "Lov na medveda",
+    "y": "A film based on the well-known picture book; five children on an adventure.",
+    "w": "Meeting the bear in the cave is tense for the youngest."
+   }
   },
   {
    "t": "Zverinice iz gozda Hokipoki",
@@ -977,11 +1217,17 @@
     2
    ],
    "lang": "slo",
-   "y": "Prijateljstvo in pravila v gozdu, s pripovedjo v slovenščini. Na sporedu občasno.",
+   "y": "Prijateljstvo in pravila v gozdu, s pripovedjo v slovenščini. Občasno na sporedu.",
    "w": "Lisjak Zmikavt je plenilec — rahla napetost.",
    "e": "🦊",
    "q": "Dyrene i Hakkebakkeskogen",
-   "src": "v1"
+   "src": "v1",
+   "en": {
+    "t": "The Animals of Hakkebakke Forest",
+    "o": "Norwegian puppet film",
+    "y": "Friendship and rules in the forest, narrated in Slovenian. Shown occasionally.",
+    "w": "Mikkel the fox is a predator — mild tension."
+   }
   },
   {
    "t": "Wissper – šepetalka živalim",
@@ -1012,7 +1258,12 @@
      "n": "VOYO blog – Za otroke",
      "u": "https://voyo.si/blog/za-otroke"
     }
-   ]
+   ],
+   "en": {
+    "t": "Wissper",
+    "o": "Wissper",
+    "y": "A girl who talks to animals and helps them — empathy, calm tone."
+   }
   },
   {
    "t": "Tri mucke",
@@ -1035,10 +1286,16 @@
    ],
    "lang": "sinh",
    "y": "Kratke zgodbe o vsakdanjih situacijah in sodelovanju med sorojenci.",
-   "w": "Svetle barve, pesmice in hitro menjavanje prizorov — za malčke odmerjaj.",
+   "w": "Svetle barve, pesmice in hitro menjavanje prizorov — malčkom gledanje odmerjajte.",
    "e": "🐱",
    "q": "Kid-E-Cats",
-   "src": "v1"
+   "src": "v1",
+   "en": {
+    "t": "Kid-E-Cats",
+    "o": "Tri mucke",
+    "y": "Short stories about everyday situations and cooperation between siblings.",
+    "w": "Bright colours, songs and fast scene changes — limit viewing for toddlers."
+   }
   },
   {
    "t": "Pujsa Pepa",
@@ -1061,7 +1318,7 @@
     1
    ],
    "lang": "sinh",
-   "y": "Epizode po 5 minut, družinsko življenje, ponavljanje.",
+   "y": "Epizode po 5 minut: družinsko življenje in ponavljanje.",
    "w": "Pepa je včasih nesramna do staršev — dober povod za pogovor.",
    "e": "🐷",
    "q": "Peppa Pig",
@@ -1075,7 +1332,13 @@
      "n": "24ur: Najbolj priljubljene risanke na VOYO",
      "u": "https://www.24ur.com/tv-oddaje/najbolj-priljubljene-risanke-na-voyo-zabava-za-otroke-in-druzino.html"
     }
-   ]
+   ],
+   "en": {
+    "t": "Peppa Pig",
+    "o": "Pujsa Pepa",
+    "y": "5-minute episodes: family life and repetition.",
+    "w": "Peppa is sometimes rude to her parents — a good starting point for a talk."
+   }
   },
   {
    "t": "Raziskovalka Dora",
@@ -1099,18 +1362,24 @@
    ],
    "lang": "sinh",
    "y": "Vabi k odgovarjanju in reševanju ugank; spodbuja radovednost.",
-   "w": "Kričanje v ekran in ponavljajoči se pozivi; za nekatere otroke naporno.",
+   "w": "Kričanje v zaslon in ponavljajoči se pozivi sta za nekatere otroke naporna.",
    "e": "🗺️",
    "q": "Dora the Explorer",
    "src": "v1",
    "alani": {
     "u": "https://www.alaniroots.com/risanke/raziskovalka-dora",
     "l": "stran risanke"
+   },
+   "en": {
+    "t": "Dora the Explorer",
+    "o": "Raziskovalka Dora",
+    "y": "Invites children to answer and solve puzzles; encourages curiosity.",
+    "w": "Shouting at the screen and repeated prompts can be tiring for some children."
    }
   },
   {
    "t": "Robocar Poli",
-   "o": "",
+   "o": "Robocar POLI",
    "a": [
     3,
     6
@@ -1143,7 +1412,13 @@
      "n": "VOYO blog – Za otroke",
      "u": "https://voyo.si/blog/za-otroke"
     }
-   ]
+   ],
+   "en": {
+    "t": "Robocar Poli",
+    "o": "Robocar POLI",
+    "y": "Road safety and helping others, explained in a child-friendly way.",
+    "w": "Sirens, fast vehicles and rescue missions — livelier than it looks."
+   }
   },
   {
    "t": "Živalski preiskovalci",
@@ -1175,11 +1450,16 @@
      "n": "VOYO blog – Za otroke",
      "u": "https://voyo.si/blog/za-otroke"
     }
-   ]
+   ],
+   "en": {
+    "t": "Animal Investigators",
+    "o": "Živalski preiskovalci",
+    "y": "Exciting enough to hold attention, yet gentle; encourages questions and observation."
+   }
   },
   {
    "t": "Bluey",
-   "o": "",
+   "o": "Ludo Studio, ABC Kids",
    "a": [
     3,
     8
@@ -1197,10 +1477,15 @@
     1
    ],
    "lang": "preveri",
-   "y": "Igra, domišljija in čustva v družini; pogosto omenjena kot zgled kakovostne otroške serije.",
+   "y": "Igra, domišljija in čustva v družini; pogosto jo navajajo kot zgled kakovostne otroške serije.",
    "e": "🐶",
    "q": "Bluey (2018 TV series)",
-   "src": "v1"
+   "src": "v1",
+   "en": {
+    "t": "Bluey",
+    "o": "Ludo Studio, ABC Kids",
+    "y": "Play, imagination and emotions in a family; often cited as a model of quality children's television."
+   }
   },
   {
    "t": "Maša in medved",
@@ -1223,8 +1508,8 @@
     1
    ],
    "lang": "sinh",
-   "y": "Prijateljstvo in humor, zelo priljubljena.",
-   "w": "Zelo hiter tempo, kričanje in nagajivo vedenje brez posledic — otroka prej navije kot umiri.",
+   "y": "Prijateljstvo in humor; zelo priljubljena.",
+   "w": "Zelo hiter tempo, kričanje in nagajivo vedenje brez posledic — otroka prej razdraži kot umiri.",
    "e": "🧸",
    "q": "Masha and the Bear",
    "src": "v1",
@@ -1237,6 +1522,12 @@
    "alani": {
     "u": "https://www.alaniroots.com/risanke",
     "l": "omenjena v katalogu"
+   },
+   "en": {
+    "t": "Masha and the Bear",
+    "o": "Maša in medved",
+    "y": "Friendship and humour; very popular.",
+    "w": "Very fast pace, shouting and naughty behaviour without consequences — more likely to wind a child up than calm them down."
    }
   },
   {
@@ -1261,7 +1552,7 @@
    ],
    "lang": "sinh",
    "y": "Pomoč drugim in timsko delo.",
-   "w": "Visoko stimulativna: hitri rezi, glasna glasba, nenehna akcija in reševanje vsega s pripomočki — narejena tudi za prodajo igrač. Le kratko, nikoli pred spanjem.",
+   "w": "Zelo stimulativna: hitri rezi, glasna glasba, nenehna akcija in reševanje vsega s pripomočki — narejena tudi za prodajo igrač. Le kratko in nikoli pred spanjem.",
    "e": "🐕",
    "q": "PAW Patrol",
    "src": "v1",
@@ -1274,7 +1565,13 @@
      "n": "24ur: Najbolj priljubljene risanke na VOYO",
      "u": "https://www.24ur.com/tv-oddaje/najbolj-priljubljene-risanke-na-voyo-zabava-za-otroke-in-druzino.html"
     }
-   ]
+   ],
+   "en": {
+    "t": "PAW Patrol",
+    "o": "Tačke na patrulji",
+    "y": "Helping others and teamwork.",
+    "w": "Highly stimulating: fast cuts, loud music, constant action and gadgets solving everything — also made to sell toys. Only briefly, never before bed."
+   }
   },
   {
    "t": "Pižamarji",
@@ -1306,7 +1603,13 @@
      "n": "24ur: Najbolj priljubljene risanke na VOYO",
      "u": "https://www.24ur.com/tv-oddaje/najbolj-priljubljene-risanke-na-voyo-zabava-za-otroke-in-druzino.html"
     }
-   ]
+   ],
+   "en": {
+    "t": "PJ Masks",
+    "o": "Pižamarji",
+    "y": "Superheroes who learn to cooperate.",
+    "w": "Action, fights with villains and night-time tension — despite the name, not for bedtime."
+   }
   },
   {
    "t": "Mia in jaz",
@@ -1328,8 +1631,8 @@
     3
    ],
    "lang": "sinh",
-   "y": "Fantazijski svet, pogum in prijateljstvo za starejše.",
-   "w": "Akcijski prizori; za mlajše od 6 let prehitro.",
+   "y": "Domišljijski svet, pogum in prijateljstvo za starejše otroke.",
+   "w": "Akcijski prizori; za otroke, mlajše od 6 let, prehitra.",
    "e": "🦄",
    "q": "Mia and Me",
    "src": "v1",
@@ -1342,7 +1645,13 @@
      "n": "24ur: Najbolj priljubljene risanke na VOYO",
      "u": "https://www.24ur.com/tv-oddaje/najbolj-priljubljene-risanke-na-voyo-zabava-za-otroke-in-druzino.html"
     }
-   ]
+   ],
+   "en": {
+    "t": "Mia and Me",
+    "o": "Mia in jaz",
+    "y": "A fantasy world, courage and friendship for older children.",
+    "w": "Action scenes; too fast for children under 6."
+   }
   },
   {
    "t": "Medvedek Pu",
@@ -1373,6 +1682,11 @@
    "alani": {
     "u": "https://www.alaniroots.com/risanke",
     "l": "omenjena v katalogu"
+   },
+   "en": {
+    "t": "Winnie the Pooh",
+    "o": "Disney",
+    "y": "Gentle stories about friendship in the Hundred Acre Wood; slow pace and a warm narrator."
    }
   },
   {
@@ -1402,7 +1716,13 @@
    "w": "Nekatere epizode (Mrkulja) so za malčke strašljive.",
    "ytq": "Moomin official",
    "q": "Moominvalley (TV series)",
-   "src": "v2"
+   "src": "v2",
+   "en": {
+    "t": "The Moomins",
+    "o": "Moomins / Moominvalley",
+    "y": "A family of trolls from Moominvalley: curiosity, tolerance and accepting those who are different. Calm and poetic.",
+    "w": "Some episodes (the Groke) are scary for toddlers."
+   }
   },
   {
    "t": "Sneženi mož",
@@ -1426,10 +1746,10 @@
     1
    ],
    "lang": "brez",
-   "y": "Božična klasika brez besed, samo glasba in risba s svinčnikom. 26 minut čarobnega miru.",
+   "y": "Božična klasika brez besed, le glasba in risba s svinčnikom. 26 minut čarobnega miru.",
    "old": 1,
    "yr": 1982,
-   "w": "Konec je žalosten — sneženi mož se stopi. Bodi zraven za pogovor.",
+   "w": "Konec je žalosten — sneženi mož se stopi. Bodite zraven za pogovor.",
    "ytq": "The Snowman 1982",
    "q": "The Snowman (1982 film)",
    "src": "v2",
@@ -1438,7 +1758,13 @@
      "n": "RTV Živ žav – Posebne epizode risank",
      "u": "https://ziv-zav.rtvslo.si/oddaja/praznicne-risanke/173251386"
     }
-   ]
+   ],
+   "en": {
+    "t": "The Snowman",
+    "o": "Raymond Briggs, 1982",
+    "y": "A wordless Christmas classic, just music and pencil drawings. 26 minutes of magical calm.",
+    "w": "The ending is sad — the snowman melts. Be there to talk about it."
+   }
   },
   {
    "t": "Rožnati panter",
@@ -1464,10 +1790,16 @@
    "y": "Elegantna slapstick klasika brez besed z znamenito jazz melodijo.",
    "old": 1,
    "yr": 1969,
-   "w": "Pretepanje in padci brez posledic.",
+   "w": "Udarci in padci brez posledic.",
    "ytq": "Pink Panther official",
    "q": "The Pink Panther Show",
-   "src": "v2"
+   "src": "v2",
+   "en": {
+    "t": "The Pink Panther",
+    "o": "Rožnati panter",
+    "y": "An elegant wordless slapstick classic with the famous jazz theme.",
+    "w": "Blows and falls without consequences."
+   }
   },
   {
    "t": "Tom in Jerry",
@@ -1492,16 +1824,22 @@
     4
    ],
    "lang": "brez",
-   "y": "Najbolj znan mačka-miš dvoboj; skoraj brez besed, zato razumljiv vsem.",
+   "y": "Najbolj znan dvoboj mačke in miši; skoraj brez besed, zato razumljiv vsem.",
    "old": 1,
    "yr": 1940,
-   "w": "Nenehno nasilje kot šala (kladiva, eksplozije, pasti) — gledaj zraven in povej, da pri ljudeh to boli.",
+   "w": "Nenehno nasilje kot šala (kladiva, eksplozije, pasti) — glejte skupaj in otroku povejte, da to ljudi boli.",
    "ytq": "Tom and Jerry official",
    "q": "Tom and Jerry",
    "src": "v2",
    "alani": {
     "u": "https://www.alaniroots.com/risanke",
     "l": "v katalogu označena kot visoka stimulacija"
+   },
+   "en": {
+    "t": "Tom and Jerry",
+    "o": "Hanna-Barbera",
+    "y": "The best-known cat-and-mouse duel; almost without words, so everyone understands it.",
+    "w": "Constant violence played for laughs (hammers, explosions, traps) — watch together and explain that this hurts real people."
    }
   },
   {
@@ -1531,7 +1869,13 @@
    "yr": 1930,
    "w": "Dinamit, pasti in padci s pečine; zelo hiter tempo.",
    "q": "Looney Tunes",
-   "src": "v2"
+   "src": "v2",
+   "en": {
+    "t": "Looney Tunes",
+    "o": "Bugs Bunny, Speedy Gonzales, Daffy Duck",
+    "y": "Classic Warner Bros. humour with wordplay and absurdity.",
+    "w": "Dynamite, traps and falls off cliffs; very fast pace."
+   }
   },
   {
    "t": "Scooby-Doo",
@@ -1555,12 +1899,18 @@
     4
    ],
    "lang": "sinh",
-   "y": "Druščina razkriva »duhove«, ki so na koncu vedno preoblečeni ljudje — dobro za razbijanje strahu pred pošastmi.",
+   "y": "Druščina razkrinkava »duhove«, ki so na koncu vedno preoblečeni ljudje — dobro za premagovanje strahu pred pošastmi.",
    "old": 1,
    "yr": 1969,
    "w": "Pošasti in temni prizori lahko mlajše prestrašijo.",
    "q": "Scooby-Doo",
-   "src": "v2"
+   "src": "v2",
+   "en": {
+    "t": "Scooby-Doo",
+    "o": "Hanna-Barbera, 1969–",
+    "y": "A gang unmasks 'ghosts' who always turn out to be people in disguise — good for overcoming fear of monsters.",
+    "w": "Monsters and dark scenes can frighten younger children."
+   }
   },
   {
    "t": "Flintstonovi",
@@ -1583,12 +1933,18 @@
     2
    ],
    "lang": "sinh",
-   "y": "Družinska komedija iz kamene dobe; prva animirana TV-nanizanka v udarnem terminu.",
+   "y": "Družinska komedija iz kamene dobe; prva animirana TV-nanizanka v najbolj gledanem terminu.",
    "old": 1,
    "yr": 1960,
-   "w": "Pisana za odrasle gledalce šestdesetih: nekaj šal in vedenja je zastarelih.",
+   "w": "Napisana za odrasle gledalce šestdesetih let: nekaj šal in vedenja je zastarelih.",
    "q": "The Flintstones",
-   "src": "v2"
+   "src": "v2",
+   "en": {
+    "t": "The Flintstones",
+    "o": "Flintstonovi",
+    "y": "A Stone Age family comedy; the first animated prime-time TV series.",
+    "w": "Written for adult viewers of the 1960s: some jokes and behaviour are dated."
+   }
   },
   {
    "t": "Heidi",
@@ -1615,7 +1971,7 @@
    "y": "Deklica v švicarskih Alpah: narava, dedek, prijateljstvo. Počasna in topla.",
    "old": 1,
    "yr": 1974,
-   "w": "Zgodbe o ločitvi od doma in bolezni prijateljice znajo razžalostiti.",
+   "w": "Zgodbe o ločitvi od doma in o bolezni prijateljice lahko otroka razžalostijo.",
    "ytq": "Heidi cartoon",
    "q": "Heidi, Girl of the Alps",
    "src": "v2",
@@ -1624,7 +1980,13 @@
      "n": "24ur: Najbolj priljubljene risanke na VOYO",
      "u": "https://www.24ur.com/tv-oddaje/najbolj-priljubljene-risanke-na-voyo-zabava-za-otroke-in-druzino.html"
     }
-   ]
+   ],
+   "en": {
+    "t": "Heidi",
+    "o": "Heidi, 1974 / 2015",
+    "y": "A girl in the Swiss Alps: nature, her grandfather and friendship. Slow and warm.",
+    "w": "Stories about leaving home and a friend's illness can make children sad."
+   }
   },
   {
    "t": "Pika Nogavička",
@@ -1650,10 +2012,16 @@
    "y": "Najmočnejša deklica na svetu: samostojnost, domišljija in humor po Astrid Lindgren.",
    "old": 1,
    "yr": 1997,
-   "w": "Pika ne uboga odraslih — povod za pogovor, kje so meje.",
+   "w": "Pika ne uboga odraslih — dober povod za pogovor o mejah.",
    "ytq": "Pippi Longstocking animated",
    "q": "Pippi Longstocking (1997 TV series)",
-   "src": "v2"
+   "src": "v2",
+   "en": {
+    "t": "Pippi Longstocking",
+    "o": "Pika Nogavička, 1997",
+    "y": "The strongest girl in the world: independence, imagination and humour from Astrid Lindgren.",
+    "w": "Pippi doesn't obey adults — a good starting point for talking about limits."
+   }
   },
   {
    "t": "Garfield",
@@ -1676,13 +2044,19 @@
     1
    ],
    "lang": "preveri",
-   "y": "Len mačkon, lazanja in suhoparen humor.",
+   "y": "Len maček, lazanja in suhoparen humor.",
    "old": 1,
    "yr": 1988,
-   "w": "Več besednih šal kot dogajanja — za mlajše dolgočasno.",
+   "w": "Več besednih šal kot dogajanja — za mlajše dolgočasna.",
    "ytq": "Garfield and Friends",
    "q": "Garfield and Friends",
-   "src": "v2"
+   "src": "v2",
+   "en": {
+    "t": "Garfield",
+    "o": "Garfield and Friends",
+    "y": "A lazy cat, lasagne and dry humour.",
+    "w": "More wordplay than action — boring for younger children."
+   }
   },
   {
    "t": "Teletubiji",
@@ -1705,13 +2079,19 @@
     1
    ],
    "lang": "brez",
-   "y": "Zelo počasna, ponavljajoča se serija, narejena posebej za najmlajše.",
+   "y": "Zelo počasna serija s ponavljanjem, narejena posebej za najmlajše.",
    "old": 1,
    "yr": 1997,
    "w": "Do 2. leta zasloni niso priporočeni.",
    "ytq": "Teletubbies official",
    "q": "Teletubbies",
-   "src": "v2"
+   "src": "v2",
+   "en": {
+    "t": "Teletubbies",
+    "o": "Teletubiji",
+    "y": "A very slow, repetitive series made especially for the youngest.",
+    "w": "Screens are not recommended under age 2."
+   }
   },
   {
    "t": "Miki Miška",
@@ -1738,7 +2118,13 @@
    "yr": 2006,
    "w": "Glasne pesmice in nagovarjanje gledalca.",
    "q": "Mickey Mouse Clubhouse",
-   "src": "v2"
+   "src": "v2",
+   "en": {
+    "t": "Mickey Mouse",
+    "o": "Mickey Mouse Clubhouse / Funhouse",
+    "y": "Mickey and friends solve simple puzzles and tasks together with the child.",
+    "w": "Loud songs and talking to the viewer."
+   }
   },
   {
    "t": "Bing",
@@ -1767,7 +2153,13 @@
    "w": "Bing pogosto joka ali se jezi — kar je pravzaprav namen.",
    "ytq": "Bing Bunny official",
    "q": "Bing (TV series)",
-   "src": "v2"
+   "src": "v2",
+   "en": {
+    "t": "Bing",
+    "o": "Bing Bunny",
+    "y": "Bing the bunny and his carer Flop: everyday toddler troubles (sharing, fear, anger) calmly explained.",
+    "w": "Bing often cries or gets angry — which is actually the point."
+   }
   },
   {
    "t": "Hej, Duggee",
@@ -1792,10 +2184,16 @@
    "lang": "preveri",
    "y": "Psiček Duggee in otroci zbirajo značke za nove spretnosti. Duhovita tudi za starše.",
    "yr": 2014,
-   "w": "Hitrejše montaže in pesmice kot pri drugih za to starost.",
+   "w": "Hitrejša montaža in več pesmic kot pri drugih risankah za to starost.",
    "ytq": "Hey Duggee official",
    "q": "Hey Duggee",
-   "src": "v2"
+   "src": "v2",
+   "en": {
+    "t": "Hey Duggee",
+    "o": "BBC",
+    "y": "Duggee the dog and the children collect badges for new skills. Witty for parents too.",
+    "w": "Faster editing and more songs than other shows for this age."
+   }
   },
   {
    "t": "Sara in Raček",
@@ -1819,7 +2217,7 @@
     1
    ],
    "lang": "sinh",
-   "y": "Ena najbolj umirjenih risank sploh: deklica, raca in čudni, nežni vsakdanji prizori.",
+   "y": "Ena najbolj umirjenih risank sploh: deklica, raca ter nenavadni, nežni vsakdanji prizori.",
    "yr": 2013,
    "ytq": "Sarah and Duck official",
    "q": "Sarah & Duck",
@@ -1829,7 +2227,12 @@
      "n": "RTV Živ žav – Risanke",
      "u": "https://ziv-zav.rtvslo.si/risanke"
     }
-   ]
+   ],
+   "en": {
+    "t": "Sarah & Duck",
+    "o": "Sara in Raček",
+    "y": "One of the calmest cartoons of all: a girl, a duck and odd, gentle everyday scenes."
+   }
   },
   {
    "t": "Puffin Rock",
@@ -1855,7 +2258,12 @@
    "y": "Mlada morska papiga na irskem otoku; nežna pripoved, prava narava in živali.",
    "yr": 2015,
    "q": "Puffin Rock",
-   "src": "v2"
+   "src": "v2",
+   "en": {
+    "t": "Puffin Rock",
+    "o": "Puffin Rock",
+    "y": "A young puffin on an Irish island; gentle narration, real nature and animals."
+   }
   },
   {
    "t": "Čarli in Lola",
@@ -1882,7 +2290,12 @@
    "yr": 2005,
    "ytq": "Charlie and Lola official",
    "q": "Charlie and Lola",
-   "src": "v2"
+   "src": "v2",
+   "en": {
+    "t": "Charlie and Lola",
+    "o": "Čarli in Lola",
+    "y": "An older brother helps his little sister when she's picky, scared or can't fall asleep."
+   }
   },
   {
    "t": "Oktonavti",
@@ -1908,13 +2321,19 @@
    "lang": "sinh",
    "y": "Podvodna ekipa reševalcev: prave živali in dejstva o morju.",
    "yr": 2010,
-   "w": "Reševalne akcije in neurja so napete.",
+   "w": "Reševalne akcije in neurja so lahko napeti.",
    "ytq": "Octonauts official",
    "q": "Octonauts",
    "src": "v2",
    "alani": {
     "u": "https://www.alaniroots.com/risanke",
     "l": "omenjena v katalogu"
+   },
+   "en": {
+    "t": "Octonauts",
+    "o": "Oktonavti",
+    "y": "An underwater rescue team: real animals and facts about the sea.",
+    "w": "Rescue missions and storms can be tense."
    }
   },
   {
@@ -1942,7 +2361,13 @@
    "yr": 2021,
    "w": "Zelo pisano, veliko pesmic in nagovarjanja — bolj vzburja kot pomirja.",
    "q": "Gabby's Dollhouse",
-   "src": "v2"
+   "src": "v2",
+   "en": {
+    "t": "Gabby's Dollhouse",
+    "o": "Gabbyjina hišica za lutke",
+    "y": "Crafts and play with cat characters; a mix of live action and animation.",
+    "w": "Very colourful, lots of songs and talking to the viewer — more exciting than calming."
+   }
   },
   {
    "t": "Doktorica Plišanka",
@@ -1968,7 +2393,12 @@
    "y": "Deklica »zdravi« igrače: zmanjša strah pred zdravnikom in uči skrbi.",
    "yr": 2012,
    "q": "Doc McStuffins",
-   "src": "v2"
+   "src": "v2",
+   "en": {
+    "t": "Doc McStuffins",
+    "o": "Doktorica Plišanka",
+    "y": "A girl who 'treats' toys: reduces fear of the doctor and teaches care."
+   }
   },
   {
    "t": "Spidey in njegovi čudoviti prijatelji",
@@ -1991,11 +2421,17 @@
     3
    ],
    "lang": "sinh",
-   "y": "Superjunaki za predšolske; sodelovanje in pomoč.",
+   "y": "Superjunaki za predšolske otroke; sodelovanje in pomoč.",
    "yr": 2021,
    "w": "Hitri spopadi z zlikovci, eksplozije in hrup.",
    "q": "Spidey and His Amazing Friends",
-   "src": "v2"
+   "src": "v2",
+   "en": {
+    "t": "Spidey and His Amazing Friends",
+    "o": "Spidey in njegovi čudoviti prijatelji",
+    "y": "Superheroes for preschoolers; cooperation and helping.",
+    "w": "Fast fights with villains, explosions and noise."
+   }
   },
   {
    "t": "CoComelon",
@@ -2021,12 +2457,18 @@
    "lang": "sinh",
    "y": "Pesmice o vsakdanjih rutinah (umivanje, spanje, hrana).",
    "yr": 2006,
-   "w": "Ena najbolj stimulativnih vsebin za malčke: nenehna glasba, rez vsakih par sekund, nasičene barve. Strokovnjaki odsvetujejo; če že, zelo kratko.",
+   "w": "Ena najbolj stimulativnih vsebin za malčke: nenehna glasba, rez vsakih nekaj sekund, nasičene barve. Strokovnjaki jo odsvetujejo; če že, naj bo gledanje zelo kratko.",
    "q": "CoComelon",
    "src": "v2",
    "alani": {
     "u": "https://www.alaniroots.com/risanke",
     "l": "v katalogu označena kot visoka stimulacija"
+   },
+   "en": {
+    "t": "CoComelon",
+    "o": "CoComelon",
+    "y": "Songs about everyday routines (washing, sleeping, eating).",
+    "w": "One of the most stimulating shows for toddlers: constant music, a cut every few seconds, saturated colours. Experts advise against it; if at all, keep it very short."
    }
   },
   {
@@ -2053,9 +2495,15 @@
    "lang": "tuje",
    "y": "Igrana vsebina o vozilih, igriščih in poklicih.",
    "yr": 2014,
-   "w": "Kričeč, hiperaktiven voditelj in hitra montaža. Le v angleščini.",
+   "w": "Kričav, hiperaktiven voditelj in hitra montaža. Le v angleščini.",
    "q": "Blippi",
-   "src": "v2"
+   "src": "v2",
+   "en": {
+    "t": "Blippi",
+    "o": "Blippi",
+    "y": "Live-action videos about vehicles, playgrounds and jobs.",
+    "w": "A loud, hyperactive host and fast editing. English only."
+   }
   },
   {
    "t": "Super Wings",
@@ -2091,7 +2539,13 @@
      "n": "VOYO blog – Za otroke",
      "u": "https://voyo.si/blog/za-otroke"
     }
-   ]
+   ],
+   "en": {
+    "t": "Super Wings",
+    "o": "on VOYO as Super krila",
+    "y": "Jett the plane delivers parcels around the world and learns about countries.",
+    "w": "Transformations into robots and rescue missions — lively."
+   }
   },
   {
    "t": "Spužva Bob Kvadratnik",
@@ -2126,7 +2580,13 @@
      "n": "VOYO blog – Za otroke",
      "u": "https://voyo.si/blog/za-otroke"
     }
-   ]
+   ],
+   "en": {
+    "t": "SpongeBob SquarePants",
+    "o": "on VOYO as Spuži Kvadratnik",
+    "y": "Absurd humour from Bikini Bottom; a cult series.",
+    "w": "Shouting, grimaces and a fast pace; some humour is for older kids."
+   }
   },
   {
    "t": "Pokémon",
@@ -2152,10 +2612,16 @@
    "lang": "sinh",
    "y": "Ash, Pikachu in pozneje Liko ter Roy: prijateljstvo, trud in skrb za Pokémone. Za mnoge otroke vstop v zbiranje kart.",
    "yr": 1997,
-   "w": "Spopadi med Pokémoni so jedro vsake epizode, pa tudi bliskajoči napadi. Povezana z nakupom kart in iger.",
+   "w": "Spopadi med Pokémoni so jedro vsake epizode, prav tako bliskajoči napadi. Serija je povezana z nakupom kart in iger.",
    "ytq": "Pokemon official",
    "q": "Pokémon (TV series)",
-   "src": "v2"
+   "src": "v2",
+   "en": {
+    "t": "Pokémon",
+    "o": "Pokémon, from 1997 to Horizons",
+    "y": "Ash, Pikachu and later Liko and Roy: friendship, effort and caring for Pokémon. For many children, a gateway to card collecting.",
+    "w": "Pokémon battles are the core of every episode, as are flashing attacks. Linked to buying cards and games."
+   }
   },
   {
    "t": "Pokémon: Concierge",
@@ -2181,7 +2647,12 @@
    "y": "Mirna plastelinska serija o hotelu za Pokémone na otoku — brez spopadov, o skrbi in prijaznosti. Pokémon za pred spanjem.",
    "yr": 2023,
    "q": "Pokémon Concierge",
-   "src": "v2"
+   "src": "v2",
+   "en": {
+    "t": "Pokémon Concierge",
+    "o": "stop-motion",
+    "y": "A calm claymation series about a hotel for Pokémon on an island — no battles, about care and kindness. Pokémon for bedtime."
+   }
   },
   {
    "t": "Sonic Prime",
@@ -2208,7 +2679,13 @@
    "yr": 2022,
    "w": "Zelo hitra akcija, bliski in spopadi.",
    "q": "Sonic Prime",
-   "src": "v2"
+   "src": "v2",
+   "en": {
+    "t": "Sonic Prime",
+    "o": "Sonic Prime",
+    "y": "Sonic the Hedgehog through parallel worlds; for game fans.",
+    "w": "Very fast action, flashes and fights."
+   }
   },
   {
    "t": "Čudežna: Pikapolonica in Črni mačon",
@@ -2236,7 +2713,13 @@
    "yr": 2015,
    "w": "Zlikovci, ki ljudi spreminjajo v pošasti; najstniške simpatije.",
    "q": "Miraculous: Tales of Ladybug & Cat Noir",
-   "src": "v2"
+   "src": "v2",
+   "en": {
+    "t": "Miraculous: Tales of Ladybug & Cat Noir",
+    "o": "Čudežna: Pikapolonica in Črni mačon",
+    "y": "Two Parisian teenagers as superheroes; friendship and secrets.",
+    "w": "Villains who turn people into monsters; teenage crushes."
+   }
   },
   {
    "t": "Lego Ninjago",
@@ -2260,12 +2743,18 @@
     4
    ],
    "lang": "sinh",
-   "y": "Ninje, ki trenirajo in rešujejo svet; za ljubitelje kock.",
+   "y": "Nindže, ki trenirajo in rešujejo svet; za ljubitelje kock.",
    "yr": 2011,
    "w": "Boji z orožjem v skoraj vsaki epizodi; tesno povezana s prodajo igrač.",
    "ytq": "LEGO Ninjago official",
    "q": "Ninjago (TV series)",
-   "src": "v2"
+   "src": "v2",
+   "en": {
+    "t": "Lego Ninjago",
+    "o": "Ninjago",
+    "y": "Ninjas who train and save the world; for Lego fans.",
+    "w": "Fights with weapons in almost every episode; closely tied to toy sales."
+   }
   },
   {
    "t": "Ben 10",
@@ -2292,7 +2781,13 @@
    "yr": 2005,
    "w": "Spopadi in pošasti; precej hrupna.",
    "q": "Ben 10 (2005 TV series)",
-   "src": "v2"
+   "src": "v2",
+   "en": {
+    "t": "Ben 10",
+    "o": "Ben 10",
+    "y": "A boy with a watch that turns him into aliens.",
+    "w": "Fights and monsters; quite noisy."
+   }
   },
   {
    "t": "Neverjetni svet Gumballa",
@@ -2320,7 +2815,13 @@
    "yr": 2011,
    "w": "Eden najhitrejših tempov na TV; sarkazem in hrup.",
    "q": "The Amazing World of Gumball",
-   "src": "v2"
+   "src": "v2",
+   "en": {
+    "t": "The Amazing World of Gumball",
+    "o": "Neverjetni svet Gumballa",
+    "y": "A witty, creative comedy about the Watterson family.",
+    "w": "One of the fastest paces on TV; sarcasm and noise."
+   }
   },
   {
    "t": "Mladi titani, akcija!",
@@ -2346,9 +2847,15 @@
    "lang": "sinh",
    "y": "Parodija superjunakov z veliko neumnosti.",
    "yr": 2013,
-   "w": "Izjemno hiter in glasen; malo vsebine. Le občasno.",
+   "w": "Izjemno hitra in glasna, z malo vsebine. Le občasno.",
    "q": "Teen Titans Go!",
-   "src": "v2"
+   "src": "v2",
+   "en": {
+    "t": "Teen Titans Go!",
+    "o": "Mladi titani, akcija!",
+    "y": "A superhero parody full of silliness.",
+    "w": "Extremely fast and loud, with little substance. Only occasionally."
+   }
   },
   {
    "t": "Želve nindže",
@@ -2377,7 +2884,13 @@
    "yr": 1987,
    "w": "Borilne veščine in orožje v vsaki epizodi.",
    "q": "Teenage Mutant Ninja Turtles (1987 TV series)",
-   "src": "v2"
+   "src": "v2",
+   "en": {
+    "t": "Teenage Mutant Ninja Turtles",
+    "o": "Želve nindže",
+    "y": "Four turtles, pizza and justice in the sewers of New York.",
+    "w": "Martial arts and weapons in every episode."
+   }
   },
   {
    "t": "Avatar: Legenda o Aangu",
@@ -2403,9 +2916,15 @@
    "lang": "sinh",
    "y": "Ena najboljših animiranih serij: odgovornost, vojna in mir, odraščanje.",
    "yr": 2005,
-   "w": "Vojna, izguba in boji; po oceni staršev bolje od 8. leta.",
+   "w": "Vojna, izguba in boji; starši jo priporočajo od 8. leta.",
    "q": "Avatar: The Last Airbender",
-   "src": "v2"
+   "src": "v2",
+   "en": {
+    "t": "Avatar: The Last Airbender",
+    "o": "Avatar: Legenda o Aangu",
+    "y": "One of the best animated series: responsibility, war and peace, growing up.",
+    "w": "War, loss and fighting; parents recommend it from age 8."
+   }
   },
   {
    "t": "Danijel Tiger",
@@ -2428,12 +2947,18 @@
     1
    ],
    "lang": "tuje",
-   "y": "Pesmice-strategije za čustva (»ko se jeziš, globoko vdihni«); razvojno premišljena.",
+   "y": "Pesmice s strategijami za obvladovanje čustev (»ko se jeziš, globoko vdihni«); razvojno premišljena.",
    "yr": 2012,
    "w": "Le v angleščini.",
    "ytq": "Daniel Tiger official",
    "q": "Daniel Tiger's Neighborhood",
-   "src": "v2"
+   "src": "v2",
+   "en": {
+    "t": "Daniel Tiger's Neighborhood",
+    "o": "Danijel Tiger",
+    "y": "Songs with strategies for handling emotions ('when you feel so mad, take a deep breath'); developmentally thoughtful.",
+    "w": "English only."
+   }
   },
   {
    "t": "Paddington",
@@ -2461,7 +2986,12 @@
    "yr": 2019,
    "ytq": "Paddington official",
    "q": "The Adventures of Paddington (2019 TV series)",
-   "src": "v2"
+   "src": "v2",
+   "en": {
+    "t": "The Adventures of Paddington",
+    "o": "Paddington",
+    "y": "A polite little bear from Peru writes letters to Aunt Lucy about new experiences."
+   }
   },
   {
    "t": "Moj sosed Totoro",
@@ -2489,7 +3019,13 @@
    "old": 1,
    "yr": 1988,
    "w": "Mama je v bolnišnici, mlajša sestra se izgubi — nekaj tesnobnih trenutkov.",
-   "src": "v3"
+   "src": "v3",
+   "en": {
+    "t": "My Neighbor Totoro",
+    "o": "Studio Ghibli, 1988",
+    "y": "Two sisters move to the countryside and meet a forest spirit. A slow, gentle film about nature and imagination.",
+    "w": "Mum is in hospital, the younger sister gets lost — a few anxious moments."
+   }
   },
   {
    "t": "Kikina dostavna služba",
@@ -2516,8 +3052,14 @@
    "q": "Kiki's Delivery Service",
    "old": 1,
    "yr": 1989,
-   "w": "Film traja skoraj dve uri — razdeli ga.",
-   "src": "v3"
+   "w": "Film traja skoraj dve uri — razdelite ga na dva dela.",
+   "src": "v3",
+   "en": {
+    "t": "Kiki's Delivery Service",
+    "o": "Studio Ghibli, 1989",
+    "y": "A young witch becomes independent in a seaside town; about independence and losing self-confidence.",
+    "w": "The film is almost two hours long — split it into two parts."
+   }
   },
   {
    "t": "Ponjo na skali ob morju",
@@ -2540,11 +3082,17 @@
     3
    ],
    "lang": "sinh",
-   "y": "Ribica, ki želi postati deklica; čarobno prijateljstvo.",
+   "y": "Ribica, ki si želi postati deklica; čarobno prijateljstvo.",
    "q": "Ponyo",
    "yr": 2008,
    "w": "Prizor nevihte in poplave je glasen in napet.",
-   "src": "v3"
+   "src": "v3",
+   "en": {
+    "t": "Ponyo",
+    "o": "Studio Ghibli, 2008",
+    "y": "A little fish who wants to become a girl; a magical friendship.",
+    "w": "The storm and flood scene is loud and tense."
+   }
   },
   {
    "t": "Hilda",
@@ -2570,8 +3118,14 @@
    "y": "Pogumna deklica in čarobna bitja v nordijskem svetu; odlično napisana, mirna risba.",
    "q": "Hilda (TV series)",
    "yr": 2018,
-   "w": "Trolli in duhovi so za mlajše lahko strašni.",
-   "src": "v3"
+   "w": "Troli in duhovi so lahko za mlajše strašni.",
+   "src": "v3",
+   "en": {
+    "t": "Hilda",
+    "o": "Netflix",
+    "y": "A brave girl and magical creatures in a Nordic world; superbly written, calm artwork.",
+    "w": "Trolls and spirits can be scary for younger children."
+   }
   },
   {
    "t": "Wallace in Gromit",
@@ -2599,9 +3153,15 @@
    "q": "Wallace & Gromit",
    "old": 1,
    "yr": 1989,
-   "w": "Lov in zlobnež (pingvin Feathers) sta napeta.",
+   "w": "Lov in zlikovec (pingvin Feathers) sta napeta.",
    "ytq": "Wallace and Gromit official",
-   "src": "v3"
+   "src": "v3",
+   "en": {
+    "t": "Wallace & Gromit",
+    "o": "Aardman",
+    "y": "A claymation inventor and his clever dog; British humour for the whole family.",
+    "w": "The chase and the villain (Feathers the penguin) are tense."
+   }
   },
   {
    "t": "Gruffalo",
@@ -2629,7 +3189,13 @@
    "yr": 2009,
    "w": "Gruffalo je za najmlajše na videz strašen.",
    "ytq": "The Gruffalo film",
-   "src": "v3"
+   "src": "v3",
+   "en": {
+    "t": "The Gruffalo",
+    "o": "2009; Slovenian title Zverjasec",
+    "y": "A mouse outwits a fox, an owl, a snake and the Gruffalo; based on the famous picture book. 27 minutes.",
+    "w": "The Gruffalo looks scary to the youngest."
+   }
   },
   {
    "t": "Kipper",
@@ -2657,7 +3223,12 @@
    "old": 1,
    "yr": 1997,
    "ytq": "Kipper the Dog full episodes",
-   "src": "v3"
+   "src": "v3",
+   "en": {
+    "t": "Kipper",
+    "o": "Kipper the Dog, Mick Inkpen",
+    "y": "A dog and his friends in slow, quiet stories about everyday things. One of the calmest series."
+   }
   },
   {
    "t": "Poštar Pat",
@@ -2685,7 +3256,12 @@
    "old": 1,
    "yr": 1981,
    "ytq": "Postman Pat",
-   "src": "v3"
+   "src": "v3",
+   "en": {
+    "t": "Postman Pat",
+    "o": "Poštar Pat",
+    "y": "A postman and Jess the cat in a quiet village; community and helping neighbours."
+   }
   },
   {
    "t": "Thomas lokomotiva",
@@ -2713,9 +3289,15 @@
    "q": "Thomas & Friends",
    "old": 1,
    "yr": 1984,
-   "w": "Novejše (All Engines Go) so precej hitrejše in glasnejše od klasičnih.",
+   "w": "Novejše serije (All Engines Go) so precej hitrejše in glasnejše od klasičnih.",
    "ytq": "Thomas & Friends official",
-   "src": "v3"
+   "src": "v3",
+   "en": {
+    "t": "Thomas & Friends",
+    "o": "Thomas lokomotiva",
+    "y": "Engines and responsibility; the older series are slow and narrated.",
+    "w": "Newer series (All Engines Go) are much faster and louder than the classics."
+   }
   },
   {
    "t": "Gasilec Samo",
@@ -2742,9 +3324,15 @@
    "q": "Fireman Sam",
    "old": 1,
    "yr": 1987,
-   "w": "Požari in reševanja so lahko napeti; Norman vedno dela neumnosti.",
+   "w": "Požari in reševanja so lahko napeti; Norman vedno ušpiči kakšno neumnost.",
    "ytq": "Fireman Sam official",
-   "src": "v3"
+   "src": "v3",
+   "en": {
+    "t": "Fireman Sam",
+    "o": "Gasilec Samo",
+    "y": "A firefighter in a Welsh village; safety and responsibility.",
+    "w": "Fires and rescues can be tense; Norman is always up to mischief."
+   }
   },
   {
    "t": "Bob graditelj",
@@ -2767,12 +3355,17 @@
     1
    ],
    "lang": "sinh",
-   "y": "Gradbinec in stroji, ki se pogovarjajo; sodelovanje in reševanje težav.",
+   "y": "Gradbinec in stroji, ki govorijo; sodelovanje in reševanje težav.",
    "q": "Bob the Builder",
    "old": 1,
    "yr": 1999,
    "ytq": "Bob the Builder official",
-   "src": "v3"
+   "src": "v3",
+   "en": {
+    "t": "Bob the Builder",
+    "o": "Bob graditelj",
+    "y": "A builder and talking machines; cooperation and problem solving."
+   }
   },
   {
    "t": "Franklin",
@@ -2800,7 +3393,12 @@
    "old": 1,
    "yr": 1997,
    "ytq": "Franklin the Turtle full episodes",
-   "src": "v3"
+   "src": "v3",
+   "en": {
+    "t": "Franklin",
+    "o": "Franklin the Turtle",
+    "y": "Franklin the turtle learns about fear, friendship and responsibility; slow and warm."
+   }
   },
   {
    "t": "Miška Maisy",
@@ -2827,7 +3425,12 @@
    "q": "Maisy (TV series)",
    "yr": 1999,
    "ytq": "Maisy Mouse official",
-   "src": "v3"
+   "src": "v3",
+   "en": {
+    "t": "Maisy",
+    "o": "Lucy Cousins",
+    "y": "Simple, colourful little stories with a narrator; very slow."
+   }
   },
   {
    "t": "Ben in Holly",
@@ -2854,7 +3457,12 @@
    "q": "Ben & Holly's Little Kingdom",
    "yr": 2009,
    "ytq": "Ben and Holly's Little Kingdom official",
-   "src": "v3"
+   "src": "v3",
+   "en": {
+    "t": "Ben & Holly's Little Kingdom",
+    "o": "Ben in Holly",
+    "y": "A fairy and an elf in a little kingdom; from the creators of Peppa Pig."
+   }
   },
   {
    "t": "Jakari",
@@ -2877,12 +3485,17 @@
     2
    ],
    "lang": "preveri",
-   "y": "Indijanski deček, ki govori z živalmi; narava in spoštovanje.",
+   "y": "Indijanski deček, ki se pogovarja z živalmi; narava in spoštovanje.",
    "q": "Yakari (TV series)",
    "old": 1,
    "yr": 1983,
    "ytq": "Yakari",
-   "src": "v3"
+   "src": "v3",
+   "en": {
+    "t": "Yakari",
+    "o": "Jakari",
+    "y": "A Native American boy who talks to animals; nature and respect."
+   }
   },
   {
    "t": "Številčki",
@@ -2905,12 +3518,18 @@
     1
    ],
    "lang": "tuje",
-   "y": "Kocke-števila, ki skozi zgodbe učijo seštevanja in odštevanja; strokovno pripravljena.",
+   "y": "Kocke, ki so števila, skozi zgodbe učijo seštevanja in odštevanja; strokovno pripravljena serija.",
    "q": "Numberblocks",
    "yr": 2017,
    "w": "Le v angleščini; dokaj živahna.",
    "ytq": "Numberblocks official",
-   "src": "v3"
+   "src": "v3",
+   "en": {
+    "t": "Numberblocks",
+    "o": "BBC",
+    "y": "Blocks that are numbers teach addition and subtraction through stories; expertly designed.",
+    "w": "English only; fairly lively."
+   }
   },
   {
    "t": "StoryBots",
@@ -2937,7 +3556,13 @@
    "q": "Ask the StoryBots",
    "yr": 2016,
    "w": "Zelo hiter tempo, pesmi in veliko govora.",
-   "src": "v3"
+   "src": "v3",
+   "en": {
+    "t": "Ask the StoryBots",
+    "o": "StoryBots",
+    "y": "Robots answer children's questions (why is the sky blue, etc.).",
+    "w": "Very fast pace, songs and lots of talking."
+   }
   },
   {
    "t": "Ledeno kraljestvo",
@@ -2964,7 +3589,13 @@
    "q": "Frozen (2013 film)",
    "yr": 2013,
    "w": "Volkovi, snežna pošast in smrt staršev na začetku.",
-   "src": "v3"
+   "src": "v3",
+   "en": {
+    "t": "Frozen",
+    "o": "Disney, 2013",
+    "y": "Sisterly love, songs and magical ice; one of the most-watched animated films.",
+    "w": "Wolves, a snow monster and the parents' death at the start."
+   }
   },
   {
    "t": "Levji kralj",
@@ -2991,8 +3622,14 @@
    "q": "The Lion King",
    "old": 1,
    "yr": 1994,
-   "w": "Mufasova smrt v divjem begu je za mnoge otroke pretresljiva — gledaj zraven.",
-   "src": "v3"
+   "w": "Mufasova smrt med divjim begom čred je za mnoge otroke pretresljiva — glejte skupaj.",
+   "src": "v3",
+   "en": {
+    "t": "The Lion King",
+    "o": "Disney, 1994",
+    "y": "A classic about responsibility and growing up.",
+    "w": "Mufasa's death in the stampede is upsetting for many children — watch together."
+   }
   },
   {
    "t": "Vajana",
@@ -3018,8 +3655,14 @@
    "y": "Pogumna deklica pluje čez ocean; pesmi in polinezijska kultura.",
    "q": "Moana (2016 film)",
    "yr": 2016,
-   "w": "Lavinski demon Te Ka in kokosovi pirati so strašni.",
-   "src": "v3"
+   "w": "Lavin demon Te Ka in kokosovi pirati so strašni.",
+   "src": "v3",
+   "en": {
+    "t": "Moana",
+    "o": "Disney, 2016",
+    "y": "A brave girl sails across the ocean; songs and Polynesian culture.",
+    "w": "The lava demon Te Kā and the coconut pirates are scary."
+   }
   },
   {
    "t": "Koko",
@@ -3046,7 +3689,13 @@
    "q": "Coco (2017 film)",
    "yr": 2017,
    "w": "Tema smrti in prednikov; za nekatere otroke žalosten.",
-   "src": "v3"
+   "src": "v3",
+   "en": {
+    "t": "Coco",
+    "o": "Pixar, 2017",
+    "y": "The Mexican Day of the Dead, music and family; a moving film about remembering.",
+    "w": "Themes of death and ancestors; sad for some children."
+   }
   },
   {
    "t": "Toy Story",
@@ -3072,8 +3721,14 @@
    "y": "Igrače, ki oživijo, kadar ni nikogar; prijateljstvo in ljubosumje.",
    "q": "Toy Story",
    "yr": 1995,
-   "w": "Sidovim razkosanim igračam in pregonu se za mlajše zdijo strašni.",
-   "src": "v3"
+   "w": "Sidove razkosane igrače in pregon so lahko za mlajše strašni.",
+   "src": "v3",
+   "en": {
+    "t": "Toy Story",
+    "o": "Pixar",
+    "y": "Toys that come to life when nobody is around; friendship and jealousy.",
+    "w": "Sid's mutilated toys and the chase can be scary for younger children."
+   }
   },
   {
    "t": "Zootropolis",
@@ -3100,7 +3755,13 @@
    "q": "Zootopia",
    "yr": 2016,
    "w": "Podivjane živali in pregoni.",
-   "src": "v3"
+   "src": "v3",
+   "en": {
+    "t": "Zootopia",
+    "o": "Disney, 2016",
+    "y": "A bunny police officer and a fox uncover a conspiracy; about prejudice.",
+    "w": "Animals gone savage and chases."
+   }
   },
   {
    "t": "Robin Hood",
@@ -3128,7 +3789,13 @@
    "old": 1,
    "yr": 1973,
    "w": "Nekaj pretepov in grozljiv prizor požara v ječi.",
-   "src": "v3"
+   "src": "v3",
+   "en": {
+    "t": "Robin Hood",
+    "o": "Disney, 1973",
+    "y": "Robin the fox steals from the rich; warm drawing and the slow pace of classic Disney.",
+    "w": "Some fights and a frightening prison fire scene."
+   }
   },
   {
    "t": "Mala morska deklica",
@@ -3156,7 +3823,13 @@
    "old": 1,
    "yr": 1989,
    "w": "Morska čarovnica Ursula je zelo strašna.",
-   "src": "v3"
+   "src": "v3",
+   "en": {
+    "t": "The Little Mermaid",
+    "o": "Disney, 1989",
+    "y": "A mermaid who dreams of the human world; famous songs.",
+    "w": "Ursula the sea witch is very scary."
+   }
   },
   {
    "t": "Bacek Jon",
@@ -3195,7 +3868,12 @@
      "n": "RTV Živ žav – Risanke",
      "u": "https://ziv-zav.rtvslo.si/risanke"
     }
-   ]
+   ],
+   "en": {
+    "t": "Timmy Time",
+    "o": "Aardman",
+    "y": "Timmy the lamb at an animal nursery; the story is told without words, through gestures and expressions."
+   }
   },
   {
    "t": "Trnovo Robidovje",
@@ -3227,6 +3905,12 @@
    "alani": {
     "u": "https://www.alaniroots.com/risanke/brambly-hedge",
     "l": "stran risanke"
+   },
+   "en": {
+    "t": "Brambly Hedge",
+    "o": "1996",
+    "y": "A community of field mice beneath a hedgerow through the seasons; a gentle, slow classic.",
+    "w": "English only, no Slovenian dub."
    }
   },
   {
@@ -3265,7 +3949,12 @@
      "n": "VOYO blog – Za otroke",
      "u": "https://voyo.si/blog/za-otroke"
     }
-   ]
+   ],
+   "en": {
+    "t": "Barbapapa: One Big Happy Family!",
+    "o": "2019",
+    "y": "A newer series about the family that can turn into anything; episodes of about 11 minutes."
+   }
   },
   {
    "t": "Simon",
@@ -3304,7 +3993,13 @@
      "n": "RTV Živ žav – Risanke",
      "u": "https://ziv-zav.rtvslo.si/risanke"
     }
-   ]
+   ],
+   "en": {
+    "t": "Simon",
+    "o": "Gaumont",
+    "y": "Simon the rabbit and his little brother Casper: everyday quarrels, friendship, school.",
+    "w": "Lively and loud; Alani rates it as moderately stimulating."
+   }
   },
   {
    "t": "Mali leteči medvedki",
@@ -3336,6 +4031,12 @@
    "alani": {
     "u": "https://www.alaniroots.com/risanke/mali-leteci-medvedki",
     "l": "stran risanke"
+   },
+   "en": {
+    "t": "The Little Flying Bears",
+    "o": "1990",
+    "y": "A warm classic with a strong message about protecting nature.",
+    "w": "Alani rates it as moderately stimulating."
    }
   },
   {
@@ -3368,6 +4069,12 @@
    "alani": {
     "u": "https://www.alaniroots.com/risanke/palcek-david",
     "l": "stran risanke"
+   },
+   "en": {
+    "t": "David the Gnome",
+    "o": "1985",
+    "y": "A Spanish 1980s series with hand-painted backgrounds; nature, health and helping animals.",
+    "w": "The evil trolls can be scary for younger children."
    }
   },
   {
@@ -3399,6 +4106,11 @@
    "alani": {
     "u": "https://www.alaniroots.com/risanke/marcelino-kruh-in-vino",
     "l": "stran risanke"
+   },
+   "en": {
+    "t": "Marcelino Bread and Wine",
+    "o": "Marcelino Pan y Vino, 2000",
+    "y": "A hand-drawn story about compassion and friendship."
    }
   },
   {
@@ -3423,7 +4135,7 @@
     1
    ],
    "lang": "sinh",
-   "y": "Okrogli robotek in družina; slovensko sinhronizacijo je pripravila RTV Slovenija, predvajano na Živ žavu.",
+   "y": "Okrogli robotek in njegova družina; slovensko sinhronizacijo je pripravila RTV Slovenija, predvajana je bila v Živ žavu.",
    "q": "Rolie Polie Olie",
    "src": "v4",
    "old": 1,
@@ -3431,6 +4143,11 @@
    "alani": {
     "u": "https://www.alaniroots.com/risanke/roli-poli-oli",
     "l": "stran risanke"
+   },
+   "en": {
+    "t": "Rolie Polie Olie",
+    "o": "1998",
+    "y": "A round little robot and his family; the Slovenian dub was made by RTV Slovenia and aired on Živ žav."
    }
   },
   {
@@ -3462,6 +4179,11 @@
    "alani": {
     "u": "https://www.alaniroots.com/risanke/jajo-in-pajo",
     "l": "stran risanke"
+   },
+   "en": {
+    "t": "Jája and Pája",
+    "o": "Jája a Pája, 1987",
+    "y": "A Czech puppet series about two little brothers on their grandfather's farm; 26 episodes of 8–9 minutes, very slow."
    }
   },
   {
@@ -3485,7 +4207,7 @@
     3
    ],
    "lang": "sinh",
-   "y": "Klasične pravljice bratov Grimm, ki jih spremljata Yoyo in Doc Croc.",
+   "y": "Klasične pravljice bratov Grimm, v katerih nastopata Yoyo in Doc Croc.",
    "q": "Simsala Grimm",
    "src": "v4",
    "old": 1,
@@ -3494,6 +4216,12 @@
    "alani": {
     "u": "https://www.alaniroots.com/risanke/simsala-grimm",
     "l": "stran risanke"
+   },
+   "en": {
+    "t": "Simsala Grimm",
+    "o": "1999",
+    "y": "Classic Grimm fairy tales featuring Yoyo and Doc Croc.",
+    "w": "The tales feature witches and wolves; Alani rates it as moderately stimulating."
    }
   },
   {
@@ -3517,12 +4245,17 @@
     1
    ],
    "lang": "preveri",
-   "y": "Risanka »stare šole«: izjemno počasen tempo in topla stop-motion tehnika z lutkami iz naravnih materialov.",
+   "y": "Risanka »stare šole«: izjemno počasen tempo in topla tehnika stop-motion z lutkami iz naravnih materialov.",
    "q": "Želodko Superca",
    "src": "v4",
    "alani": {
     "u": "https://www.alaniroots.com/risanke/zelodko-superca",
     "l": "stran risanke"
+   },
+   "en": {
+    "t": "Želodko Superca",
+    "o": "stop-motion series",
+    "y": "An 'old-school' cartoon: an extremely slow pace and warm stop-motion with puppets made of natural materials."
    }
   },
   {
@@ -3555,6 +4288,12 @@
    "alani": {
     "u": "https://www.alaniroots.com/risanke",
     "l": "omenjena v katalogu"
+   },
+   "en": {
+    "t": "Tabaluga",
+    "o": "1997",
+    "y": "A little dragon protects his land; nature, courage and responsibility.",
+    "w": "Evil Arktos and icy scenes can be tense."
    }
   },
   {
@@ -3582,10 +4321,16 @@
    "y": "Na voljo na RTV 365 v profilu Živ žav in na YouTubu v angleščini.",
    "q": "Eli in Fani",
    "src": "v4",
-   "w": "Ocena dražljajev je ocena na daljavo — preveri ob prvem ogledu.",
+   "w": "Ocena dražljajev je okvirna — preverite jo ob prvem ogledu.",
    "alani": {
     "u": "https://www.alaniroots.com/risanke",
     "l": "omenjena v katalogu"
+   },
+   "en": {
+    "t": "Eli in Fani",
+    "o": "cartoon on RTV 365",
+    "y": "Available on RTV 365 in the Živ žav profile and on YouTube in English.",
+    "w": "The stimulation rating is approximate — check it the first time you watch."
    }
   },
   {
@@ -3609,7 +4354,7 @@
     1
    ],
    "lang": "preveri",
-   "y": "Nežne zgodbice o medvedku in prijateljih po Mauriceu Sendaku; zelo mirna.",
+   "y": "Nežne zgodbice o medvedku in njegovih prijateljih po knjigah Mauricea Sendaka; zelo mirna.",
    "q": "Little Bear (TV series)",
    "src": "v4",
    "old": 1,
@@ -3617,6 +4362,11 @@
    "alani": {
     "u": "https://www.alaniroots.com/risanke",
     "l": "omenjena v katalogu"
+   },
+   "en": {
+    "t": "Little Bear",
+    "o": "Maurice Sendak, 1995",
+    "y": "Gentle stories about a little bear and his friends, based on Maurice Sendak's books; very calm."
    }
   },
   {
@@ -3647,6 +4397,11 @@
    "alani": {
     "u": "https://www.alaniroots.com/risanke",
     "l": "omenjena v katalogu"
+   },
+   "en": {
+    "t": "Topo Tip",
+    "o": "2008",
+    "y": "A little mouse and his family in everyday situations every toddler knows."
    }
   },
   {
@@ -3684,7 +4439,12 @@
      "n": "RTV Živ žav – Adventni koledar",
      "u": "https://ziv-zav.rtvslo.si/za-starse-in-mentorje/aktualno/adventni-koledar-na-rtv-ziv-zav-vsak-dan-novo-nadaljevanje-risanke/801719"
     }
-   ]
+   ],
+   "en": {
+    "t": "Tweedy & Fluff",
+    "o": "Tvidi in Puhek",
+    "y": "A five-minute British series based on Corrinne Averiss's picture book: a small fabric creature makes a new friend."
+   }
   },
   {
    "t": "Zdravnica Mica",
@@ -3708,10 +4468,10 @@
     2
    ],
    "lang": "sinh",
-   "y": "Zdravnica in pomočnik Tinko otrokom razložita bolezni in telo.",
+   "y": "Zdravnica in pomočnik Tinko otrokom razložita bolezni in delovanje telesa.",
    "q": "Zdravnica Mica",
    "src": "v4",
-   "w": "Teme so resne (npr. »Kaj je rak?«) — glej skupaj in se pogovori; serija je sprožila tudi pritožbo, RTV pa jo je zagovarjala.",
+   "w": "Teme so resne (npr. »Kaj je rak?«) — glejte skupaj in se pogovorite; serija je sprožila tudi pritožbo, RTV pa jo je zagovarjala.",
    "s": [
     {
      "n": "RTV Živ žav – Risanke",
@@ -3721,7 +4481,13 @@
      "n": "Zdravnica Mica: Kaj je rak?",
      "u": "https://ziv-zav.rtvslo.si/predvajaj/zdravnica-mica/175045017"
     }
-   ]
+   ],
+   "en": {
+    "t": "Zdravnica Mica",
+    "o": "educational series about health",
+    "y": "A doctor and her assistant Tinko explain illnesses and how the body works.",
+    "w": "The topics are serious (e.g. 'What is cancer?') — watch together and talk; the series also drew a complaint, which RTV defended."
+   }
   },
   {
    "t": "Ernest in Celestinca",
@@ -3754,7 +4520,12 @@
      "n": "RTV Živ žav – Risanke",
      "u": "https://ziv-zav.rtvslo.si/risanke"
     }
-   ]
+   ],
+   "en": {
+    "t": "Ernest & Célestine",
+    "o": "Ernest in Celestinca",
+    "y": "Ernest the bear and Célestine the mouse; watercolour artwork and gentle stories."
+   }
   },
   {
    "t": "Mimi in Liza",
@@ -3786,7 +4557,12 @@
      "n": "RTV Živ žav – Posebne epizode risank",
      "u": "https://ziv-zav.rtvslo.si/oddaja/praznicne-risanke/173251386"
     }
-   ]
+   ],
+   "en": {
+    "t": "Mimi & Lisa",
+    "o": "Mimi in Liza",
+    "y": "A Slovak series about Mimi, a blind girl, and her friend Lisa; imagination and being different."
+   }
   },
   {
    "t": "Zverjašček",
@@ -3819,7 +4595,13 @@
      "n": "RTV Živ žav – Posebne epizode risank",
      "u": "https://ziv-zav.rtvslo.si/oddaja/praznicne-risanke/173251386"
     }
-   ]
+   ],
+   "en": {
+    "t": "The Gruffalo's Child",
+    "o": "2011",
+    "y": "The sequel to The Gruffalo: a little creature goes into the forest at night.",
+    "w": "The forest at night is a little tense for the youngest."
+   }
   },
   {
    "t": "Bi se gnetli na tej metli?",
@@ -3852,7 +4634,13 @@
      "n": "RTV Živ žav – Posebne epizode risank",
      "u": "https://ziv-zav.rtvslo.si/oddaja/praznicne-risanke/173251386"
     }
-   ]
+   ],
+   "en": {
+    "t": "Room on the Broom",
+    "o": "2012",
+    "y": "A witch takes new friends aboard her broom; based on Julia Donaldson's picture book.",
+    "w": "A dragon wants to eat the witch — briefly tense."
+   }
   },
   {
    "t": "Zog in leteča zdravnika",
@@ -3875,7 +4663,7 @@
     1
    ],
    "lang": "sinh",
-   "y": "Zmajček Zog in princesa kot leteča zdravnika; po Julii Donaldson.",
+   "y": "Zmajček Zog in princesa kot leteča zdravnika; po slikanici Julie Donaldson.",
    "q": "Zog and the Flying Doctors",
    "src": "v4",
    "yr": 2020,
@@ -3884,7 +4672,12 @@
      "n": "RTV Živ žav – Posebne epizode risank",
      "u": "https://ziv-zav.rtvslo.si/oddaja/praznicne-risanke/173251386"
     }
-   ]
+   ],
+   "en": {
+    "t": "Zog and the Flying Doctors",
+    "o": "2020",
+    "y": "Zog the little dragon and a princess as flying doctors; based on Julia Donaldson's picture book."
+   }
   },
   {
    "t": "Mišji razbojnik",
@@ -3907,7 +4700,7 @@
     2
    ],
    "lang": "sinh",
-   "y": "Podgana razbojnik krade hrano popotnikom, dokler je ne prelisiči raca; po Julii Donaldson.",
+   "y": "Podgana razbojnik krade hrano popotnikom, dokler je ne prelisiči raca; po slikanici Julie Donaldson.",
    "q": "The Highway Rat",
    "src": "v4",
    "yr": 2017,
@@ -3916,7 +4709,12 @@
      "n": "RTV Živ žav – Posebne epizode risank",
      "u": "https://ziv-zav.rtvslo.si/oddaja/praznicne-risanke/173251386"
     }
-   ]
+   ],
+   "en": {
+    "t": "The Highway Rat",
+    "o": "2017",
+    "y": "A rat robs travellers of their food until a duck outwits him; based on Julia Donaldson's picture book."
+   }
   },
   {
    "t": "Sneženi mož in snežni kuža",
@@ -3949,7 +4747,13 @@
      "n": "RTV Živ žav – Posebne epizode risank",
      "u": "https://ziv-zav.rtvslo.si/oddaja/praznicne-risanke/173251386"
     }
-   ]
+   ],
+   "en": {
+    "t": "The Snowman and the Snowdog",
+    "o": "2012",
+    "y": "A sequel to the classic The Snowman, wordless and with beautiful music.",
+    "w": "A sad scene at the start (a dog dies)."
+   }
   },
   {
    "t": "Uka in Čiv gresta v širni svet",
@@ -3972,7 +4776,7 @@
     2
    ],
    "lang": "sinh",
-   "y": "Zgodba o sovici, ki pride na svet sredi hudega neurja v obmorskem močvirju.",
+   "y": "Zgodba o sovici, ki se izleže sredi hudega neurja v obmorskem močvirju.",
    "q": "Uka in Čiv",
    "src": "v4",
    "yr": 2026,
@@ -3982,7 +4786,13 @@
      "n": "Posebne epizode risank: Uka in Čiv",
      "u": "https://ziv-zav.rtvslo.si/predvajaj/posebne-epizode-risank/174685373"
     }
-   ]
+   ],
+   "en": {
+    "t": "Uka and Čiv Go Out into the World",
+    "o": "special episode on RTV 365",
+    "y": "The story of a little owl that hatches in the middle of a fierce storm in a coastal marsh.",
+    "w": "The storm at the start can be tense."
+   }
   },
   {
    "t": "Viking Viki",
@@ -4016,7 +4826,13 @@
      "n": "24ur: Najbolj priljubljene risanke na VOYO",
      "u": "https://www.24ur.com/tv-oddaje/najbolj-priljubljene-risanke-na-voyo-zabava-za-otroke-in-druzino.html"
     }
-   ]
+   ],
+   "en": {
+    "t": "Vic the Viking",
+    "o": "Wickie",
+    "y": "A clever Viking boy who solves problems with his head instead of a sword.",
+    "w": "Pirates and dangers at sea."
+   }
   },
   {
    "t": "Zafari",
@@ -4049,7 +4865,12 @@
      "n": "24ur: Zafari na VOYO",
      "u": "https://www.24ur.com/tv-oddaje/zafari-cudovita-risanka-ob-kateri-otroci-vzljubijo-drugacnost.html"
     }
-   ]
+   ],
+   "en": {
+    "t": "Zafari",
+    "o": "2018",
+    "y": "Animals with unusual fur patterns; about accepting differences."
+   }
   },
   {
    "t": "Dr. Panda",
@@ -4072,7 +4893,7 @@
     1
    ],
    "lang": "sinh",
-   "y": "Panda zdravnik, kuhar, gasilec … igre vlog za malčke.",
+   "y": "Panda kot zdravnik, kuhar, gasilec … igre vlog za malčke.",
    "q": "Dr. Panda",
    "src": "v4",
    "s": [
@@ -4080,7 +4901,12 @@
      "n": "VOYO blog – Za otroke",
      "u": "https://voyo.si/blog/za-otroke"
     }
-   ]
+   ],
+   "en": {
+    "t": "Dr. Panda",
+    "o": "Dr. Panda",
+    "y": "A panda as a doctor, cook, firefighter … role play for toddlers."
+   }
   },
   {
    "t": "Blaze in pošastni stroji",
@@ -4111,6 +4937,12 @@
    "alani": {
     "u": "https://www.alaniroots.com/risanke",
     "l": "v katalogu označena kot visoka stimulacija"
+   },
+   "en": {
+    "t": "Blaze and the Monster Machines",
+    "o": "Blaze in pošastni stroji",
+    "y": "Monster trucks and basic science (forces, speed).",
+    "w": "Alani labels it highly stimulating: races, noise, fast pace."
    }
   },
   {
@@ -4142,6 +4974,12 @@
    "alani": {
     "u": "https://www.alaniroots.com/risanke",
     "l": "v katalogu označena kot visoka stimulacija"
+   },
+   "en": {
+    "t": "Oddbods",
+    "o": "Oddbods",
+    "y": "Seven colourful creatures in short, wordless comedy episodes.",
+    "w": "Alani labels it highly stimulating: loud effects, fast pace."
    }
   },
   {
@@ -4173,6 +5011,12 @@
    "alani": {
     "u": "https://www.alaniroots.com/risanke",
     "l": "v katalogu označena kot visoka stimulacija"
+   },
+   "en": {
+    "t": "Beyblade X",
+    "o": "2023",
+    "y": "Spinning-top tournaments; closely tied to toy sales.",
+    "w": "Alani labels it highly stimulating; duels and shouting."
    }
   },
   {
@@ -4204,6 +5048,12 @@
    "alani": {
     "u": "https://www.alaniroots.com/risanke",
     "l": "v katalogu označena kot visoka stimulacija"
+   },
+   "en": {
+    "t": "Yu-Gi-Oh! Arc-V",
+    "o": "Yu-Gi-Oh! Arc-V",
+    "y": "Card duels; for older schoolchildren.",
+    "w": "Alani labels it highly stimulating; fights and flashes."
    }
   }
  ],
@@ -4212,127 +5062,221 @@
    "t": "Cmokci",
    "o": "",
    "kje": "RTV SLO, za 3+",
-   "zakaj": "vir: Alani katalog, RTV Živ žav"
+   "zakaj": "vir: katalog Alani, RTV Živ žav",
+   "en": {
+    "kje": "RTV SLO, ages 3+",
+    "zakaj": "source: Alani catalogue, RTV Živ žav"
+   }
   },
   {
    "t": "Medved Bojan",
    "o": "",
    "kje": "brez dialogov",
-   "zakaj": "vir: Alani katalog"
+   "zakaj": "vir: katalog Alani",
+   "en": {
+    "kje": "no dialogue",
+    "zakaj": "source: Alani catalogue"
+   }
   },
   {
    "t": "Cofek",
    "o": "",
    "kje": "RTV Živ žav, Sloflix",
-   "zakaj": "vir: Alani katalog"
+   "zakaj": "vir: katalog Alani",
+   "en": {
+    "kje": "RTV Živ žav, Sloflix",
+    "zakaj": "source: Alani catalogue"
+   }
   },
   {
    "t": "Palček Smuk",
    "o": "",
    "kje": "klasika o naravi in gozdu",
-   "zakaj": "vir: Alani katalog"
+   "zakaj": "vir: katalog Alani",
+   "en": {
+    "kje": "a classic about nature and the forest",
+    "zakaj": "source: Alani catalogue"
+   }
   },
   {
    "t": "Medvedek Uhec",
    "o": "",
    "kje": "",
-   "zakaj": "vir: Alani katalog"
+   "zakaj": "vir: katalog Alani",
+   "en": {
+    "kje": "",
+    "zakaj": "source: Alani catalogue"
+   }
   },
   {
    "t": "Cofko Cof",
    "o": "",
    "kje": "",
-   "zakaj": "vir: Alani katalog"
+   "zakaj": "vir: katalog Alani",
+   "en": {
+    "kje": "",
+    "zakaj": "source: Alani catalogue"
+   }
   },
   {
    "t": "Mali Huhu",
    "o": "",
    "kje": "RTV Živ žav",
-   "zakaj": "vir: RTV Živ žav – Risanke"
+   "zakaj": "vir: RTV Živ žav – Risanke",
+   "en": {
+    "kje": "RTV Živ žav",
+    "zakaj": "source: RTV Živ žav – Cartoons"
+   }
   },
   {
    "t": "Kocke",
    "o": "",
    "kje": "RTV Živ žav",
-   "zakaj": "vir: RTV Živ žav – Risanke"
+   "zakaj": "vir: RTV Živ žav – Risanke",
+   "en": {
+    "kje": "RTV Živ žav",
+    "zakaj": "source: RTV Živ žav – Cartoons"
+   }
   },
   {
    "t": "Reaktivčki",
    "o": "",
    "kje": "RTV Živ žav",
-   "zakaj": "vir: RTV Živ žav – Risanke"
+   "zakaj": "vir: RTV Živ žav – Risanke",
+   "en": {
+    "kje": "RTV Živ žav",
+    "zakaj": "source: RTV Živ žav – Cartoons"
+   }
   },
   {
    "t": "Brina",
    "o": "",
    "kje": "RTV Živ žav",
-   "zakaj": "vir: RTV Živ žav – Risanke"
+   "zakaj": "vir: RTV Živ žav – Risanke",
+   "en": {
+    "kje": "RTV Živ žav",
+    "zakaj": "source: RTV Živ žav – Cartoons"
+   }
   },
   {
    "t": "Lenina kmetija",
    "o": "",
    "kje": "RTV Živ žav",
-   "zakaj": "vir: RTV Živ žav – Risanke"
+   "zakaj": "vir: RTV Živ žav – Risanke",
+   "en": {
+    "kje": "RTV Živ žav",
+    "zakaj": "source: RTV Živ žav – Cartoons"
+   }
   },
   {
    "t": "Samo in Julija",
    "o": "",
    "kje": "RTV Živ žav",
-   "zakaj": "vir: RTV Živ žav – Risanke"
+   "zakaj": "vir: RTV Živ žav – Risanke",
+   "en": {
+    "kje": "RTV Živ žav",
+    "zakaj": "source: RTV Živ žav – Cartoons"
+   }
   },
   {
    "t": "Obalna straža",
    "o": "",
    "kje": "RTV Živ žav",
-   "zakaj": "vir: RTV Živ žav – Risanke"
+   "zakaj": "vir: RTV Živ žav – Risanke",
+   "en": {
+    "kje": "RTV Živ žav",
+    "zakaj": "source: RTV Živ žav – Cartoons"
+   }
   },
   {
    "t": "Šampion Jon",
    "o": "",
    "kje": "RTV Živ žav",
-   "zakaj": "vir: RTV Živ žav – Risanke"
+   "zakaj": "vir: RTV Živ žav – Risanke",
+   "en": {
+    "kje": "RTV Živ žav",
+    "zakaj": "source: RTV Živ žav – Cartoons"
+   }
   },
   {
    "t": "Kitka in Gospod Nespečko",
    "o": "",
    "kje": "RTV Živ žav",
-   "zakaj": "vir: RTV Živ žav – Risanke"
+   "zakaj": "vir: RTV Živ žav – Risanke",
+   "en": {
+    "kje": "RTV Živ žav",
+    "zakaj": "source: RTV Živ žav – Cartoons"
+   }
   },
   {
    "t": "Svit in Otok ptic",
    "o": "",
    "kje": "RTV Živ žav",
-   "zakaj": "vir: RTV Živ žav – Risanke"
+   "zakaj": "vir: RTV Živ žav – Risanke",
+   "en": {
+    "kje": "RTV Živ žav",
+    "zakaj": "source: RTV Živ žav – Cartoons"
+   }
   },
   {
    "t": "Ostrižek Mižek",
    "o": "",
    "kje": "posebna epizoda",
-   "zakaj": "vir: RTV Živ žav – Posebne epizode"
+   "zakaj": "vir: RTV Živ žav – Posebne epizode",
+   "en": {
+    "kje": "special episode",
+    "zakaj": "source: RTV Živ žav – Special episodes"
+   }
   },
   {
    "t": "Tigrček Taček",
    "o": "",
    "kje": "posebna epizoda",
-   "zakaj": "vir: RTV Živ žav – Posebne epizode"
+   "zakaj": "vir: RTV Živ žav – Posebne epizode",
+   "en": {
+    "kje": "special episode",
+    "zakaj": "source: RTV Živ žav – Special episodes"
+   }
   },
   {
    "t": "Palčič",
    "o": "",
    "kje": "posebna epizoda",
-   "zakaj": "vir: RTV Živ žav – Posebne epizode"
+   "zakaj": "vir: RTV Živ žav – Posebne epizode",
+   "en": {
+    "kje": "special episode",
+    "zakaj": "source: RTV Živ žav – Special episodes"
+   }
   },
   {
    "t": "Prava Pepelka",
    "o": "",
    "kje": "posebna epizoda",
-   "zakaj": "vir: RTV Živ žav – Posebne epizode"
+   "zakaj": "vir: RTV Živ žav – Posebne epizode",
+   "en": {
+    "kje": "special episode",
+    "zakaj": "source: RTV Živ žav – Special episodes"
+   }
   },
   {
    "t": "Titina in Mimi in gorski zmaj",
    "o": "",
    "kje": "posebna epizoda",
-   "zakaj": "vir: RTV Živ žav – Posebne epizode"
+   "zakaj": "vir: RTV Živ žav – Posebne epizode",
+   "en": {
+    "kje": "special episode",
+    "zakaj": "source: RTV Živ žav – Special episodes"
+   }
   }
+ ],
+ "groupsEn": {
+  "RTV Slovenija": "RTV Slovenia",
+  "Pro Plus": "Pro Plus",
+  "Pretočne platforme": "Streaming platforms",
+  "Splet": "Web",
+  "Tuji TV kanali": "Foreign TV channels"
+ },
+ "changesEn": [
+  "English version, cleaner layout, grammar fixes, filters reset on load, back-to-top button."
  ]
 }

@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Kaj naj gleda otrok</title>
-<meta name="description" content="Vodič za starše po risankah za otroke v Sloveniji: ocena mirnosti, na kaj biti pozoren in kje gledati.">
+<meta name="description" content="Vodič za starše po risankah za otroke v Sloveniji: ocena mirnosti, primernost pred spanjem in kje gledati. A parents' guide to calm cartoons in Slovenia.">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📺</text></svg>">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
@@ -15,88 +15,80 @@
 --pink:#ff7aa2;--sun:#ffc23d;--mint:#4fd18b;--sky:#4db8ff;--grape:#a98bff;--tang:#ff8b4d;
 --deep:light-dark(#5b3fd1,#c7b6ff);--hot:light-dark(#e0464f,#ff8b8f);--ok:light-dark(#21a35b,#6fe3a2)}
 *{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Nunito,system-ui,sans-serif;overflow-x:clip;
 background-image:radial-gradient(light-dark(#ffe2b8,#2b2650) 1.5px,transparent 1.6px);background-size:26px 26px}
 h1,h2,h3{font-family:"Baloo 2",Nunito,sans-serif;font-weight:800;line-height:1.05;margin:0}
 a{color:var(--deep)}
 .wrap{max-width:1180px;margin:0 auto;padding:0 18px}
-.scroll{overflow-x:auto;scrollbar-width:none}
 button,input{font:inherit;color:inherit}
 :focus-visible{outline:3px solid var(--deep);outline-offset:2px}
 @keyframes float{0%,100%{transform:translateY(0) rotate(var(--r,0deg))}50%{transform:translateY(-10px) rotate(var(--r,0deg))}}
 @keyframes wob{0%,100%{transform:rotate(0)}25%{transform:rotate(-8deg)}75%{transform:rotate(8deg)}}
-@keyframes pop{from{opacity:0;transform:translateY(14px) scale(.96)}to{opacity:1;transform:none}}
-@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+@keyframes pop{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
 
 /* header */
-header.wrap{position:relative;padding:44px 18px 22px;text-align:center;overflow:hidden}
-.deco{z-index:0;opacity:.9;position:absolute;font-size:34px;animation:float 5s ease-in-out infinite;pointer-events:none;user-select:none}
-.tv{overflow:visible;width:130px;display:block;margin:0 auto 6px;animation:float 4s ease-in-out infinite}
+header.wrap{position:relative;padding:30px 18px 18px;text-align:center;overflow:hidden}
+.deco{z-index:0;opacity:.85;position:absolute;font-size:30px;animation:float 5s ease-in-out infinite;pointer-events:none;user-select:none}
+.tv{overflow:visible;width:96px;display:block;margin:0 auto 4px;animation:float 4s ease-in-out infinite}
 .tv .ant{transform-origin:70px 18px;animation:wob 2.4s ease-in-out infinite}
-header h1{font-size:clamp(30px,9.5vw,68px);letter-spacing:-.5px}
+header h1{font-size:clamp(30px,8.5vw,60px);letter-spacing:-.5px}
 header h1 .wd{display:inline-block;white-space:nowrap}
-header h1 span{display:inline-block;transition:transform .2s}
-header h1 span:hover{transform:translateY(-6px) rotate(-6deg)}
-header p{margin:6px auto 0;max-width:52ch;color:var(--mute);font-weight:600}
-.srch{margin:20px auto 0;max-width:560px;position:relative}
-.srch input{width:100%;font-size:17px;font-weight:700;padding:14px 20px 14px 52px;border-radius:999px;border:3px solid var(--ink);background:var(--card);min-height:54px;box-shadow:0 5px 0 var(--ink)}
-.srch span{position:absolute;left:18px;top:50%;transform:translateY(-50%);font-size:22px}
+header h1 span{display:inline-block}
+header p{margin:6px auto 0;max-width:54ch;color:var(--mute);font-weight:600}
+.lang{position:absolute;right:18px;top:14px;z-index:2;display:flex;border:2.5px solid var(--ink);border-radius:999px;overflow:hidden;background:var(--card);box-shadow:0 3px 0 var(--ink)}
+.lang button{border:0;background:none;padding:4px 12px;min-height:36px;font-weight:800;font-size:14px;cursor:pointer}
+.lang button[aria-pressed=true]{background:var(--grape);color:#fff}
+.srch{margin:16px auto 0;max-width:560px;position:relative}
+.srch input{width:100%;font-size:17px;font-weight:700;padding:12px 20px 12px 50px;border-radius:999px;border:3px solid var(--ink);background:var(--card);min-height:52px;box-shadow:0 4px 0 var(--ink)}
+.srch span{position:absolute;left:18px;top:50%;transform:translateY(-50%);font-size:20px}
 .note,.srch,header p,header h1{position:relative;z-index:1}
-@media (max-width:700px){.deco.lo{display:none}}
-.note{margin:18px auto 0;max-width:640px;font-size:14px;color:var(--mute);background:var(--card);border:2px dashed var(--line);border-radius:18px;padding:10px 14px;text-align:left}
+.note{margin:12px auto 0;max-width:620px;font-size:13px;color:var(--mute)}
+@media (max-width:700px){.deco.lo{display:none}header.wrap{padding-top:40px}}
 
 /* controls */
-.ctl{position:sticky;top:0;z-index:5;transition:transform .3s ease,box-shadow .3s;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);border-bottom:3px dotted var(--line);padding:10px 0;max-height:100vh;max-height:100dvh;overflow-y:auto;overscroll-behavior:contain}
-.row{display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center}
-.age{display:flex;align-items:center;gap:10px;flex:1 1 260px}
-.age label{font-weight:800;white-space:nowrap}
-.age input{flex:1;accent-color:var(--pink);height:44px}
-.age output{font:800 22px "Baloo 2",sans-serif;min-width:5em;background:var(--sun);color:#2b2350;border-radius:14px;padding:0 10px;text-align:center;transform:rotate(-2deg)}
-.chips{display:flex;gap:8px;flex-wrap:nowrap;padding:4px 2px 6px}
-.chip{flex:none;border:2.5px solid var(--ink);background:var(--card);border-radius:999px;padding:7px 15px;min-height:42px;font-weight:800;font-size:15px;cursor:pointer;box-shadow:0 3px 0 var(--ink);transition:transform .12s,box-shadow .12s}
-.chip:hover{transform:translateY(-2px)}
-.chip:active{transform:translateY(3px);box-shadow:0 0 0 var(--ink)}
-.chip[aria-pressed=true]{background:var(--mint);color:#1d2340}
-#era .chip[aria-pressed=true]{background:var(--sun)}
-#bedc .chip[data-b=yes][aria-pressed=true]{background:var(--mint)}
-#bedc .chip[data-b=mid][aria-pressed=true]{background:var(--sun)}
-#bedc .chip[data-b=no][aria-pressed=true]{background:var(--hot);color:#fff}
-#bedc{flex-wrap:wrap}
-.mode{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:8px}
-.mb{border:2.5px solid var(--ink);background:var(--card);border-radius:16px;padding:6px 16px;min-height:44px;font:800 16px Nunito,sans-serif;cursor:pointer;box-shadow:0 3px 0 var(--ink)}
+.ctl{position:sticky;top:0;z-index:5;transition:transform .3s ease,box-shadow .3s;background:color-mix(in srgb,var(--bg) 94%,transparent);backdrop-filter:blur(8px);border-bottom:2px solid var(--line);padding:10px 0;max-height:100vh;max-height:100dvh;overflow-y:auto;overscroll-behavior:contain}
+.ctl.stuck{box-shadow:0 8px 20px -12px rgb(0 0 0/.35)}
+.ctl.hide{transform:translateY(-110%);box-shadow:none}
+.mode{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.mb{border:2.5px solid var(--ink);background:var(--card);border-radius:14px;padding:6px 16px;min-height:44px;font:800 16px Nunito,sans-serif;cursor:pointer;box-shadow:0 3px 0 var(--ink)}
 .mb[aria-pressed=true]{background:var(--grape);color:#fff}
-.mode .clr{margin-left:auto}
-@media (max-width:700px){.mode .glab{display:none}.mode .mb{flex:1 1 0;padding:6px 8px;font-size:15px}.mode .clr{flex:1 0 100%;margin:0}#plats{flex-wrap:wrap}}
-.mhint{margin:0;font-weight:700;color:var(--mute);font-size:14px}
-.ctl[data-m] .mhint,.ctl:not([data-m=r]) .mr,.ctl:not([data-m=p]) .mp{display:none}
+.clr{margin-left:auto;background:var(--pink)!important;color:#fff;border-color:var(--ink)}
+.fbody{margin-top:10px;display:grid;gap:8px}
+.ctl:not([data-m]) .fbody{display:none}
+.ctl:not([data-m=r]) .mr,.ctl:not([data-m=p]) .mp{display:none}
+.frow{display:grid;grid-template-columns:9.5em 1fr;gap:6px 12px;align-items:center}
+.flab{font-weight:800;font-size:14px;color:var(--mute)}
+.fopts{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.chip{flex:none;border:2px solid var(--ink);background:var(--card);border-radius:999px;padding:5px 14px;min-height:40px;font-weight:800;font-size:14px;cursor:pointer;box-shadow:0 2px 0 var(--ink);transition:transform .12s}
+.chip:active{transform:translateY(2px);box-shadow:none}
+.chip[aria-pressed=true]{background:var(--mint);color:#1d2340}
+.chip[hidden]{display:none}
+#bedc .chip[data-b=mid][aria-pressed=true],#era .chip[aria-pressed=true]{background:var(--sun)}
+#bedc .chip[data-b=no][aria-pressed=true]{background:var(--hot);color:#fff}
 .cs{font-size:12px;margin-left:4px;opacity:.8}
 .pgp{display:contents}.pgp[hidden]{display:none}
-#plats{flex-wrap:wrap;overflow:visible}#plats .glab{flex-basis:100%;font-weight:800;color:var(--mute);margin-top:4px}
-.chip[hidden]{display:none}
-.bsep{flex-basis:100%;height:0}
-.gh{grid-column:1/-1;font-size:clamp(22px,3.4vw,28px);margin:10px 0 -4px}
-.best{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:0 0 8px;background:var(--soft);border-radius:16px;padding:8px 12px;font-size:14px}
+.gl{flex-basis:100%;font-size:12px;font-weight:800;color:var(--mute);text-transform:uppercase;letter-spacing:.04em;margin-top:2px}
+.age{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.age input[type=range]{flex:1 1 160px;accent-color:var(--pink);height:40px}
+.age output{font:800 18px "Baloo 2",sans-serif;min-width:4.6em;background:var(--sun);color:#2b2350;border-radius:12px;padding:0 10px;text-align:center}
+.age:not(:has(#ageOn:checked)) output{background:var(--soft);color:var(--mute)}
+.age:not(:has(#ageOn:checked)) #age{opacity:.45}
+.tg{display:inline-flex;align-items:center;gap:8px;font-weight:800;font-size:14px;min-height:40px;cursor:pointer;background:var(--card);border:2px solid var(--line);border-radius:999px;padding:0 14px}
+.tg input{width:20px;height:20px;accent-color:var(--grape)}
+.best{display:flex;flex-wrap:wrap;gap:6px;align-items:center;background:var(--soft);border-radius:14px;padding:8px 12px;font-size:14px}
 .best:empty{display:none}
 .best>b{font-weight:800;margin-right:2px}
-.bmore{border:0;background:none;color:var(--accent,#6c4cf1);font:800 14px Nunito,sans-serif;text-decoration:underline;cursor:pointer;padding:6px 4px}
-.ball{flex-basis:100%;display:flex;flex-direction:column;gap:6px;margin-top:4px}
-.br{display:grid;grid-template-columns:1fr auto;grid-template-areas:"n s" "i s";align-items:center;gap:0 10px;text-align:left;border:2px solid var(--line);background:var(--card);color:inherit;border-radius:14px;padding:6px 12px;cursor:pointer;font:inherit}
-.br[aria-pressed=true]{border-color:var(--ink);background:var(--mint)}
-.br .bn{grid-area:n;font-weight:800;font-size:14px}.br .bi{grid-area:i;font-size:12px;color:var(--mute)}.br b{grid-area:s;font-size:15px}
-.bdet{font-size:13px;margin-top:2px}
-.btop{margin:0 0 6px}
+.bsep{flex-basis:100%;height:0}
 .bt{border:2px solid var(--line);background:var(--card);border-radius:12px;padding:4px 10px;min-height:34px;font-weight:800;font-size:13px;cursor:pointer}
 .bt:hover{border-color:var(--ink)}
-.best a{font-weight:800;font-size:13px}
-.pick{background:var(--card);border:3px solid var(--ink);border-radius:26px;padding:18px;margin-bottom:18px;box-shadow:0 6px 0 var(--grape)}
-.pick h2{font-size:clamp(24px,4vw,32px);margin-bottom:12px}
-.pk{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:12px}
-.pk button{display:flex;flex-direction:column;gap:4px;align-items:flex-start;text-align:left;border:3px solid var(--ink);border-radius:20px;padding:14px 16px;cursor:pointer;background:color-mix(in srgb,var(--sky) 22%,var(--card));box-shadow:0 4px 0 var(--ink);transition:transform .12s}
-.pk button+button{background:color-mix(in srgb,var(--mint) 24%,var(--card))}
-.pk button:hover{transform:translateY(-2px)}
-.pk b{font:800 22px "Baloo 2",sans-serif}
-.pk span{font-weight:600;color:var(--mute);font-size:14px}
-.glab{flex:none;align-self:center;font-weight:800;font-size:14px;color:var(--mute);padding-right:2px}
+.bmore{border:0;background:none;color:var(--deep);font:800 14px Nunito,sans-serif;text-decoration:underline;cursor:pointer;padding:6px 4px}
+.ball{flex-basis:100%;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,280px),1fr));gap:6px;margin-top:4px}
+.br{display:grid;grid-template-columns:1fr auto;grid-template-areas:"n s" "i s";align-items:center;gap:0 10px;text-align:left;border:2px solid var(--line);background:var(--card);border-radius:14px;padding:6px 12px;cursor:pointer}
+.br[aria-pressed=true]{border-color:var(--ink);background:var(--mint);color:#1d2340}
+.br .bn{grid-area:n;font-weight:800;font-size:14px}.br .bi{grid-area:i;font-size:12px;opacity:.75}.br b{grid-area:s;font-size:15px}
+.bdet{font-size:13px;font-weight:800;grid-column:1/-1}
 .ftog{display:none}
 @media (max-width:700px){
  .ctl{padding:8px 0}
@@ -106,287 +98,349 @@ header p{margin:6px auto 0;max-width:52ch;color:var(--mute);font-weight:600}
  .fsum{flex:1;font-size:13px;color:var(--mute);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
  .car{transition:transform .2s}
  .ctl.open .car{transform:rotate(180deg)}
- .fp{display:none;padding-top:8px;max-height:70vh;overflow-y:auto}
+ .fp{display:none;padding-top:10px}
  .ctl.open .fp{display:block}
- .tg{min-height:40px;font-size:14px}
- .age output{font-size:18px;min-width:4.4em}
- .chip{min-height:38px;padding:5px 13px;font-size:14px}
+ .mode .mb{flex:1 1 0;padding:6px 8px;font-size:15px}
+ .clr{flex:none;margin:0;padding:5px 12px}.clr .ct{display:none}
+ .age{flex-wrap:nowrap;gap:8px}.age .tg{padding:0 10px}.age input[type=range]{flex:1 1 auto;width:auto}.age output{min-width:4em;font-size:16px}
+ .best{padding:6px 10px}.best>b{flex-basis:100%}
+ .frow{grid-template-columns:1fr;gap:4px}
 }
-.ctl.stuck{box-shadow:0 8px 20px -12px rgb(0 0 0/.35)}
-.ctl.hide{transform:translateY(-110%);box-shadow:none}
-.fab{position:fixed;right:16px;bottom:16px;z-index:6;border:3px solid var(--ink);background:var(--sun);color:#2b2350;border-radius:999px;padding:10px 18px;min-height:52px;font:800 17px Nunito,sans-serif;box-shadow:0 5px 0 var(--ink);cursor:pointer;transition:transform .25s,opacity .25s;display:flex;align-items:center;gap:8px}
-.fab:not(.on){opacity:0;transform:translateY(90px);pointer-events:none}
-.fab:active{transform:translateY(3px);box-shadow:0 2px 0 var(--ink)}
+.fab,.top{position:fixed;bottom:16px;z-index:6;border:3px solid var(--ink);border-radius:999px;min-height:52px;font:800 17px Nunito,sans-serif;box-shadow:0 4px 0 var(--ink);cursor:pointer;transition:transform .25s,opacity .25s;display:flex;align-items:center;justify-content:center;gap:8px}
+.fab{right:16px;background:var(--sun);color:#2b2350;padding:10px 18px}
+.top{left:16px;width:52px;background:var(--card);font-size:22px}
+.fab:not(.on),.top:not(.on){opacity:0;transform:translateY(90px);pointer-events:none}
 .fab b{background:var(--pink);color:#fff;border-radius:999px;min-width:24px;height:24px;display:grid;place-items:center;font-size:13px;padding:0 6px}
 .fab b:empty{display:none}
-.clr{background:var(--pink);color:#fff}
-.age:not(:has(#ageOn:checked)) output{background:var(--soft);color:var(--mute);transform:none}
-.age:not(:has(#ageOn:checked)) #age{opacity:.45}
-.flt{font-size:13px;font-weight:800;color:var(--mute);margin:6px 0 0}
-.tg{display:flex;align-items:center;gap:8px;font-weight:800;font-size:15px;min-height:44px;cursor:pointer;background:var(--card);border:2.5px solid var(--line);border-radius:999px;padding:0 14px}
-.tg input{width:22px;height:22px;accent-color:var(--grape)}
 
 /* list */
-main{padding:22px 0 34px}
-.banner{background:var(--hot);color:#fff;border-radius:20px;padding:12px 16px;margin-bottom:14px;font-weight:800}
-.upd{font-size:13px;color:var(--mute);margin:0 0 4px}
-.cnt{font:800 20px "Baloo 2",sans-serif;margin:0 0 14px}
+main{padding:18px 0 34px}
+.pick{background:var(--card);border:3px solid var(--ink);border-radius:24px;padding:18px;margin-bottom:18px;box-shadow:0 5px 0 var(--grape)}
+.pick h2{font-size:clamp(24px,4vw,30px);margin-bottom:12px}
+.pk{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:12px}
+.pk button{display:flex;flex-direction:column;gap:4px;align-items:flex-start;text-align:left;border:3px solid var(--ink);border-radius:18px;padding:14px 16px;cursor:pointer;background:color-mix(in srgb,var(--sky) 22%,var(--card));box-shadow:0 4px 0 var(--ink)}
+.pk button+button{background:color-mix(in srgb,var(--mint) 24%,var(--card))}
+.pk b{font:800 22px "Baloo 2",sans-serif}
+.pk span{font-weight:600;color:var(--mute);font-size:14px}
+.banner{background:var(--hot);color:#fff;border-radius:18px;padding:12px 16px;margin-bottom:14px;font-weight:800}
+.lhead{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:4px 16px;margin:0 0 14px}
+.cnt{font:800 22px "Baloo 2",sans-serif;margin:0}
+.upd{font-size:12px;color:var(--mute);margin:0}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,320px),1fr));gap:18px}
-.c{--cc:var(--sky);position:relative;background:var(--card);border:3px solid var(--ink);border-radius:26px;padding:0 18px 16px;display:flex;flex-direction:column;gap:9px;box-shadow:0 6px 0 var(--cc);animation:pop .35s ease-out both;transition:transform .18s}
-.c:hover{transform:translateY(-4px) rotate(-.6deg)}
-.c:nth-child(even):hover{transform:translateY(-4px) rotate(.6deg)}
-.hd{margin:0 -18px;padding:14px 18px 12px;border-radius:22px 22px 0 0;background:color-mix(in srgb,var(--cc) 28%,var(--card));display:flex;gap:12px;align-items:center}
-.em{flex:none;width:58px;height:58px;border-radius:50%;display:grid;place-items:center;font-size:32px;background:var(--card);border:3px solid var(--ink);transition:transform .3s}
-.c:hover .em{animation:wob .6s ease-in-out}
+.c{--cc:var(--sky);background:var(--card);border:2.5px solid var(--ink);border-radius:22px;padding:0 16px 14px;display:flex;flex-direction:column;gap:10px;box-shadow:0 5px 0 var(--cc);animation:pop .3s ease-out both}
+.hd{margin:0 -16px;padding:12px 16px;border-radius:20px 20px 0 0;background:color-mix(in srgb,var(--cc) 24%,var(--card));display:flex;gap:12px;align-items:center}
+.em{flex:none;width:52px;height:52px;border-radius:50%;display:grid;place-items:center;font-size:28px;background:var(--card);border:2.5px solid var(--ink)}
 .ti{flex:1}
-.c h3{font-size:24px}
+.c h3{font-size:22px}
 .o{color:var(--mute);font-size:13px;font-weight:600;margin-top:2px}
 .calm{display:flex;align-items:center;justify-content:space-between;gap:10px;font-weight:800;font-size:13px;color:var(--mute)}
-.stars{display:flex;gap:2px;font-size:20px;letter-spacing:-1px}
+.stars{display:flex;gap:1px;font-size:18px;letter-spacing:-1px}
 .stars i{font-style:normal;filter:grayscale(1) opacity(.28)}
 .stars i.f{filter:none}
 .tags{display:flex;flex-wrap:wrap;gap:6px}
-.t{font-size:13px;font-weight:800;border-radius:10px;padding:3px 9px;background:var(--soft)}
+.t{font-size:12px;font-weight:800;border-radius:8px;padding:2px 8px;background:var(--soft)}
 .t.k{background:var(--sun);color:#2b2350}
 .t.hi{background:var(--hot);color:#fff}
-.t.ok{background:var(--mint);color:#1d2340}
 .c p{margin:0;font-size:15px}
-.bed{display:flex;flex-direction:column;gap:1px;border-radius:14px;padding:7px 12px;font-size:13px;font-weight:700;color:var(--mute);border:2px solid}
-.bed b{font-size:15px;font-weight:800;color:var(--ink)}
-.bed.yes{background:color-mix(in srgb,var(--mint) 18%,var(--card));border-color:var(--mint)}
-.bed.mid{background:color-mix(in srgb,var(--sun) 16%,var(--card));border-color:var(--sun)}
-.bed.no{background:color-mix(in srgb,var(--hot) 12%,var(--card));border-color:var(--hot)}
-.warn{background:color-mix(in srgb,var(--hot) 12%,var(--card));border-radius:14px;padding:8px 10px;font-weight:700;font-size:14px!important}
-.det>summary{cursor:pointer;font-weight:800;font-size:15px;min-height:40px;display:flex;align-items:center;color:var(--deep)}
-.dim{background:var(--soft);border-radius:14px;margin-top:6px;padding:0 10px}
-.dim summary{display:grid;grid-template-columns:minmax(0,1fr) auto 28px;gap:8px;align-items:center;min-height:44px;cursor:pointer;list-style:none;font-size:14px;font-weight:700}
-.dim summary::-webkit-details-marker{display:none}
-.dim p{font-size:13px;color:var(--mute);padding-bottom:10px}
-.seg{display:flex;gap:3px}.seg i{width:16px;height:9px;border-radius:5px;background:var(--line)}
-.seg i.l1,.seg i.l2{background:var(--mint)}.seg i.l3{background:var(--sun)}.seg i.l4,.seg i.l5{background:var(--hot)}
-.num{width:28px;height:28px;border-radius:50%;display:grid;place-items:center;background:var(--mint);color:#1d2340;font-size:14px}.num.hi{background:var(--hot);color:#fff}
-.where{display:flex;flex-direction:column;gap:6px;margin-top:auto;padding-top:10px;border-top:3px dotted var(--line)}
-.w{display:flex;justify-content:space-between;gap:10px;align-items:center;text-decoration:none;color:var(--ink);font-weight:800;font-size:15px;min-height:36px;border-radius:12px;padding:0 6px;transition:background .15s}
+.bed{display:flex;gap:6px;align-items:baseline;flex-wrap:wrap;border-radius:12px;padding:6px 10px;font-size:13px;font-weight:700;color:var(--mute);border-left:5px solid}
+.bed b{font-size:14px;font-weight:800;color:var(--ink)}
+.bed.yes{background:color-mix(in srgb,var(--mint) 16%,var(--card));border-color:var(--mint)}
+.bed.mid{background:color-mix(in srgb,var(--sun) 14%,var(--card));border-color:var(--sun)}
+.bed.no{background:color-mix(in srgb,var(--hot) 10%,var(--card));border-color:var(--hot)}
+.warn{background:color-mix(in srgb,var(--hot) 10%,var(--card));border-radius:12px;padding:7px 10px;font-weight:700;font-size:14px!important}
+.where{display:flex;flex-direction:column;gap:4px;margin-top:auto;padding-top:8px;border-top:2px dashed var(--line)}
+.wh{font-size:12px;font-weight:800;color:var(--mute);text-transform:uppercase;letter-spacing:.04em}
+.wr{display:flex;align-items:center;gap:6px}.wr .w{flex:1}
+.w{display:flex;justify-content:space-between;gap:10px;align-items:center;text-decoration:none;color:var(--ink);font-weight:800;font-size:14px;min-height:34px;border-radius:10px;padding:0 6px}
 .w:hover{background:var(--soft)}
-.w span:first-child::before{content:"";display:inline-block;width:12px;height:12px;border-radius:50%;margin-right:8px;background:var(--pc);vertical-align:-1px}
-.pr{font-size:12px;font-weight:800;padding:3px 10px;border-radius:999px;white-space:nowrap}
+.w span:first-child::before{content:"";display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:8px;background:var(--pc)}
+.pr{font-size:12px;font-weight:800;padding:2px 9px;border-radius:999px;white-space:nowrap}
 .pr.f{background:var(--mint);color:#1d2340}
 .pr.p{background:var(--tang);color:#fff}
-.chk{font-size:13px;color:var(--mute);font-weight:700}
-.src{font-size:13px;color:var(--mute)}
-.src>summary{cursor:pointer;font-weight:800;min-height:36px;display:flex;align-items:center;color:var(--deep)}
-.src ul{margin:0 0 4px;padding-left:4px;list-style:none;display:grid;gap:4px}
-.src a{font-weight:800}
-.srcs{background:var(--card);border:3px solid var(--ink);border-radius:24px;padding:18px 20px;max-width:820px;box-shadow:0 6px 0 var(--grape)}
-.srcs h2{font-size:clamp(26px,4vw,34px);margin-bottom:10px}
-.srcs ul{margin:0;padding-left:20px;display:grid;gap:6px}
-.empty{padding:34px;text-align:center;border:3px dashed var(--line);border-radius:26px;color:var(--mute);font-weight:800;font-size:18px}
-.empty b{display:block;font-size:48px}
-.rev{background:var(--card);border:3px dashed var(--grape);border-radius:24px;padding:16px 18px;margin-top:20px}
-.rev h2{font-size:24px;margin-bottom:6px}
-.rev ul{margin:6px 0 0;padding-left:20px;font-size:15px}
-
-/* prices + criteria */
-.prices{padding:34px 0}
-.prices h2,.crit h2{font-size:clamp(30px,5vw,42px);margin-bottom:16px}
-.pg{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,340px),1fr));gap:18px}
-#programi{scroll-margin-top:70px}
-.pc{background:var(--card);border:3px solid var(--ink);border-radius:26px;padding:16px 18px;display:flex;flex-direction:column;gap:10px;box-shadow:0 6px 0 var(--pc);scroll-margin-top:90px}
-.pc:target{outline:4px solid var(--sun);outline-offset:3px}
-.pc .pr{align-self:flex-start}
-.pc p{margin:0;font-size:15px}
-.ph{display:flex;justify-content:space-between;align-items:center;gap:10px}
-.ph h3{font-size:24px}
-.big{flex:none;font:800 34px "Baloo 2",sans-serif;background:var(--sun);color:#2b2350;border:3px solid var(--ink);border-radius:18px;padding:0 12px;transform:rotate(3deg)}
-.big small{font-size:16px}
-.crs{display:grid;gap:4px}
-.cri{background:var(--soft);border-radius:12px;padding:0 10px}
-.cri summary{display:grid;grid-template-columns:minmax(0,1fr) 90px 30px;gap:8px;align-items:center;min-height:40px;cursor:pointer;list-style:none;font-size:14px;font-weight:700}
-.cri summary::-webkit-details-marker{display:none}
-.cri p{font-size:13px!important;color:var(--mute);padding-bottom:8px}
-.cri .na{grid-column:2/4;font-size:12px;color:var(--mute);text-align:right}
-.pb{height:10px;border-radius:5px;background:var(--line);overflow:hidden}.pb i{display:block;height:100%;border-radius:5px}
-.plist{font-size:14px;display:flex;flex-wrap:wrap;gap:6px;align-items:center}
-.rl{border:0;background:var(--soft);border-radius:10px;padding:4px 9px;font-weight:700;font-size:13px;cursor:pointer;min-height:30px}
-.rl:hover{background:var(--sun);color:#2b2350}
-.pshow{align-self:flex-start;background:var(--mint);color:#1d2340}
-.psrc{font-size:13px;color:var(--mute)}
-.psrc a{font-weight:800}
-.wr{display:flex;align-items:center;gap:6px}.wr .w{flex:1}
 .ps{flex:none;font-size:12px;font-weight:800;text-decoration:none;color:var(--ink);background:var(--soft);border-radius:999px;padding:3px 8px;white-space:nowrap}
 .ps:hover{background:var(--sun);color:#2b2350}
-.plr{display:grid;grid-template-columns:minmax(0,14em) 1fr;gap:12px;align-items:center;font-size:15px;background:var(--card);border:2.5px solid var(--line);border-radius:18px;padding:10px 14px}
-.plr b{font-weight:800;display:flex;flex-direction:column;align-items:flex-start;gap:4px}
-@media (max-width:560px){.plr{grid-template-columns:1fr}}
-.small{font-size:13px;color:var(--mute);margin-top:12px;max-width:70ch}
-.crit{background:var(--deep);color:var(--bg);padding:40px 0;border-radius:40px 40px 0 0}
-.crit h2{color:light-dark(#fff,#1b1830)}
+.more>summary{cursor:pointer;font-weight:800;font-size:14px;min-height:38px;display:flex;align-items:center;color:var(--deep)}
+.more h4{margin:8px 0 4px;font-size:13px;text-transform:uppercase;letter-spacing:.04em;color:var(--mute)}
+.dim{display:grid;grid-template-columns:minmax(0,1fr) auto 24px;gap:8px;align-items:center;min-height:30px;font-size:13px;font-weight:700}
+.seg{display:flex;gap:3px}.seg i{width:14px;height:8px;border-radius:4px;background:var(--line)}
+.seg i.l1,.seg i.l2{background:var(--mint)}.seg i.l3{background:var(--sun)}.seg i.l4,.seg i.l5{background:var(--hot)}
+.num{font-weight:800;text-align:right}
+.src{margin:0;padding-left:0;list-style:none;display:grid;gap:4px;font-size:13px;color:var(--mute)}
+.src a{font-weight:800}
+.empty{padding:34px;text-align:center;border:3px dashed var(--line);border-radius:24px;color:var(--mute);font-weight:800;font-size:18px}
+.empty b{display:block;font-size:44px}
+.rev{background:var(--card);border:2.5px dashed var(--grape);border-radius:22px;padding:14px 18px;margin-top:22px}
+.rev>summary{cursor:pointer;font:800 20px "Baloo 2",sans-serif}
+.rev ul{margin:8px 0 0;padding-left:20px;font-size:14px}
+
+/* programs */
+.prices{padding:30px 0}
+.sh{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 16px;margin-bottom:10px}
+.prices h2,.crit h2{font-size:clamp(28px,5vw,40px)}
+.small{font-size:13px;color:var(--mute);margin:0 0 16px;max-width:75ch}
+.pg{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,340px),1fr));gap:16px}
+.gh{grid-column:1/-1;font-size:clamp(20px,3vw,26px);margin:12px 0 -4px}
+#programi{scroll-margin-top:70px}
+.pc{background:var(--card);border:2.5px solid var(--ink);border-radius:22px;padding:14px 16px;display:flex;flex-direction:column;gap:8px;box-shadow:0 5px 0 var(--pc);scroll-margin-top:90px}
+.pc:target{outline:4px solid var(--sun);outline-offset:3px}
+.pc p{margin:0;font-size:14px}
+.ph{display:flex;justify-content:space-between;align-items:center;gap:10px}
+.ph h3{font-size:21px}
+.ph .pr{display:inline-block;margin-top:4px}
+.big{flex:none;font:800 30px "Baloo 2",sans-serif;background:var(--sun);color:#2b2350;border:2.5px solid var(--ink);border-radius:16px;padding:0 10px}
+.big small{font-size:14px}
+.cri{display:grid;grid-template-columns:minmax(0,1fr) 80px 28px;gap:8px;align-items:center;min-height:30px;font-size:13px;font-weight:700}
+.cri .na{grid-column:2/4;font-size:12px;color:var(--mute);text-align:right}
+.cri+p{font-size:12px!important;color:var(--mute);margin:-2px 0 4px!important}
+.pb{height:9px;border-radius:5px;background:var(--line);overflow:hidden}.pb i{display:block;height:100%;border-radius:5px}
+.plist{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}
+.rl{border:0;background:var(--soft);border-radius:10px;padding:3px 9px;font-weight:700;font-size:13px;cursor:pointer;min-height:30px}
+.rl:hover{background:var(--sun);color:#2b2350}
+.pshow{align-self:flex-start;background:var(--mint);color:#1d2340}
+.psrc{font-size:12px;color:var(--mute)}
+.psrc a{font-weight:800}
+.srcs{background:var(--card);border:2.5px solid var(--ink);border-radius:22px;padding:16px 20px;max-width:820px;box-shadow:0 5px 0 var(--grape)}
+.srcs h2{font-size:clamp(24px,4vw,32px);margin-bottom:10px}
+.srcs ul{margin:0;padding-left:20px;display:grid;gap:6px;font-size:15px}
+.crit{background:var(--deep);color:var(--bg);padding:36px 0;border-radius:36px 36px 0 0}
+.crit h2{color:light-dark(#fff,#1b1830);margin-bottom:16px}
 .cg{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:14px}
-.cr{background:var(--bg);color:var(--ink);border-radius:22px;padding:16px;border:3px solid var(--ink)}
-.cr:nth-child(1){box-shadow:0 6px 0 var(--pink)}.cr:nth-child(2){box-shadow:0 6px 0 var(--sun)}.cr:nth-child(3){box-shadow:0 6px 0 var(--mint)}.cr:nth-child(4){box-shadow:0 6px 0 var(--sky)}
-.cr b{display:block;font:800 22px "Baloo 2",sans-serif;margin-bottom:6px}
+.cr{background:var(--bg);color:var(--ink);border-radius:20px;padding:16px;border:2.5px solid var(--ink)}
+.cr b{display:block;font:800 20px "Baloo 2",sans-serif;margin-bottom:6px}
 .cr a{font-weight:800}
-.dl{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:10px;margin-top:20px}
-.dl div{background:var(--bg);color:var(--ink);border-radius:16px;padding:12px 14px;font-size:14px}
+.dl{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:10px;margin-top:18px}
+.dl div{background:var(--bg);color:var(--ink);border-radius:14px;padding:12px 14px;font-size:14px}
 .dl b{display:block;font-weight:800;margin-bottom:2px}
-.legend{margin-top:20px;max-width:780px;font-size:15px;color:light-dark(#fff,#1b1830)}
-footer{background:var(--deep);color:light-dark(#e8e1ff,#3a3460);padding:0 0 40px;font-size:14px}
+.legend{margin-top:18px;max-width:780px;font-size:15px;color:light-dark(#fff,#1b1830)}
+footer{background:var(--deep);color:light-dark(#e8e1ff,#3a3460);padding:0 0 80px;font-size:14px}
 footer .wrap{border-top:2px dashed currentColor;padding-top:16px}
 </style>
 </head>
 <body>
 
 <header class="wrap">
+  <div class="lang" role="group" aria-label="Jezik / Language"><button data-l="sl" aria-pressed="true">SL</button><button data-l="en" aria-pressed="false">EN</button></div>
   <span class="deco" style="left:6%;top:22px;--r:-12deg">⭐</span>
-  <span class="deco" style="right:8%;top:40px;animation-delay:1s;--r:10deg">☁️</span>
+  <span class="deco lo" style="right:12%;top:60px;animation-delay:1s;--r:10deg">☁️</span>
   <span class="deco lo" style="left:12%;bottom:40px;animation-delay:2s">🎈</span>
-  <span class="deco lo" style="right:14%;bottom:70px;animation-delay:1.5s;--r:-8deg">🍿</span>
-  <span class="deco" style="left:30%;top:10px;font-size:24px;animation-delay:.6s">✨</span>
   <svg class="tv" viewBox="0 0 140 100" aria-hidden="true"><g class="ant"><path d="M70 20 52 4M70 20 88 4" stroke="#2b2350" stroke-width="4" stroke-linecap="round"/><circle cx="52" cy="4" r="4" fill="#ff7aa2"/><circle cx="88" cy="4" r="4" fill="#ffc23d"/></g><rect x="22" y="20" width="96" height="66" rx="18" fill="#4db8ff" stroke="#2b2350" stroke-width="4"/><rect x="32" y="30" width="62" height="46" rx="10" fill="#fff8ec" stroke="#2b2350" stroke-width="3"/><circle cx="52" cy="50" r="4" fill="#2b2350"/><circle cx="74" cy="50" r="4" fill="#2b2350"/><path d="M54 61q9 8 18 0" stroke="#2b2350" stroke-width="3.5" fill="none" stroke-linecap="round"/><circle cx="106" cy="42" r="5" fill="#ffc23d" stroke="#2b2350" stroke-width="2.5"/><circle cx="106" cy="60" r="5" fill="#ff7aa2" stroke="#2b2350" stroke-width="2.5"/><path d="M42 86l-6 10M98 86l6 10" stroke="#2b2350" stroke-width="4" stroke-linecap="round"/></svg>
-  <h1 id="ttl">Kaj naj gleda otrok?</h1>
-  <p>Mirne in kakovostne risanke — nove, tiste s TV-ja in tiste, ob katerih smo odraščali — z oceno mirnosti in podatkom, kje jih gledati ter ali je treba plačati.</p>
-  <div class="srch"><span aria-hidden="true">🔎</span><input id="q" type="search" placeholder="Poišči, npr. Pokémon" aria-label="Išči risanko" autocomplete="off"></div>
-  <div class="note"><b>Pošteno:</b> uradnega seznama risank, ki bi jih »odobrili psihologi«, v Sloveniji ni. Ocene so uredniška presoja po merilih slovenskih strokovnjakov (NIJZ, razvojna psihologija, pediatri), opisanih na dnu strani. Ponudba se menja — pri vsaki risanki je povezava »preveri trenutno ponudbo«.</div>
+  <h1 id="ttl"></h1>
+  <p data-i="sub"></p>
+  <div class="srch"><span aria-hidden="true">🔎</span><input id="q" type="search" autocomplete="off"></div>
+  <p class="note" data-i="note"></p>
 </header>
 
-<section class="ctl" aria-label="Filtri">
+<section class="ctl" id="ctl">
   <div class="wrap">
-    <button class="ftog" id="ftog" aria-expanded="false" aria-controls="fp"><span>🎛️ Filtri <b id="ftogN"></b></span><span class="fsum" id="fsum"></span><span class="car" aria-hidden="true">▾</span></button>
+    <button class="ftog" id="ftog" aria-expanded="false" aria-controls="fp"><span><span data-i="filters"></span> <b id="ftogN"></b></span><span class="fsum" id="fsum"></span><span class="car" aria-hidden="true">▾</span></button>
     <div class="fp" id="fp">
-    <div class="mode" role="group" aria-label="Način izbire">
-      <span class="glab">Izbiram:</span>
-      <button class="mb" data-m="r" aria-pressed="false">🎬 Po risankah</button>
-      <button class="mb" data-m="p" aria-pressed="false">📺 Po ponudnikih</button>
-      <button class="chip clr" id="clr" hidden>✖ Počisti filtre</button>
-    </div>
-    <div class="best" id="best"></div>
-    <p class="mhint">Najprej izberi, ali želiš izbirati po risankah ali po ponudnikih.</p>
-    <div class="mr">
-      <div class="row"><div class="age"><label class="tg" style="padding:0 12px"><input id="ageOn" type="checkbox"> 🎂 Starost</label><input id="age" type="range" min="0" max="10" step="1" value="4" aria-label="Starost otroka"><output id="ageOut">vse</output></div></div>
-      <div class="chips scroll" id="bedc" role="group" aria-label="Pred spanjem" style="margin-top:6px"><span class="glab">Pred spanjem:</span><button class="chip" data-b="yes" aria-pressed="false">🌙 Primerno</button><button class="chip" data-b="mid" aria-pressed="false">☀️ Raje podnevi</button><button class="chip" data-b="no" aria-pressed="false">🚫 Ni primerno</button></div>
-      <div class="chips scroll" id="era" role="group" aria-label="Obdobje"></div>
-    </div>
-    <div class="mp">
-      <div class="row"><label class="tg"><input id="free" type="checkbox"> 🎁 Samo brezplačno</label></div>
-      <div class="chips scroll" id="plats" role="group" aria-label="Ponudniki" style="margin-top:6px"></div>
-    </div>
+      <div class="mode" role="group">
+        <button class="mb" data-m="r" aria-pressed="false" data-i="byR"></button>
+        <button class="mb" data-m="p" aria-pressed="false" data-i="byP"></button>
+        <button class="chip clr" id="clr" hidden data-i="clear" aria-label="Počisti / Clear"></button>
+      </div>
+      <div class="fbody">
+        <div class="best" id="best"></div>
+        <div class="frow mr"><span class="flab" data-i="lAge"></span><div class="age"><label class="tg"><input id="ageOn" type="checkbox"> <span data-i="ageOn"></span></label><input id="age" type="range" min="0" max="10" step="1" value="4"><output id="ageOut"></output></div></div>
+        <div class="frow mr"><span class="flab" data-i="lBed"></span><div class="fopts" id="bedc"><button class="chip" data-b="yes" aria-pressed="false" data-i="bYes"></button><button class="chip" data-b="mid" aria-pressed="false" data-i="bMid"></button><button class="chip" data-b="no" aria-pressed="false" data-i="bNo"></button></div></div>
+        <div class="frow mr"><span class="flab" data-i="lEra"></span><div class="fopts" id="era"><button class="chip" data-e="old" aria-pressed="false" data-i="eOld"></button><button class="chip" data-e="new" aria-pressed="false" data-i="eNew"></button></div></div>
+        <div class="frow mp"><span class="flab" data-i="lPrice"></span><div class="fopts"><label class="tg"><input id="free" type="checkbox"> <span data-i="free"></span></label></div></div>
+        <div class="frow mp"><span class="flab" data-i="lProv"></span><div class="fopts" id="plats"></div></div>
+      </div>
     </div>
   </div>
 </section>
 
 <main class="wrap">
-  <div class="pick" id="pick" hidden><h2>Kako želiš izbirati?</h2><div class="pk"><button data-m="r"><b>🎬 Po risankah</b><span>Starost, pred spanjem, klasike ali novejše</span></button><button data-m="p"><b>📺 Po ponudnikih</b><span>Kje gledaš: RTV 365, Netflix, YouTube … z oceno vsakega</span></button></div></div>
+  <div class="pick" id="pick" hidden><h2 data-i="pickH"></h2><div class="pk"><button data-m="r"><b data-i="byR"></b><span data-i="pickR"></span></button><button data-m="p"><b data-i="byP"></b><span data-i="pickP"></span></button></div></div>
   <div id="banner"></div>
-  <p class="upd" id="upd"></p>
-  <p class="cnt" id="cnt">Nalagam risanke …</p>
+  <div class="lhead"><p class="cnt" id="cnt">…</p><p class="upd" id="upd"></p></div>
   <div class="grid" id="list"></div>
-  <section class="rev" id="rev" hidden><h2>🆕 Novo najdeno, čaka na oceno</h2><p style="margin:0;font-size:14px;color:var(--mute)">Te risanke še nimajo ocene dražljajev.</p><ul id="revl"></ul></section>
+  <details class="rev" id="rev" hidden><summary data-i="revH"></summary><p style="margin:6px 0 0;font-size:14px;color:var(--mute)" data-i="revP"></p><ul id="revl"></ul></details>
 </main>
 
 <section class="prices" id="programi">
   <div class="wrap">
-    <h2>📺 Programi in njihova ocena</h2><button class="chip btop" id="btop">⬆ nazaj na filtre</button>
-    <p class="small" style="margin:-6px 0 16px">Vsak program je ocenjen posebej, od 1 do 5, po šestih merilih. »Mirnost ponudbe« je povprečna mirnost risank s te strani, ki so na tem programu. Kjer podatka nismo našli, piše »ni podatka« in merilo ne šteje v skupno oceno. Cene se lahko spremenijo.</p>
+    <div class="sh"><h2 data-i="progH"></h2><button class="chip" id="btop" data-i="backF"></button></div>
+    <p class="small" data-i="progP"></p>
     <div class="pg" id="plist"></div>
   </div>
 </section>
 
 <section class="wrap" style="padding:0 18px 34px">
-  <div class="srcs">
-    <h2>📚 Od kod so podatki</h2>
-    <ul>
-      <li><b>Merila za ocenjevanje</b> so iz slovenskih virov: smernic NIJZ in izjav strokovnjakov za RTV SLO (povezave spodaj).</li>
-      <li><b>Alani</b> (<a href="https://www.alaniroots.com/risanke">alaniroots.com</a>), slovenska platforma mirnih, nizkostimulativnih risank: kjer ima Alani o risanki svojo stran ali jo omenja v katalogu, je povezava pod »📚 Viri«. Ocene na tej strani niso prevzete od Alani.</li>
-      <li><b>Ocene programov</b> temeljijo na uradnih straneh ponudnikov (RTV Slovenija, Netflix, Disney+, HBO Max, Google za YouTube Kids) in člankih 24ur.com; viri so navedeni pri vsakem programu v razdelku »📺 Programi«.</li>
-      <li><b>Izbor risank in opisi</b> so uredniški, ne povzeti po enem viru. Opisi, leta in ponudba niso preverjeni vsak posebej.</li>
-      <li><b>Ocene dražljajev</b> (in s tem mirnost in »pred spanjem«) so uredniška presoja po sedmih merilih, ne meritve ali strokovna ocena.</li>
-      <li><b>Pri vsaki risanki</b> pod »📚 Viri« so povezave za preverjanje: Wikipedija za opis, Common Sense Media za vsebino in starost, JustWatch za trenutno ponudbo v Sloveniji.</li>
-    </ul>
-  </div>
+  <div class="srcs"><h2 data-i="srcH"></h2><ul data-i="srcL"></ul></div>
 </section>
 
 <section class="crit" id="kako">
   <div class="wrap">
-    <h2>🧐 Kako ocenjujemo</h2>
-    <div class="cg">
-      <div class="cr"><b>👶 Do 2. leta brez zaslona</b>Po prvih slovenskih priporočilih (NIJZ in pediatri) otrok do dopolnjenega 2. leta ne gleda zaslonov, tudi risank ne. Za to starost aplikacija pokaže le zvočne vsebine. <a href="https://nijz.si/wp-content/uploads/2022/11/uporaba_zaslonov_smernice_za_splet_150_vecje_ilustracije.pdf">Smernice NIJZ</a></div>
-      <div class="cr"><b>🐢 Počasi in ponavljajoče</b>Dr. Ljubica Marjanovič Umek: najmlajšim ustrezajo počasno dogajanje, ponavljanje in rutinski vzorci; za šolarje okvirno ura na dan, s starši zraven. <a href="https://www.rtvslo.si/stevilke/stevilkepodrobno-neak/ljubica-marjanovic-umek-aktivni-ogled-risank-ima-koristi/439340">RTV SLO</a></div>
-      <div class="cr"><b>🔉 Manj dražljajev</b>Razvojni psihologi opozarjajo, da počasno dogajanje in ponavljanje podpirata razvoj, hitre menjave prizorov in glasni dražljaji pa otroka pretirano vzburijo. Zato je stimulacija pri oceni najmočnejši dejavnik.</div>
-      <div class="cr"><b>🕊️ Brez nasilja, kot ritual</b>Pediatrinja Anja Radšel: vsebina primerna starosti, brez nasilja, omejen čas, gledanje kot predvidljiv družinski ritual. <a href="https://www.rtvslo.si/n/696620">RTV SLO</a></div>
-    </div>
+    <h2 data-i="critH"></h2>
+    <div class="cg" data-i="critC"></div>
     <div class="dl" id="dl"></div>
-    <p class="legend"><b>Mirnost</b> (5 zvezdic) se izračuna iz povprečja sedmih dražljajev, vsak od 1 (mirno) do 5 (zelo intenzivno). Več dražljajev = manj zvezdic. Risanke z 1–2 zvezdicama so bolj za dopoldne kot za večer — in za kratek čas. Klasike brez besed (Krtek, Pat in Mat, Ovčka Shaun) so tu prednost: jezik ni ovira, otrok sledi sliki.</p>
+    <p class="legend" data-i="legend"></p>
   </div>
 </section>
-<button class="fab" id="fab" aria-label="Pokaži filtre" tabindex="-1">🎛️ Filtri <b id="fabN"></b></button>
-<footer><div class="wrap">Ocene so uredniška presoja, ne strokovno mnenje. Ponudba in cene se menjajo — pri vsaki risanki je povezava »preveri trenutno ponudbo«.</div></footer>
+<button class="top" id="top" tabindex="-1">⬆</button>
+<button class="fab" id="fab" tabindex="-1"><span data-i="filters"></span> <b id="fabN"></b></button>
+<footer><div class="wrap" data-i="foot"></div></footer>
 
 <script>
-{
-const T=document.getElementById("ttl"),COL=["--pink","--sun","--mint","--sky","--grape","--tang"];
-let li=0;T.innerHTML=T.textContent.split(" ").map(w=>`<span class="wd">${[...w].map(ch=>`<span style="color:var(${COL[li++%COL.length]});-webkit-text-stroke:1.5px var(--ink);paint-order:stroke fill">${ch}</span>`).join("")}</span>`).join(" ");
-T.setAttribute("aria-label","Kaj naj gleda otrok?");
+const I18N={
+sl:{title:"Kaj naj gleda otrok?",doc:"Kaj naj gleda otrok",
+ sub:"Mirne in kakovostne risanke — nove, tiste s TV-ja in tiste, ob katerih smo odraščali — z oceno mirnosti, primernostjo pred spanjem in podatkom, kje jih gledati.",
+ search:"Poišči, npr. Pokémon",searchL:"Išči risanko",
+ note:"<b>Pošteno:</b> uradnega seznama risank, ki bi jih »odobrili psihologi«, v Sloveniji ni. Ocene so uredniška presoja po merilih slovenskih strokovnjakov (NIJZ, razvojna psihologija, pediatri), opisanih <a href=\"#kako\">na dnu strani</a>. Ponudba se spreminja, zato jo preverite pri ponudniku.",
+ filters:"🎛️ Filtri",byR:"🎬 Po risankah",byP:"📺 Po ponudnikih",clear:"✖ <span class=\"ct\">Počisti</span>",
+ lAge:"🎂 Starost",ageOn:"upoštevaj",lBed:"🌙 Pred spanjem",bYes:"🌙 Primerno",bMid:"☀️ Raje podnevi",bNo:"🚫 Ni primerno",
+ lEra:"📅 Obdobje",eOld:"📼 Klasike",eNew:"✨ Novejše",lPrice:"💶 Cena",free:"🎁 Samo brezplačno",lProv:"📺 Ponudniki",
+ pickH:"Kako želite izbirati?",pickR:"Starost, primernost pred spanjem, klasike ali novejše risanke",pickP:"Kje gledate: RTV 365, Netflix, YouTube … z oceno vsakega ponudnika",
+ revH:"🆕 Novo najdeno, čaka na oceno",revP:"Te risanke še nimajo ocene dražljajev.",
+ progH:"📺 Ponudniki in njihove ocene",backF:"⬆ Nazaj na filtre",
+ progP:"Vsak ponudnik je ocenjen posebej, od 1 do 5, po šestih merilih. »Mirnost ponudbe« je povprečna mirnost risank s te strani, ki jih ponudnik predvaja. Kjer podatka nismo našli, piše »ni podatka« in merilo ne šteje v skupno oceno. Cene se lahko spremenijo.",
+ srcH:"📚 Od kod so podatki",
+ srcL:"<li><b>Merila za ocenjevanje</b> so iz slovenskih virov: smernic NIJZ in izjav strokovnjakov za RTV SLO (povezave spodaj).</li><li><b>Alani</b> (<a href=\"https://www.alaniroots.com/risanke\">alaniroots.com</a>), slovenska platforma mirnih, nizkostimulativnih risank: kjer ima Alani o risanki svojo stran ali jo omenja v katalogu, je povezava pri risanki pod »Več«. Ocene na tej strani niso prevzete od Alani.</li><li><b>Ocene ponudnikov</b> temeljijo na uradnih straneh ponudnikov (RTV Slovenija, Netflix, Disney+, HBO Max, Google za YouTube Kids) in člankih 24ur.com; viri so navedeni pri vsakem ponudniku.</li><li><b>Izbor risank in opisi</b> so uredniški in niso povzeti po enem samem viru. Opisi, letnice in ponudba niso preverjeni vsak posebej.</li><li><b>Ocene dražljajev</b> (in s tem mirnost ter primernost pred spanjem) so uredniška presoja po sedmih merilih, ne meritve ali strokovna ocena.</li><li><b>Pri tujih risankah</b> je za preverjanje vsebine in primerne starosti povezava na Common Sense Media.</li>",
+ critH:"🧐 Kako ocenjujemo",
+ critC:"<div class=\"cr\"><b>👶 Do 2. leta brez zaslona</b>Po prvih slovenskih priporočilih (NIJZ in pediatri) otrok do dopolnjenega 2. leta ne gleda zaslonov, tudi risank ne. Za to starost stran pokaže le zvočne vsebine. <a href=\"https://nijz.si/wp-content/uploads/2022/11/uporaba_zaslonov_smernice_za_splet_150_vecje_ilustracije.pdf\">Smernice NIJZ</a></div><div class=\"cr\"><b>🐢 Počasi in ponavljajoče</b>Dr. Ljubica Marjanovič Umek: najmlajšim ustrezajo počasno dogajanje, ponavljanje in rutinski vzorci; za šolarje okvirno ura na dan, s starši zraven. <a href=\"https://www.rtvslo.si/stevilke/stevilkepodrobno-neak/ljubica-marjanovic-umek-aktivni-ogled-risank-ima-koristi/439340\">RTV SLO</a></div><div class=\"cr\"><b>🔉 Manj dražljajev</b>Razvojni psihologi opozarjajo, da počasno dogajanje in ponavljanje podpirata razvoj, hitre menjave prizorov in glasni dražljaji pa otroka pretirano vzburijo. Zato je stimulacija pri oceni najpomembnejši dejavnik.</div><div class=\"cr\"><b>🕊️ Brez nasilja, kot ritual</b>Pediatrinja Anja Radšel: vsebina, primerna starosti, brez nasilja, omejen čas in gledanje kot predvidljiv družinski ritual. <a href=\"https://www.rtvslo.si/n/696620\">RTV SLO</a></div>",
+ legend:"<b>Mirnost</b> (5 zvezdic) se izračuna iz povprečja sedmih dražljajev, vsak od 1 (mirno) do 5 (zelo intenzivno). Več dražljajev pomeni manj zvezdic. Risanke z 1–2 zvezdicama so bolj za dopoldne kot za večer — in za kratek čas. Klasike brez besed (Krtek, Pat in Mat, Ovčka Shaun) imajo prednost: jezik ni ovira, otrok sledi sliki.",
+ foot:"Ocene so uredniška presoja, ne strokovno mnenje. Ponudba in cene se spreminjajo — preverite jih pri ponudniku.",
+ top:"Na vrh",showF:"Pokaži filtre",
+ all:"vse",choose:"izberite način",fR:"🎬 po risankah",fP:"📺 po ponudnikih",fFree:"brezplačno",
+ bestR:"🏆 Najbolje ocenjene za vas:",bestSel:"🏆 Najboljše risanke pri izbranih:",bestFree:"🏆 Najboljše brezplačne risanke:",
+ provMore:"➕ Priporočamo še",provTop:"🏆 Najbolje ocenjeni ponudniki",freeS:" (brezplačni)",allR:"vse ocene ▾",hideR:"skrij ocene ▴",
+ isFree:"🎁 brezplačno",isPaid:"💶 plačljivo",nCart:n=>n+" "+(n%100==1?"risanka":n%100==2?"risanki":n%100==3||n%100==4?"risanke":"risank"),
+ detR:"📋 podrobna merila ocen ↓",
+ cnt:(n,q)=>(q?`Iskanje »${q}«: `:"")+`${n} ${n%100==1?"predlog":n%100==2?"predloga":n%100==3||n%100==4?"predlogi":"predlogov"}, najmirnejši najprej`,
+ upd:"Posodobljeno",
+ baby:"👶 Do 2. leta slovenska priporočila svetujejo brez zaslonov — tudi brez risank. Spodaj so samo zvočne vsebine.",
+ none:"Ni zadetkov — odstranite kakšen filter. (Ali pa pojdite ven. Tudi to je odobreno. 🌳)",noQ:"Te risanke še ni v izboru.",
+ yrs:n=>n==0?"do 1 leta":n==1?"1 leto":n==2?"2 leti":n<5?n+" leta":n+" let",ageT:(a,b)=>`${a}–${b} let`,
+ classic:"📼 klasika",hiS:"⚡ zelo stimulativno",audio:"🎧 brez zaslona",
+ LANG:{slo:"🇸🇮 slovensko",brez:"🤫 brez besed",sinh:"🗣️ sinhronizirano",tuje:"🌍 tuj jezik",preveri:"❓ jezik: preverite"},
+ MOOD:["","🌪️ zelo živahno","🎢 živahno","🙂 zmerno","🌿 mirno","😴 zelo mirno"],
+ calmA:m=>`Mirnost ${m} od 5`,
+ bedY:"🌙 Primerno pred spanjem",bedYa:"brez zaslona, mirno poslušanje",bedYv:"mirno, počasen tempo",bedM:"☀️ Raje podnevi",bedN:"🚫 Ni za pred spanjem",
+ WHY:["glasni zvoki","stalna glasna glasba","veliko govora","prenatrpana slika","bliskanje","hiter tempo","napetost ali spopadi"],
+ whyFast:"tempo je za umirjanje prehiter",whyLate:"premalo umirjeno za večer",
+ where:"Kje gledati",rateT:"Ocena ponudnika",more:"Več: dražljaji in viri",dimH:"Ocena dražljajev",srcH2:"Viri",audioOnly:"Zvočna vsebina — slike ni.",
+ sAlani:"Alani (alaniroots.com)",sCSM:"Vsebina in starost",sProv:"Ocena ponudnika",sOffer:"Ponudba",
+ sEdit:"🔬 Ocena dražljajev in primernost pred spanjem: uredniška presoja po <a href=\"#kako\">merilih spodaj</a>, ne strokovna ocena",
+ sOrig:o=>`✍️ Izvor vnosa: ${o}; podatki niso preverjeni vsak posebej`,
+ ORIG:{v1:"prvi izbor",v2:"razširjen izbor, december 2026",v3:"razširjen izbor, december 2026",v4:"po ponudbi RTV 365, VOYO in katalogu Alani, december 2026"},
+ ALANI:{"stran risanke":"stran risanke","omenjena v katalogu":"omenjena v katalogu","v katalogu označena kot visoka stimulacija":"v katalogu označena kot zelo stimulativna"},
+ DIM:[["Zvočni učinki","Bumi, piski, sirene, eksplozije in drugi nenadni zvoki. 1 = redki in mehki, 5 = skoraj neprekinjeni."],["Glasba in hrup v ozadju","Ali glasba teče ves čas in kako glasna je pod govorom. 1 = tišina ali mirna glasba, 5 = stalna glasna podlaga."],["Količina govora","Koliko besed na minuto mora otrok predelati. 1 = brez besed, 5 = neprekinjeno govorjenje ali kričanje v zaslon."],["Vizualna nasičenost","Količina barv, predmetov in gibanja hkrati v kadru. 1 = preprosto, mehke barve, 5 = polno, neonsko."],["Kontrasti in bliskanje","Ostri prehodi med svetlim in temnim, utripanje, svetlobni učinki. 1 = mehko, 5 = pogosti bliski."],["Dinamičnost animacije","Hitrost rezov in gibanja kamere. 1 = dolgi mirni kadri, 5 = rez vsakih nekaj sekund, nenehna akcija."],["Napetost in nasilje","Strašni liki, spopadi, nevarnost. 1 = brez, 5 = pogosti spopadi ali strah."]],
+ CR:[["slo","🇸🇮 Slovenščina"],["ads","📢 Brez oglasov"],["kid","🔒 Otroški profil in nadzor"],["auto","⏭️ Brez samodejnega predvajanja"],["price","💰 Cena"],["calm","🌿 Mirnost ponudbe"]],
+ na:"ni podatka",scoreA:s=>`Ocena ${s} od 5`,crit:"Merila ocene",calmX:n=>n?`Povprečje ${n} risank s te strani.`:"Na tej strani ni risank tega ponudnika.",
+ onProv:n=>`Risanke pri tem ponudniku (${n})`,showOnly:n=>`Pokaži samo risanke pri ponudniku ${n}`,srcs:"📚 Viri:",noSrc:"uradnih podatkov o ponudniku nismo našli.",
+ loadErr:"Podatkov ni bilo mogoče naložiti — osvežite stran."},
+en:{title:"What should my child watch?",doc:"What should my child watch",
+ sub:"Calm, quality cartoons — new ones, ones from TV and the ones we grew up with — rated for calmness and bedtime suitability, with where to watch them in Slovenia.",
+ search:"Search, e.g. Pokémon",searchL:"Search for a cartoon",
+ note:"<b>To be fair:</b> there is no official list of cartoons 'approved by psychologists' in Slovenia. The ratings are an editorial judgement based on criteria from Slovenian experts (NIJZ, developmental psychology, paediatricians), described <a href=\"#kako\">at the bottom of the page</a>. Availability changes, so check with the provider.",
+ filters:"🎛️ Filters",byR:"🎬 By cartoon",byP:"📺 By provider",clear:"✖ <span class=\"ct\">Clear</span>",
+ lAge:"🎂 Age",ageOn:"use",lBed:"🌙 Before bed",bYes:"🌙 Suitable",bMid:"☀️ Better by day",bNo:"🚫 Not suitable",
+ lEra:"📅 Era",eOld:"📼 Classics",eNew:"✨ Newer",lPrice:"💶 Price",free:"🎁 Free only",lProv:"📺 Providers",
+ pickH:"How would you like to choose?",pickR:"Age, bedtime suitability, classic or newer cartoons",pickP:"Where you watch: RTV 365, Netflix, YouTube … with a rating for each provider",
+ revH:"🆕 Recently found, awaiting a rating",revP:"These cartoons don't have a stimulation rating yet.",
+ progH:"📺 Providers and their ratings",backF:"⬆ Back to filters",
+ progP:"Each provider is rated separately from 1 to 5 on six criteria. 'Calmness of the offer' is the average calmness of the cartoons on this page that the provider shows. Where we found no data, it says 'no data' and the criterion doesn't count towards the overall score. Prices may change.",
+ srcH:"📚 Where the data comes from",
+ srcL:"<li><b>The rating criteria</b> come from Slovenian sources: NIJZ guidelines and experts' statements to RTV SLO (links below).</li><li><b>Alani</b> (<a href=\"https://www.alaniroots.com/risanke\">alaniroots.com</a>), a Slovenian platform of calm, low-stimulation cartoons: where Alani has a page about a cartoon or mentions it in its catalogue, the link is under 'More' on that cartoon. The ratings on this page are not taken from Alani.</li><li><b>Provider ratings</b> are based on the providers' official pages (RTV Slovenia, Netflix, Disney+, HBO Max, Google for YouTube Kids) and 24ur.com articles; sources are listed with each provider.</li><li><b>The selection and descriptions</b> are editorial and not taken from a single source. Descriptions, years and availability have not each been verified individually.</li><li><b>Stimulation ratings</b> (and therefore calmness and bedtime suitability) are an editorial judgement on seven criteria, not measurements or an expert assessment.</li><li><b>For foreign cartoons</b> there is a link to Common Sense Media to check content and age.</li>",
+ critH:"🧐 How we rate",
+ critC:"<div class=\"cr\"><b>👶 No screens under 2</b>According to the first Slovenian recommendations (NIJZ and paediatricians), children under 2 should not watch screens, cartoons included. For this age the page only shows audio content. <a href=\"https://nijz.si/wp-content/uploads/2022/11/uporaba_zaslonov_smernice_za_splet_150_vecje_ilustracije.pdf\">NIJZ guidelines (SL)</a></div><div class=\"cr\"><b>🐢 Slow and repetitive</b>Dr Ljubica Marjanovič Umek: the youngest do best with slow action, repetition and routine patterns; schoolchildren roughly an hour a day, with parents nearby. <a href=\"https://www.rtvslo.si/stevilke/stevilkepodrobno-neak/ljubica-marjanovic-umek-aktivni-ogled-risank-ima-koristi/439340\">RTV SLO (SL)</a></div><div class=\"cr\"><b>🔉 Fewer stimuli</b>Developmental psychologists warn that slow action and repetition support development, while fast scene changes and loud stimuli overexcite children. That is why stimulation is the most important factor in the rating.</div><div class=\"cr\"><b>🕊️ No violence, as a ritual</b>Paediatrician Anja Radšel: age-appropriate content, no violence, limited time and watching as a predictable family ritual. <a href=\"https://www.rtvslo.si/n/696620\">RTV SLO (SL)</a></div>",
+ legend:"<b>Calmness</b> (5 stars) is calculated from the average of seven stimuli, each from 1 (calm) to 5 (very intense). More stimulation means fewer stars. Cartoons with 1–2 stars are better for the morning than the evening — and only briefly. Wordless classics (The Little Mole, Pat & Mat, Shaun the Sheep) have an advantage: language is no barrier, the child follows the picture.",
+ foot:"The ratings are an editorial judgement, not expert advice. Availability and prices change — check with the provider.",
+ top:"Back to top",showF:"Show filters",
+ all:"all",choose:"choose a mode",fR:"🎬 by cartoon",fP:"📺 by provider",fFree:"free",
+ bestR:"🏆 Top rated for you:",bestSel:"🏆 Top cartoons on selected:",bestFree:"🏆 Top free cartoons:",
+ provMore:"➕ Also recommended",provTop:"🏆 Top rated providers",freeS:" (free)",allR:"all ratings ▾",hideR:"hide ratings ▴",
+ isFree:"🎁 free",isPaid:"💶 paid",nCart:n=>n+(n==1?" cartoon":" cartoons"),
+ detR:"📋 detailed rating criteria ↓",
+ cnt:(n,q)=>(q?`Search “${q}”: `:"")+`${n} ${n==1?"suggestion":"suggestions"}, calmest first`,
+ upd:"Updated",
+ baby:"👶 Slovenian recommendations advise no screens under age 2 — cartoons included. Below is audio content only.",
+ none:"No matches — remove a filter. (Or go outside. That's approved too. 🌳)",noQ:"This cartoon isn't in the selection yet.",
+ yrs:n=>n==0?"under 1":n==1?"1 year":n+" years",ageT:(a,b)=>`ages ${a}–${b}`,
+ classic:"📼 classic",hiS:"⚡ highly stimulating",audio:"🎧 no screen",
+ LANG:{slo:"🇸🇮 Slovenian",brez:"🤫 no words",sinh:"🗣️ Slovenian dub",tuje:"🌍 foreign language",preveri:"❓ language: check"},
+ MOOD:["","🌪️ very lively","🎢 lively","🙂 moderate","🌿 calm","😴 very calm"],
+ calmA:m=>`Calmness ${m} out of 5`,
+ bedY:"🌙 Good before bed",bedYa:"no screen, calm listening",bedYv:"calm, slow pace",bedM:"☀️ Better by day",bedN:"🚫 Not for bedtime",
+ WHY:["loud sounds","constant loud music","lots of talking","busy visuals","flashing","fast pace","tension or fights"],
+ whyFast:"too fast-paced to wind down",whyLate:"not calm enough for the evening",
+ where:"Where to watch",rateT:"Provider rating",more:"More: stimulation and sources",dimH:"Stimulation rating",srcH2:"Sources",audioOnly:"Audio content — no picture.",
+ sAlani:"Alani (alaniroots.com)",sCSM:"Content and age",sProv:"Provider rating",sOffer:"Availability",
+ sEdit:"🔬 Stimulation rating and bedtime suitability: editorial judgement based on the <a href=\"#kako\">criteria below</a>, not an expert assessment",
+ sOrig:o=>`✍️ Entry origin: ${o}; data not verified individually`,
+ ORIG:{v1:"first selection",v2:"extended selection, December 2026",v3:"extended selection, December 2026",v4:"from the RTV 365, VOYO and Alani catalogues, December 2026"},
+ ALANI:{"stran risanke":"cartoon page","omenjena v katalogu":"mentioned in the catalogue","v katalogu označena kot visoka stimulacija":"marked as highly stimulating in the catalogue"},
+ DIM:[["Sound effects","Bangs, beeps, sirens, explosions and other sudden sounds. 1 = rare and soft, 5 = almost constant."],["Background music and noise","Whether music plays all the time and how loud it is under speech. 1 = silence or calm music, 5 = constant loud soundtrack."],["Amount of speech","How many words per minute the child has to process. 1 = no words, 5 = non-stop talking or shouting at the screen."],["Visual busyness","How many colours, objects and movements are in the frame at once. 1 = simple, soft colours, 5 = packed, neon."],["Contrast and flashing","Sharp light–dark transitions, blinking, light effects. 1 = soft, 5 = frequent flashes."],["Animation pace","Speed of cuts and camera movement. 1 = long calm shots, 5 = a cut every few seconds, constant action."],["Tension and violence","Scary characters, fights, danger. 1 = none, 5 = frequent fights or fear."]],
+ CR:[["slo","🇸🇮 Slovenian language"],["ads","📢 No ads"],["kid","🔒 Kids' profile and controls"],["auto","⏭️ No autoplay"],["price","💰 Price"],["calm","🌿 Calmness of the offer"]],
+ na:"no data",scoreA:s=>`Rating ${s} out of 5`,crit:"Rating criteria",calmX:n=>n?`Average of ${n} cartoons on this page.`:"No cartoons from this provider on this page.",
+ onProv:n=>`Cartoons on this provider (${n})`,showOnly:n=>`Show only cartoons on ${n}`,srcs:"📚 Sources:",noSrc:"we found no official information about this provider.",
+ loadErr:"Couldn't load the data — please refresh the page."}};
 
-fetch("data.json").then(r=>r.json()).then(J=>{
-const P=J.platforms,PL=J.priceNotes;
-const ERA=[["old","📼 Klasike"],["new","✨ Novejše"]];
-const LANG={slo:"🇸🇮 slovensko",brez:"🤫 brez besed",sinh:"🗣️ sinhronizirano",tuje:"🌍 tuj jezik",preveri:"❓ jezik: preveri"};
-const yt=s=>"https://www.youtube.com/results?search_query="+encodeURIComponent(s);
-const D=J.cartoons;
-const DIM=[
- ["Zvočni učinki","Bumi, piski, sirene, eksplozije in drugi nenadni zvoki. 1 = redki in mehki, 5 = skoraj neprekinjeni."],
- ["Glasba in hrup v ozadju","Ali glasba teče ves čas in kako glasna je pod govorom. 1 = tišina ali mirna glasba, 5 = stalna glasna podlaga."],
- ["Količina govora","Koliko besed na minuto mora otrok predelati. 1 = brez besed, 5 = neprekinjeno govorjenje ali kričanje v ekran."],
- ["Vizualna nasičenost","Količina barv, predmetov in gibanja hkrati v kadru. 1 = preprosto, mehke barve, 5 = polno, neonsko."],
- ["Kontrasti in bliskanje","Ostri prehodi svetlo-temno, utripanje, svetlobni učinki. 1 = mehko, 5 = pogosti bliski."],
- ["Dinamičnost animacije","Hitrost rezov in gibanja kamere. 1 = dolgi mirni kadri, 5 = rez vsakih nekaj sekund, nenehna akcija."],
- ["Napetost in nasilje","Strašni liki, spopadi, nevarnost. 1 = brez, 5 = pogosti spopadi ali strah."]];
-D.forEach((d,i)=>{d.id=i;const v=d.r.filter(x=>x>0),av=v.reduce((a,b)=>a+b,0)/v.length;d.m=Math.min(5,Math.max(1,Math.round(5.6-(av-1)*1.4)));d.calm=d.m>=4&&d.r[5]<=2;d.bed=d.calm?"yes":d.m<=2?"no":"mid"});
+let LG=(()=>{const u=new URLSearchParams(location.search).get("lang");if(u=="en"||u=="sl")return u;try{return localStorage.getItem("risanke-lang")||"sl"}catch(e){return "sl"}})();
+const t=k=>I18N[LG][k];
 const $=i=>document.getElementById(i);
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const COL=["--pink","--sun","--mint","--sky","--grape","--tang"];
+function staticText(){
+ document.documentElement.lang=LG;document.title=t("doc");
+ document.querySelectorAll("[data-i]").forEach(el=>{const v=t(el.dataset.i);if(typeof v=="string")el.innerHTML=v});
+ const T=$("ttl");let li=0;T.innerHTML=t("title").split(" ").map(w=>`<span class="wd">${[...w].map(ch=>`<span style="color:var(${COL[li++%COL.length]});-webkit-text-stroke:1.5px var(--ink);paint-order:stroke fill">${ch}</span>`).join("")}</span>`).join(" ");
+ T.setAttribute("aria-label",t("title"));
+ $("q").placeholder=t("search");$("q").setAttribute("aria-label",t("searchL"));
+ $("top").setAttribute("aria-label",t("top"));$("top").title=t("top");$("fab").setAttribute("aria-label",t("showF"));
+ document.querySelectorAll(".lang button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.l==LG));
+}
+staticText();
+try{localStorage.removeItem("risanke3")}catch(e){}
+
+fetch("data.json").then(r=>r.json()).then(J=>{
+const P=J.platforms,D=J.cartoons;
+D.forEach((d,i)=>{d.id=i;const v=d.r.filter(x=>x>0),av=v.reduce((a,b)=>a+b,0)/v.length;d.m=Math.min(5,Math.max(1,Math.round(5.6-(av-1)*1.4)));d.calm=d.m>=4&&d.r[5]<=2;d.bed=d.calm?"yes":d.m<=2?"no":"mid"});
 const norm=s=>s.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"");
-const on=new Set(),eras=new Set(),beds=new Set();
-let st={};try{st=JSON.parse(localStorage.getItem("risanke3")||"{}")}catch(e){}
-if(st.age!=null)$("age").value=st.age;$("ageOn").checked=!!st.ageOn;(st.beds||(st.calm?["yes"]:[])).forEach(k=>beds.add(k));$("free").checked=!!st.free;
-(st.on||[]).forEach(k=>k in P&&on.add(k));(st.eras||[]).forEach(k=>eras.add(k));
-let bx=false;
-let mode=st.mode||(on.size||st.free?"p":st.ageOn||beds.size||eras.size?"r":"");
-document.querySelectorAll("#bedc .chip").forEach(c=>c.setAttribute("aria-pressed",beds.has(c.dataset.b)));
-$("era").innerHTML=ERA.map(([k,n])=>`<button class="chip" data-e="${k}" aria-pressed="${eras.has(k)}">${n}</button>`).join("");
-$("dl").innerHTML=DIM.map(([n,x])=>`<div><b>${n}</b>${x}</div>`).join("");
-const CR=[["slo","🇸🇮 Slovenščina"],["ads","📢 Brez oglasov"],["kid","🔒 Otroški profil in nadzor"],["auto","⏭️ Brez samodejnega predvajanja"],["price","💰 Cena"],["calm","🌿 Mirnost ponudbe"]];
+// localized data accessors
+const L=(d,k)=>LG=="en"&&d.en&&d.en[k]!=null?d.en[k]:d[k];
+const pn=k=>LG=="en"?P[k].en.n:P[k].n, ppr=k=>LG=="en"?P[k].en.pr:P[k].pr, po=k=>LG=="en"?P[k].en.o:P[k].rate.o, px=(k,c)=>LG=="en"?P[k].en.x[c]:P[k].rate.x[c];
+const gn=g=>LG=="en"?(J.groupsEn||{})[g]||g:g;
+const sc1=v=>v==null?"–":LG=="en"?String(v):String(v).replace(".",",");
 for(const [k,p] of Object.entries(P)){
- const L=D.filter(d=>d.p.includes(k)),cm=L.length?L.reduce((a,d)=>a+d.m,0)/L.length:null;
- p.sc={...p.rate.k,calm:cm==null?null:Math.round(cm*10)/10};p.list=L;
+ const Lc=D.filter(d=>d.p.includes(k)),cm=Lc.length?Lc.reduce((a,d)=>a+d.m,0)/Lc.length:null;
+ p.sc={...p.rate.k,calm:cm==null?null:Math.round(cm*10)/10};p.list=Lc;
  const v=Object.values(p.sc).filter(x=>x!=null);p.score=v.length?Math.round(v.reduce((a,b)=>a+b,0)/v.length*10)/10:null;
 }
-const sc1=v=>v==null?"–":String(v).replace(".",",");
 const PS=Object.keys(P).sort((a,b)=>(P[b].score||0)-(P[a].score||0));
 const GO=["RTV Slovenija","Pro Plus","Pretočne platforme","Splet","Tuji TV kanali"],GR=[...new Set(Object.values(P).map(p=>p.g))].sort((x,y)=>(GO.indexOf(x)+99)%99-(GO.indexOf(y)+99)%99);
 const PG=GR.flatMap(g=>Object.keys(P).filter(k=>P[k].g==g).sort((a,b)=>(P[b].score||0)-(P[a].score||0)));
-$("plats").innerHTML=GR.map(g=>`<span class="pgp" data-g="${esc(g)}"><span class="glab">${esc(g)}:</span>${PG.filter(k=>P[k].g==g).map(k=>`<button class="chip" data-k="${k}" aria-pressed="${on.has(k)}">${esc(P[k].n)}<span class="cs">⭐ ${sc1(P[k].score)}</span></button>`).join("")}</span>`).join("");
-const bar=v=>v==null?'<span class="na">ni podatka</span>':`<span class="pb"><i style="width:${v/5*100}%;background:var(${v>=4?"--mint":v>=3?"--sun":"--hot"})"></i></span><b>${String(v).replace(".",",")}</b>`;
-$("plist").innerHTML=PG.map(k=>[k,P[k]]).map(([k,p],i,a)=>`${i==0||a[i-1][1].g!=p.g?`<h3 class="gh">${esc(p.g)}</h3>`:""}<article class="pc" id="prog-${k}" style="--pc:${p.c}">
- <div class="ph"><h3>${esc(p.n)}</h3><div class="big" aria-label="Ocena ${p.score} od 5">${p.score==null?"–":String(p.score).replace(".",",")}<small>/5</small></div></div>
- <span class="pr ${p.free?"f":"p"}">${esc(p.pr)}</span>
- <p>${esc(p.rate.o)}</p>
- <div class="crs">${CR.map(([c,n])=>`<details class="cri"><summary><span>${n}</span>${bar(p.sc[c])}</summary><p>${c=="calm"?(p.list.length?`Povprečje ${p.list.length} risank s te strani.`:"Na tej strani ni risank s tega programa."):esc(p.rate.x[c]||"")}</p></details>`).join("")}</div>
- <div class="plist"><b>Risanke na tem programu (${p.list.length}):</b> ${p.list.slice().sort((a,b)=>b.m-a.m).map(d=>`<button class="rl" data-t="${esc(d.t)}">${d.e||""} ${esc(d.t)}</button>`).join("")}</div>
- <button class="chip pshow" data-k="${k}">Pokaži samo risanke na ${esc(p.n)}</button>
- ${p.rate.s.length?`<div class="psrc"><b>📚 Viri:</b> ${p.rate.s.map(x=>`<a href="${esc(x.u)}">${esc(x.n)} ↗</a>`).join(" · ")}</div>`:`<div class="psrc"><b>📚 Viri:</b> uradnih podatkov o programu nismo našli.</div>`}
-</article>`).join("");
-if(location.hash.startsWith("#prog-"))setTimeout(()=>document.querySelector(location.hash)?.scrollIntoView(),50);
-$("plist").addEventListener("click",e=>{
- const r=e.target.closest(".rl"),sh=e.target.closest(".pshow");
- if(r){$("q").value=r.dataset.t;draw();$("list").scrollIntoView({behavior:"smooth"})}
- if(sh){setMode("p");on.clear();on.add(sh.dataset.k);if(!P[sh.dataset.k].free)$("free").checked=false;document.querySelectorAll("#plats .chip").forEach(c=>c.setAttribute("aria-pressed",on.has(c.dataset.k)));$("q").value="";draw();$("list").scrollIntoView({behavior:"smooth"})}
-});
-const yrs=n=>n==0?"do 1 leta":n==1?"1 leto":n==2?"2 leti":n<5?n+" leta":n+" let";
+// state (always starts empty)
+const on=new Set(),eras=new Set(),beds=new Set();let mode="",bx=false;
+const yt=s=>"https://www.youtube.com/results?search_query="+encodeURIComponent(s);
 const link=(d,k)=>k=="yt"?(d.u||yt(d.ytq||d.t)):P[k].u;
+const bare=d=>d.q.replace(/\s*\(.*?\)\s*/g," ").trim();
+const PRI=[6,5,4,0,1,3,2];
+
+function renderStatic(){
+ $("plats").innerHTML=GR.map(g=>`<span class="pgp" data-g="${esc(g)}"><span class="gl">${esc(gn(g))}</span>${PG.filter(k=>P[k].g==g).map(k=>`<button class="chip" data-k="${k}" aria-pressed="${on.has(k)}">${esc(pn(k))}<span class="cs">⭐ ${sc1(P[k].score)}</span></button>`).join("")}</span>`).join("");
+ $("dl").innerHTML=t("DIM").map(([n,x])=>`<div><b>${n}</b>${x}</div>`).join("");
+ const bar=v=>v==null?`<span class="na">${t("na")}</span>`:`<span class="pb"><i style="width:${v/5*100}%;background:var(${v>=4?"--mint":v>=3?"--sun":"--hot"})"></i></span><b>${sc1(v)}</b>`;
+ $("plist").innerHTML=PG.map((k,i)=>{const p=P[k];return `${i==0||P[PG[i-1]].g!=p.g?`<h3 class="gh">${esc(gn(p.g))}</h3>`:""}<article class="pc" id="prog-${k}" style="--pc:${p.c}">
+ <div class="ph"><div><h3>${esc(pn(k))}</h3><span class="pr ${p.free?"f":"p"}">${esc(ppr(k))}</span></div><div class="big" aria-label="${t("scoreA")(sc1(p.score))}">${sc1(p.score)}<small>/5</small></div></div>
+ <p>${esc(po(k))}</p>
+ <details class="more"><summary>${t("crit")}</summary>${t("CR").map(([c,n])=>`<div class="cri"><span>${n}</span>${bar(p.sc[c])}</div><p>${c=="calm"?t("calmX")(p.list.length):esc(px(k,c)||"")}</p>`).join("")}</details>
+ ${p.list.length?`<details class="more"><summary>${t("onProv")(p.list.length)}</summary><div class="plist">${p.list.slice().sort((a,b)=>b.m-a.m).map(d=>`<button class="rl" data-t="${esc(L(d,"t"))}">${d.e||""} ${esc(L(d,"t"))}</button>`).join("")}</div></details>
+ <button class="chip pshow" data-k="${k}">${t("showOnly")(esc(pn(k)))}</button>`:""}
+ <div class="psrc"><b>${t("srcs")}</b> ${p.rate.s.length?p.rate.s.map(x=>`<a href="${esc(x.u)}">${esc(x.n)} ↗</a>`).join(" · "):t("noSrc")}</div>
+</article>`}).join("");
+ const ch=(J.changes||[])[0],chE=(J.changesEn||[])[0];
+ $("upd").textContent=t("upd")+": "+(LG=="en"?J.updated:J.updated.split("-").reverse().map(Number).join(". "));
+ $("upd").title=(LG=="en"?chE:ch)||"";
+ const rv=J.review||[];
+ if(rv.length){$("rev").hidden=false;$("revl").innerHTML=rv.map(x=>{const kje=LG=="en"&&x.en?x.en.kje:x.kje,z=LG=="en"&&x.en?x.en.zakaj:x.zakaj;return `<li><b>${esc(x.t)}</b>${kje?" — "+esc(kje):""}. <span style="color:var(--mute)">${esc(z)}</span></li>`}).join("")}
+}
 function rows(){
  const ageOn=$("ageOn").checked,age=+$("age").value,free=$("free").checked,q=norm($("q").value.trim());
  return D.filter(d=>{
-  if(q)return norm(d.t+" "+d.o).includes(q);
+  if(q)return norm(d.t+" "+d.o+" "+(d.en?d.en.t+" "+d.en.o:"")).includes(q);
   if(ageOn&&age<2&&!d.audio)return false;
   if(ageOn&&(age<d.a[0]||age>d.a[1]))return false;
   if(beds.size&&!beds.has(d.bed))return false;
@@ -394,115 +448,120 @@ function rows(){
   return d.p.some(k=>(!on.size||on.has(k))&&(!free||P[k].free));
  }).sort((x,y)=>y.m-x.m||(y.old|0)-(x.old|0));
 }
-const WHY=["glasni zvoki","stalna glasna glasba","veliko govora","prepisana slika","bliskanje","hiter tempo","napetost ali spopadi"];
-const PRI=[6,5,4,0,1,3,2];
 function bed(d){
- if(d.calm)return `<div class="bed yes"><b>🌙 Primerno pred spanjem</b><span>${d.audio?"brez zaslona, mirno poslušanje":"mirno, počasen tempo"}</span></div>`;
- const hi=d.r.map((v,i)=>[v,i]).filter(([v])=>v>=4).sort((a,b)=>b[0]-a[0]||PRI.indexOf(a[1])-PRI.indexOf(b[1])).slice(0,3).map(([,i])=>WHY[i]);
- const why=hi.length?hi.join(", "):d.r[5]>2?"tempo je za umirjanje prehiter":"premalo umirjeno za večer";
- return `<div class="bed ${d.m<=2?"no":"mid"}"><b>${d.m<=2?"🚫 Ni za pred spanjem":"☀️ Raje podnevi"}</b><span>${why}</span></div>`;
+ if(d.calm)return `<div class="bed yes"><b>${t("bedY")}</b><span>${d.audio?t("bedYa"):t("bedYv")}</span></div>`;
+ const hi=d.r.map((v,i)=>[v,i]).filter(([v])=>v>=4).sort((a,b)=>b[0]-a[0]||PRI.indexOf(a[1])-PRI.indexOf(b[1])).slice(0,3).map(([,i])=>t("WHY")[i]);
+ const why=hi.length?hi.join(", "):d.r[5]>2?t("whyFast"):t("whyLate");
+ return `<div class="bed ${d.m<=2?"no":"mid"}"><b>${d.m<=2?t("bedN"):t("bedM")}</b><span>· ${why}</span></div>`;
 }
-const bare=d=>d.q.replace(/\s*\(.*?\)\s*/g," ").trim();
-const jw=d=>"https://www.justwatch.com/si/iskanje?q="+encodeURIComponent(d.sl?d.t:bare(d));
-const ORIG={v1:"prvi izbor",v2:"razširjen izbor, december 2026",v3:"razširjen izbor, december 2026",v4:"po ponudbi RTV 365, VOYO in katalogu Alani, december 2026"};
 function srcs(d){
- const wq=encodeURIComponent(d.q);
- const L=d.alani?[["🌿","Alani (alaniroots.com)",d.alani.l,d.alani.u]]:[];
- L.push(["📖","Opis, leto, studio",d.sl?"Wikipedija (slo)":"Wikipedija",`https://${d.sl?"sl":"en"}.wikipedia.org/w/index.php?search=${wq}`]);
- if(!d.sl)L.push(["👪","Vsebina in starost","Common Sense Media","https://www.commonsensemedia.org/search/"+encodeURIComponent(bare(d))]);
- for(const k of d.p)L.push(["📡","Ocena programa",P[k].n,"#prog-"+k]);
- for(const x of d.s||[])L.push(["🔎","Ponudba",x.n,x.u]);
- L.push(["📺","Kje gledati v Sloveniji","JustWatch",jw(d)]);
- return `<details class="src"><summary>📚 Viri</summary><ul>${L.map(([e,k,n,u])=>`<li>${e} ${k}: <a href="${esc(u)}">${n}${u[0]=="#"?"":" ↗"}</a></li>`).join("")}<li>🔬 Ocena dražljajev in »pred spanjem«: uredniška presoja po <a href="#kako">merilih spodaj</a>, ne strokovna ocena</li><li>✍️ Izvor vnosa: ${ORIG[d.src]||"—"}; podatki niso preverjeni vsak posebej</li></ul></details>`;
+ const S=[];
+ if(d.alani)S.push(["🌿",t("sAlani"),t("ALANI")[d.alani.l]||d.alani.l,d.alani.u]);
+ if(!d.sl)S.push(["👪",t("sCSM"),"Common Sense Media","https://www.commonsensemedia.org/search/"+encodeURIComponent(bare(d))]);
+ for(const k of d.p)S.push(["📡",t("sProv"),esc(pn(k)),"#prog-"+k]);
+ for(const x of d.s||[])S.push(["🔎",t("sOffer"),esc(x.n),x.u]);
+ return `<ul class="src">${S.map(([e,k,n,u])=>`<li>${e} ${k}: <a href="${esc(u)}">${n}${u[0]=="#"?"":" ↗"}</a></li>`).join("")}<li>${t("sEdit")}</li><li>${t("sOrig")(t("ORIG")[d.src]||"—")}</li></ul>`;
 }
-const MOOD=["","🌪️ zelo živahno","🎢 živahno","🙂 zmerno","🌿 mirno","😴 zelo mirno"];
 function card(d,i){
- return `<article class="c" style="--cc:var(${COL[d.id%COL.length]});animation-delay:${Math.min(i,12)*30}ms">
- <div class="hd"><div class="em" aria-hidden="true">${d.e||"🎬"}</div><div class="ti"><h3>${esc(d.t)}</h3>${d.o?`<div class="o">${esc(d.o)}</div>`:""}</div></div>
- <div class="calm"><div class="stars" role="img" aria-label="Mirnost ${d.m} od 5">${[1,2,3,4,5].map(i=>`<i class="${i<=d.m?"f":""}">⭐</i>`).join("")}</div><span>${MOOD[d.m]}</span></div>
- <div class="tags"><span class="t">${d.a[0]}–${d.a[1]} let</span>${d.old?'<span class="t k">📼 klasika</span>':""}${d.m<=2?'<span class="t hi">⚡ visoko stimulativno</span>':""}<span class="t">${LANG[d.lang]}</span>${d.audio?'<span class="t">🎧 brez zaslona</span>':""}</div>
+ const w=L(d,"w");
+ return `<article class="c" style="--cc:var(${COL[d.id%COL.length]});animation-delay:${Math.min(i,10)*25}ms">
+ <div class="hd"><div class="em" aria-hidden="true">${d.e||"🎬"}</div><div class="ti"><h3>${esc(L(d,"t"))}</h3>${L(d,"o")?`<div class="o">${esc(L(d,"o"))}</div>`:""}</div></div>
+ <div class="calm"><div class="stars" role="img" aria-label="${t("calmA")(d.m)}">${[1,2,3,4,5].map(i=>`<i class="${i<=d.m?"f":""}">⭐</i>`).join("")}</div><span>${t("MOOD")[d.m]}</span></div>
+ <div class="tags"><span class="t">${t("ageT")(d.a[0],d.a[1])}</span>${d.old?`<span class="t k">${t("classic")}</span>`:""}${d.m<=2?`<span class="t hi">${t("hiS")}</span>`:""}<span class="t">${t("LANG")[d.lang]}</span>${d.audio?`<span class="t">${t("audio")}</span>`:""}</div>
  ${bed(d)}
- <p>${esc(d.y)}</p>
- ${d.w?`<p class="warn">⚠️ ${esc(d.w)}</p>`:""}
- <details class="det"><summary>🔬 Podrobna ocena dražljajev</summary>${DIM.map(([n,x],i)=>{const v=d.r[i];return `<details class="dim"><summary><span class="dn">${n}</span><span class="seg">${[1,2,3,4,5].map(k=>`<i class="${v&&k<=v?"l"+v:""}"></i>`).join("")}</span><b class="num${v>=4?" hi":""}">${v||"–"}</b></summary><p>${v?x:"Zvočna vsebina — slike ni."}</p></details>`}).join("")}</details>
- <div class="where">${d.p.map(k=>`<div class="wr"><a class="w" style="--pc:${P[k].c}" href="${esc(link(d,k))}"><span>${esc(P[k].n)}</span><span class="pr ${P[k].free?"f":"p"}">${esc(P[k].pr)}</span></a><a class="ps" href="#prog-${k}" title="Ocena programa">${P[k].score==null?"–":"⭐ "+String(P[k].score).replace(".",",")}</a></div>`).join("")}
- <a class="chk" href="${jw(d)}">🔗 preveri trenutno ponudbo</a></div>
- ${srcs(d)}
+ <p>${esc(L(d,"y"))}</p>
+ ${w?`<p class="warn">⚠️ ${esc(w)}</p>`:""}
+ <div class="where"><span class="wh">${t("where")}</span>${d.p.map(k=>`<div class="wr"><a class="w" style="--pc:${P[k].c}" href="${esc(link(d,k))}"><span>${esc(pn(k))}</span><span class="pr ${P[k].free?"f":"p"}">${esc(ppr(k))}</span></a><a class="ps" href="#prog-${k}" title="${t("rateT")}">⭐ ${sc1(P[k].score)}</a></div>`).join("")}</div>
+ <details class="more"><summary>${t("more")}</summary><h4>${t("dimH")}</h4>${t("DIM").map(([n],i)=>{const v=d.r[i];return `<div class="dim" title="${esc(t("DIM")[i][1])}"><span>${n}</span><span class="seg">${[1,2,3,4,5].map(k=>`<i class="${v&&k<=v?"l"+v:""}"></i>`).join("")}</span><b class="num">${v||"–"}</b></div>`}).join("")}${d.audio?`<p style="font-size:13px;color:var(--mute)">${t("audioOnly")}</p>`:""}<h4>${t("srcH2")}</h4>${srcs(d)}</details>
  </article>`;
 }
 function draw(){
- const ageOn=$("ageOn").checked,age=+$("age").value,q=$("q").value.trim();
- $("ageOut").textContent=ageOn?yrs(age):"vse";
- const any=ageOn||beds.size||$("free").checked||on.size||eras.size||q;
+ const ageOn=$("ageOn").checked,age=+$("age").value,q=$("q").value.trim(),fr=$("free").checked;
+ $("ageOut").textContent=ageOn?t("yrs")(age):t("all");
+ const any=ageOn||beds.size||fr||on.size||eras.size||q;
  $("clr").hidden=!any;
- {const fr=$("free").checked;let ch=false;document.querySelectorAll("#plats .chip").forEach(c=>{const hide=fr&&!P[c.dataset.k].free;c.hidden=hide;if(hide&&on.delete(c.dataset.k)){c.setAttribute("aria-pressed","false");ch=true}});
-  document.querySelectorAll("#plats .pgp").forEach(g=>g.hidden=![...g.querySelectorAll(".chip")].some(c=>!c.hidden));}
- const bar_=document.querySelector(".ctl");if(mode)bar_.dataset.m=mode;else delete bar_.dataset.m;
+ document.querySelectorAll("#plats .chip").forEach(c=>{const hide=fr&&!P[c.dataset.k].free;c.hidden=hide;if(hide)on.delete(c.dataset.k);c.setAttribute("aria-pressed",on.has(c.dataset.k))});
+ document.querySelectorAll("#plats .pgp").forEach(g=>g.hidden=![...g.querySelectorAll(".chip")].some(c=>!c.hidden));
+ document.querySelectorAll("#bedc .chip").forEach(c=>c.setAttribute("aria-pressed",beds.has(c.dataset.b)));
+ document.querySelectorAll("#era .chip").forEach(c=>c.setAttribute("aria-pressed",eras.has(c.dataset.e)));
+ const ctl=$("ctl");if(mode)ctl.dataset.m=mode;else delete ctl.dataset.m;
  document.querySelectorAll(".mb").forEach(b=>b.setAttribute("aria-pressed",b.dataset.m==mode));
  $("pick").hidden=!!mode||!!q;
- const nf=(+ageOn+beds.size+$("free").checked+on.size+eras.size+!!q)||"";
+ const nf=(+ageOn+beds.size+fr+on.size+eras.size+!!q)||"";
  $("fabN").textContent=$("ftogN").textContent=nf;
- $("fsum").textContent=[ageOn&&yrs(age),...[...beds].map(b=>({yes:"🌙 primerno",mid:"☀️ raje podnevi",no:"🚫 ni primerno"})[b]),$("free").checked&&"brezplačno",...[...eras].map(e=>e=="old"?"klasike":"novejše"),...[...on].map(k=>P[k].n)].filter(Boolean).join(" · ")||(mode?"vse":"izberi način");
- if(mode)$("fsum").textContent=(mode=="r"?"🎬 po risankah · ":"📺 po ponudnikih · ")+$("fsum").textContent;
- $("banner").innerHTML=!q&&ageOn&&age<2?`<div class="banner">👶 Do 2. leta slovenska priporočila svetujejo brez zaslonov — tudi brez risank. Spodaj so samo zvočne vsebine.</div>`:"";
+ const bl={yes:t("bYes"),mid:t("bMid"),no:t("bNo")};
+ let fs=[ageOn&&t("yrs")(age),...[...beds].map(b=>bl[b]),fr&&t("fFree"),...[...eras].map(e=>e=="old"?t("eOld"):t("eNew")),...[...on].map(k=>pn(k))].filter(Boolean).join(" · ")||(mode?t("all"):t("choose"));
+ $("fsum").textContent=mode?(mode=="r"?t("fR"):t("fP"))+" · "+fs:fs;
+ $("banner").innerHTML=!q&&ageOn&&age<2?`<div class="banner">${t("baby")}</div>`:"";
  const r=rows(),n=r.length;
- if(mode=="r")$("best").innerHTML=n?`<b>🏆 Najbolje ocenjene zate:</b>${r.slice(0,3).map(d=>`<button class="bt" data-t="${esc(d.t)}">${d.e||""} ${esc(d.t)} · ${"⭐".repeat(d.m)}</button>`).join("")}`:"";
- else if(mode=="p"){const fr=$("free").checked,B=PS.filter(k=>(!fr||P[k].free)&&!on.has(k)&&P[k].list.length).slice(0,3);
-  $("best").innerHTML=(on.size||fr?`<b>🏆 Najboljše risanke ${on.size?"na izbranih":"brezplačno"}:</b>${r.slice(0,3).map(d=>`<button class="bt" data-t="${esc(d.t)}">${d.e||""} ${esc(d.t)} · ${"⭐".repeat(d.m)}</button>`).join("")}<span class="bsep"></span>`:"")+(B.length?`<b>${on.size?"➕ Priporočeni še":"🏆 Najbolje ocenjeni ponudniki"}${fr?" (brezplačni)":""}:</b>${B.map(k=>`<button class="bt" data-k="${k}">${esc(P[k].n)} · ⭐ ${sc1(P[k].score)}</button>`).join("")}`:"")+`<button class="bmore" aria-expanded="${bx}">${bx?"skrij ocene ▴":"vse ocene ▾"}</button>${bx?`<div class="ball">${PS.filter(k=>!fr||P[k].free).map(k=>`<button class="br" data-k="${k}" aria-pressed="${on.has(k)}"><span class="bn">${esc(P[k].n)}</span><span class="bi">${P[k].free?"🎁 brezplačno":"💶 plačljivo"} · ${P[k].list.length} risank</span><b>⭐ ${sc1(P[k].score)}</b></button>`).join("")}<a class="bdet" href="#programi">📋 podrobna merila ocen ↓</a></div>`:""}`}
+ const cb=d=>`<button class="bt" data-t="${esc(L(d,"t"))}">${d.e||""} ${esc(L(d,"t"))} · ${"⭐".repeat(d.m)}</button>`;
+ if(mode=="r")$("best").innerHTML=n?`<b>${t("bestR")}</b>${r.slice(0,3).map(cb).join("")}`:"";
+ else if(mode=="p"){const B=PS.filter(k=>(!fr||P[k].free)&&!on.has(k)&&P[k].list.length).slice(0,3);
+  $("best").innerHTML=(on.size||fr?`<b>${on.size?t("bestSel"):t("bestFree")}</b>${r.slice(0,3).map(cb).join("")}<span class="bsep"></span>`:"")
+  +(B.length?`<b>${on.size?t("provMore"):t("provTop")}${fr?t("freeS"):""}:</b>${B.map(k=>`<button class="bt" data-k="${k}">${esc(pn(k))} · ⭐ ${sc1(P[k].score)}</button>`).join("")}`:"")
+  +`<button class="bmore" aria-expanded="${bx}">${bx?t("hideR"):t("allR")}</button>`
+  +(bx?`<div class="ball">${PS.filter(k=>!fr||P[k].free).map(k=>`<button class="br" data-k="${k}" aria-pressed="${on.has(k)}"><span class="bn">${esc(pn(k))}</span><span class="bi">${P[k].free?t("isFree"):t("isPaid")} · ${t("nCart")(P[k].list.length)}</span><b>⭐ ${sc1(P[k].score)}</b></button>`).join("")}<a class="bdet" href="#programi">${t("detR")}</a></div>`:"")}
  else $("best").innerHTML="";
- $("cnt").textContent=n?(q?`Iskanje »${q}«: `:"")+`${n} ${n==1?"predlog":n==2?"predloga":n<5?"predlogi":"predlogov"}, najmirnejši najprej 👇`:"";
- $("list").innerHTML=n?r.map(card).join(""):`<div class="empty"><b>🙈</b>${q?"Te risanke še ni v izboru. Preveri jo na <a href=\"https://www.justwatch.com/si/iskanje?q="+encodeURIComponent(q)+"\">JustWatch</a>.":"Ni zadetkov — odstrani kak filter. (Ali pa pojdite ven. Tudi to je odobreno. 🌳)"}</div>`;
- try{localStorage.setItem("risanke3",JSON.stringify({mode,age,ageOn,beds:[...beds],free:$("free").checked,eras:[...eras],on:[...on]}))}catch(e){}
+ $("cnt").textContent=n?t("cnt")(n,q):"";
+ $("list").innerHTML=n?r.map(card).join(""):`<div class="empty"><b>🙈</b>${q?t("noQ"):t("none")}</div>`;
 }
 function setMode(m){
  if(m==mode)return;mode=m;
  if(m=="r"){on.clear();$("free").checked=false}else{$("ageOn").checked=false;beds.clear();eras.clear()}
- document.querySelectorAll("#era .chip,#plats .chip,#bedc .chip").forEach(c=>c.setAttribute("aria-pressed",on.has(c.dataset.k)||beds.has(c.dataset.b)||eras.has(c.dataset.e)));
  draw();
 }
+function setLang(l){if(l==LG)return;LG=l;try{localStorage.setItem("risanke-lang",l)}catch(e){}
+ const u=new URL(location);u.searchParams.delete("lang");history.replaceState(null,"",u);
+ staticText();renderStatic();draw();}
+document.querySelectorAll(".lang button").forEach(b=>b.addEventListener("click",()=>setLang(b.dataset.l)));
 document.querySelectorAll(".mb").forEach(b=>b.addEventListener("click",()=>setMode(b.dataset.m)));
-$("pick").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;setMode(b.dataset.m);const t=$("ftog");if(getComputedStyle(t).display!="none"&&t.getAttribute("aria-expanded")!="true")t.click();document.querySelector(".ctl").scrollIntoView({block:"start"})});
+$("pick").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;setMode(b.dataset.m);const tg=$("ftog");if(getComputedStyle(tg).display!="none"&&tg.getAttribute("aria-expanded")!="true")tg.click();$("ctl").scrollIntoView({block:"start"})});
 $("best").addEventListener("click",e=>{if(e.target.closest(".bmore")){bx=!bx;draw();return}
- const br=e.target.closest(".br");if(br){document.querySelector(`#plats .chip[data-k="${br.dataset.k}"]`).click();return}
- const b=e.target.closest(".bt");if(!b)return;if(b.dataset.t){$("q").value=b.dataset.t;draw();$("list").scrollIntoView({behavior:"smooth"})}else{on.add(b.dataset.k);document.querySelectorAll("#plats .chip").forEach(c=>c.setAttribute("aria-pressed",on.has(c.dataset.k)));draw()}});
-$("plats").addEventListener("click",e=>{const b=e.target.closest(".chip");if(!b)return;const k=b.dataset.k;on.has(k)?on.delete(k):on.add(k);b.setAttribute("aria-pressed",on.has(k));draw()});
-$("bedc").addEventListener("click",e=>{const b=e.target.closest(".chip");if(!b)return;const k=b.dataset.b;beds.has(k)?beds.delete(k):beds.add(k);b.setAttribute("aria-pressed",beds.has(k));draw()});
-$("era").addEventListener("click",e=>{const b=e.target.closest(".chip");if(!b)return;const k=b.dataset.e;eras.has(k)?eras.delete(k):eras.add(k);b.setAttribute("aria-pressed",eras.has(k));draw()});
+ const br=e.target.closest(".br");if(br){const k=br.dataset.k;on.has(k)?on.delete(k):on.add(k);draw();return}
+ const b=e.target.closest(".bt");if(!b)return;if(b.dataset.t){$("q").value=b.dataset.t;draw();$("list").scrollIntoView()}else{on.add(b.dataset.k);draw()}});
+$("plats").addEventListener("click",e=>{const b=e.target.closest(".chip");if(!b)return;const k=b.dataset.k;on.has(k)?on.delete(k):on.add(k);draw()});
+$("bedc").addEventListener("click",e=>{const b=e.target.closest(".chip");if(!b)return;const k=b.dataset.b;beds.has(k)?beds.delete(k):beds.add(k);draw()});
+$("era").addEventListener("click",e=>{const b=e.target.closest(".chip");if(!b)return;const k=b.dataset.e;eras.has(k)?eras.delete(k):eras.add(k);draw()});
 $("age").addEventListener("input",()=>{$("ageOn").checked=true;draw()});
 ["ageOn","free","q"].forEach(i=>$(i).addEventListener("input",draw));
-$("clr").addEventListener("click",()=>{on.clear();eras.clear();beds.clear();["ageOn","free"].forEach(i=>$(i).checked=false);$("q").value="";document.querySelectorAll("#era .chip,#plats .chip,#bedc .chip").forEach(c=>c.setAttribute("aria-pressed","false"));draw()});
-draw();
-$("upd").textContent="Zadnja posodobitev: "+J.updated.split("-").reverse().join(". ")+" · "+(J.changes[0]||"");
-const rv=J.review||[],el=$("rev");
-if(rv.length){el.hidden=false;$("revl").innerHTML=rv.map(x=>"<li><b>"+esc(x.t)+"</b>"+(x.o?" ("+esc(x.o)+")":"")+" — "+esc(x.kje||"")+". "+esc(x.zakaj||"")+"</li>").join("")}
-}).catch(()=>{document.getElementById("cnt").textContent="Podatkov ni bilo mogoče naložiti — osveži stran."});
-}
+$("clr").addEventListener("click",()=>{on.clear();eras.clear();beds.clear();["ageOn","free"].forEach(i=>$(i).checked=false);$("q").value="";draw()});
+$("plist").addEventListener("click",e=>{
+ const r=e.target.closest(".rl"),sh=e.target.closest(".pshow");
+ if(r){$("q").value=r.dataset.t;draw();$("list").scrollIntoView()}
+ if(sh){setMode("p");on.clear();on.add(sh.dataset.k);if(!P[sh.dataset.k].free)$("free").checked=false;$("q").value="";draw();$("list").scrollIntoView()}
+});
+renderStatic();draw();
+if(location.hash.startsWith("#prog-"))setTimeout(()=>document.querySelector(location.hash)?.scrollIntoView(),50);
+}).catch(e=>{console.error(e);$("cnt").textContent=t("loadErr")});
 
-// skrij filtre ob drsenju navzdol, pokaži ob drsenju navzgor
+// filter bar: hide on scroll down, show on scroll up; back-to-top button
 {
-const bar=document.querySelector(".ctl"),fab=document.getElementById("fab");
+const bar=$("ctl"),fab=$("fab"),top=$("top");
 let last=scrollY,acc=0,tick=false,lock=0;
 for(const ev of["pointerdown","input","click","focusin"])bar.addEventListener(ev,()=>{lock=performance.now()+700;acc=0},true);
-const tog=document.getElementById("ftog"),setOpen=o=>{bar.classList.toggle("open",o);tog.setAttribute("aria-expanded",o)};
+const tog=$("ftog"),setOpen=o=>{bar.classList.toggle("open",o);tog.setAttribute("aria-expanded",o)};
 tog.addEventListener("click",()=>setOpen(!bar.classList.contains("open")));
 const show=()=>{bar.classList.remove("hide");fab.classList.remove("on");fab.tabIndex=-1};
 const hide=()=>{const f=document.activeElement;if(bar.contains(f)){if(f.type=="search")return;f.blur()}bar.classList.add("hide");setOpen(false);fab.classList.add("on");fab.tabIndex=0};
+const barTop=()=>bar.parentElement.offsetTop+document.querySelector("header").offsetHeight;
 function upd(){
  tick=false;const y=scrollY,d=y-last;last=y;
+ const tOn=y>700;top.classList.toggle("on",tOn);top.tabIndex=tOn?0:-1;
  if(performance.now()<lock)return;
- const top=bar.parentElement.offsetTop+document.querySelector("header").offsetHeight;
- bar.classList.toggle("stuck",y>top-4);
- if(y<top){show();acc=0;return}
+ const tp=barTop();
+ bar.classList.toggle("stuck",y>tp-4);
+ if(y<tp){show();acc=0;return}
  acc=(d>0)==(acc>0)?acc+d:d;
  if(acc>40)hide();else if(acc<-30)show();
 }
 addEventListener("scroll",()=>{if(!tick){tick=true;requestAnimationFrame(upd)}},{passive:true});
-fab.addEventListener("click",()=>{show();acc=0;setOpen(true);(getComputedStyle(tog).display!="none"?tog:bar.querySelector("input,button")).focus({preventScroll:true})});
+fab.addEventListener("click",()=>{show();acc=0;setOpen(true);(getComputedStyle(tog).display!="none"?tog:bar.querySelector("button")).focus({preventScroll:true})});
+top.addEventListener("click",()=>{lock=performance.now()+1500;show();scrollTo({top:0,behavior:"smooth"})});
 bar.addEventListener("focusin",show);
-document.getElementById("btop").addEventListener("click",()=>{const y=bar.parentElement.offsetTop+document.querySelector("header").offsetHeight;scrollTo({top:Math.max(0,y-8),behavior:"smooth"});lock=performance.now()+1500;show();setOpen(true)});
-document.getElementById("best").addEventListener("click",e=>{const a=e.target.closest('a[href="#programi"]'),bt=e.target.closest(".bt");if(!a&&!bt)return;
+$("btop").addEventListener("click",()=>{scrollTo({top:Math.max(0,barTop()-8),behavior:"smooth"});lock=performance.now()+1500;show();setOpen(true)});
+$("best").addEventListener("click",e=>{const a=e.target.closest('a[href="#programi"]'),bt=e.target.closest(".bt");if(!a&&!bt)return;
  if(a)e.preventDefault();
- setTimeout(()=>{lock=0;hide();if(a){const t=document.getElementById("programi");scrollTo({top:t.getBoundingClientRect().top+scrollY-10,behavior:"smooth"});history.replaceState(null,"","#programi")}},0)});
+ setTimeout(()=>{lock=0;hide();if(a){const el=$("programi");scrollTo({top:el.getBoundingClientRect().top+scrollY-10,behavior:"smooth"});history.replaceState(null,"","#programi")}},0)});
 }
 </script>
 </body>
