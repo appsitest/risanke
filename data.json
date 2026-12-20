@@ -1,6 +1,7 @@
 {
  "updated": "2026-12-20",
  "changes": [
+  "Heidi je na VOYO sinhronizirana v slovenščino; Mumini (Mumindol) so tudi na RTV Živ žav.",
   "Povezave na ponudnike zdaj vodijo neposredno do risanke (ali do iskanja te risanke na platformi).",
   "Dodane risanke z Živ žava: Cmokci, Samo in Julija, Reaktivčki, Polž na potepu na kitovem repu; Bluey je na RTV kot Brina.",
   "Neocenjene risanke in ponudniki brez risank so skriti; dodana Medved Bojan in Medvedek Uhec; gumb Deli in hitri filter Za nocoj; Oktonavti na VOYO, Ovčka Shaun na Netflixu.",
@@ -1724,6 +1725,7 @@
     10
    ],
    "p": [
+    "rtv",
     "yt"
    ],
    "r": [
@@ -1748,7 +1750,13 @@
     "o": "Moomins / Moominvalley",
     "y": "A family of trolls from Moominvalley: curiosity, tolerance and accepting those who are different. Calm and poetic.",
     "w": "Some episodes (the Groke) are scary for toddlers."
-   }
+   },
+   "s": [
+    {
+     "n": "RTV 365 – Živ žav (3–8 let): Mumindol",
+     "u": "https://365.rtvslo.si/oddaje/seznam/225?group=show_covers&imageType=poster&clip=show&page=za-otroke"
+    }
+   ]
   },
   {
    "t": "Sneženi mož",
@@ -1993,7 +2001,7 @@
     1,
     2
    ],
-   "lang": "preveri",
+   "lang": "sinh",
    "y": "Deklica v švicarskih Alpah: narava, dedek, prijateljstvo. Počasna in topla.",
    "old": 1,
    "yr": 1974,
@@ -5498,6 +5506,7 @@
   "Tuji TV kanali": "Foreign TV channels"
  },
  "changesEn": [
+  "Heidi is dubbed into Slovenian on VOYO; Moomins (Mumindol) are also on RTV Živ žav.",
   "Provider links now lead straight to the cartoon (or to a search for it on that platform).",
   "Added Živ žav cartoons: Cmokci, Sam & Julia, Go Jetters, The Snail and the Whale; Bluey airs on RTV as Brina.",
   "Unrated cartoons and providers without cartoons are hidden; added Bojan the Bear and Little Uszatek Bear; Share button and For tonight filter; Octonauts on VOYO, Shaun the Sheep on Netflix.",
