@@ -388,7 +388,7 @@ function staticText(){
  document.querySelectorAll("[data-i]").forEach(el=>{const v=t(el.dataset.i);if(typeof v=="string")el.innerHTML=v});
  const T=$("ttl");let li=0;T.innerHTML=t("title").split(" ").map(w=>`<span class="wd">${[...w].map(ch=>`<span style="color:var(${COL[li++%COL.length]});-webkit-text-stroke:1.5px var(--ink);paint-order:stroke fill">${ch}</span>`).join("")}</span>`).join(" ");
  T.setAttribute("aria-label",t("title"));
- $("q").placeholder=t("search");$("q").setAttribute("aria-label",t("searchL"));
+ $("q").placeholder="";$("q").setAttribute("aria-label",t("searchL"));
  $("top").setAttribute("aria-label",t("top"));$("top").title=t("top");$("fab").setAttribute("aria-label",t("showF"));
  document.querySelectorAll(".lang button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.l==LG));
 }
@@ -466,7 +466,7 @@ function srcs(d){
 function card(d,i){
  const w=L(d,"w");
  return `<article class="c" style="--cc:var(${COL[d.id%COL.length]});animation-delay:${Math.min(i,10)*25}ms">
- <div class="hd"><div class="em" aria-hidden="true">${d.e||"🎬"}</div><div class="ti"><h3>${esc(L(d,"t"))}</h3>${L(d,"o")?`<div class="o">${esc(L(d,"o"))}</div>`:""}</div></div>
+ <div class="hd"><div class="em" aria-hidden="true">${d.e||"🎬"}</div><div class="ti"><h3>${esc(L(d,"t"))}</h3>${L(d,"o")&&L(d,"o")!=L(d,"t")?`<div class="o">${esc(L(d,"o"))}</div>`:""}</div></div>
  <div class="calm"><div class="stars" role="img" aria-label="${t("calmA")(d.m)}">${[1,2,3,4,5].map(i=>`<i class="${i<=d.m?"f":""}">⭐</i>`).join("")}</div><span>${t("MOOD")[d.m]}</span></div>
  <div class="tags"><span class="t">${t("ageT")(d.a[0],d.a[1])}</span>${d.old?`<span class="t k">${t("classic")}</span>`:""}${d.m<=2?`<span class="t hi">${t("hiS")}</span>`:""}<span class="t">${t("LANG")[d.lang]}</span>${d.audio?`<span class="t">${t("audio")}</span>`:""}</div>
  ${bed(d)}
