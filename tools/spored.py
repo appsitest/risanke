@@ -87,8 +87,12 @@ def main():
             except Exception as e:
                 print("napaka", ch, d, e, file=sys.stderr)
         try:
-            o = parse_oto(fetch_oto(d), d); items += o; ok += 1
+            page = fetch_oto(d); o = parse_oto(page, d); items += o; ok += 1
             print("OTO", d, len(o), "oddaj")
+            if not o:  # diagnostika za dnevnik, ko se zgradba strani spremeni
+                i = page.find("/kanal/oto/oddaja/")
+                print("OTO diag: prva povezava na oddajo pri", i, file=sys.stderr)
+                print(page[max(0, i - 1500):i + 1500] if i >= 0 else page[page.find("<main"):][:3000], file=sys.stderr)
         except Exception as e:
             print("napaka OTO", d, e, file=sys.stderr)
     if not ok:
