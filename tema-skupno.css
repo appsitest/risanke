@@ -1,0 +1,18 @@
+/* skupno za obe novi temi: umiri vse */
+body{background-image:none!important}
+.deco{display:none!important}
+header h1 span{color:var(--ink)!important;-webkit-text-stroke:0!important}
+header h1{letter-spacing:-.02em}
+.tv,.tv .ant,.c{animation:none!important}
+:where(.lang,.srch input,.mb,.tn,.chip,.ftog,.rst,.top,.tmb,.tmd,.tmd .go,.tmd .ctl3 button,.tmd .x,.pick,.pk button,.air,.c,.pc,.srcs,.big,.share,.em,.view,.cr,.rev,.tmo button){box-shadow:var(--sh)!important;border-width:1px!important;border-color:var(--bd)!important}
+.chip:active{transform:none}
+.c:hover,.pc:hover{box-shadow:var(--sh2)!important}
+.lv .c{border-left-width:5px!important;border-left-color:var(--cc)!important}
+.air .tile{border-width:1px;border-left-width:4px}
+.where{border-top-style:solid}.air .it{border-bottom-style:solid}
+.where{border-top-width:1px}
+footer .wrap{border-top:1px solid currentColor}
+.t.k{color:var(--ink)}
+.sum .stars{color:var(--star)!important}
+h1,h2,h3,.pk b,.cnt,.rev>summary,.cr b,.big,.age output{font-family:var(--hf)!important}
+body,button,input,.mb,.tn,.ftog,.rst,.tmb,.tmd .go,.tmd .ctl3 button,.tmo button,.bmore,.tmd .lnk{font-family:var(--bf)!important}

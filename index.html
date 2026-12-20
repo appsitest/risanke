@@ -53,6 +53,11 @@ header p{margin:6px auto 0;max-width:54ch;color:var(--mute);font-weight:600}
 .note{margin:12px auto 0;max-width:620px;font-size:13px;color:var(--mute)}
 @media (max-width:700px){.deco.lo{display:none}header.wrap{padding-top:40px}}
 
+/* design switch */
+.tswitch{position:absolute;left:18px;top:14px;z-index:2;display:flex;gap:2px;align-items:center;font-size:13px;font-weight:700;background:var(--card);border:1px solid var(--line);border-radius:999px;padding:3px}
+.tswitch a{padding:4px 10px;border-radius:999px;text-decoration:none;color:var(--ink)}
+.tswitch a[aria-current]{background:var(--ink);color:var(--card)}
+.tswitch[hidden]{display:none}
 /* controls */
 .ctl{position:sticky;top:0;z-index:5;transition:box-shadow .2s,padding .2s;background:color-mix(in srgb,var(--bg) 94%,transparent);backdrop-filter:blur(8px);border-bottom:2px solid var(--line);padding:10px 0;max-height:100vh;max-height:100dvh;overflow-y:auto;overscroll-behavior:contain}
 .ctl.stuck{box-shadow:0 8px 20px -12px rgb(0 0 0/.35)}
@@ -357,10 +362,13 @@ footer .wrap{border-top:2px dashed currentColor;padding-top:16px}
  .lang button{min-height:32px;padding:2px 10px}
 }
 </style>
+<script>{const q=new URLSearchParams(location.search).get("tema");let t=q;try{if(q)localStorage.setItem("risanke-tema",q);else t=localStorage.getItem("risanke-tema")}catch(e){}
+if(t=="a"||t=="b")document.write('<link rel="stylesheet" href="tema-'+t+'.css">');document.documentElement.dataset.tema=t||"";}</script>
 </head>
 <body>
 
 <header class="wrap">
+  <nav class="tswitch" id="tsw" aria-label="Dizajn" hidden></nav>
   <div class="lang" role="group" aria-label="Jezik / Language"><button data-l="sl" aria-pressed="true">SL</button><button data-l="en" aria-pressed="false">EN</button></div>
   <span class="deco" style="left:6%;top:22px;--r:-12deg">⭐</span>
   <span class="deco lo" style="right:12%;top:60px;animation-delay:1s;--r:10deg">☁️</span>
@@ -857,6 +865,7 @@ tick();
 {const op=h=>{const m={"#kako":"kakoD","#viri":"viri"}[h];if(m)$(m).open=true};
 addEventListener("click",e=>{const a=e.target.closest('a[href^="#"]');if(a)op(a.getAttribute("href"))},true);
 addEventListener("hashchange",()=>op(location.hash));op(location.hash);}
+{const T=document.documentElement.dataset.tema,n=$("tsw");if(T||/[?&]tema=/.test(location.search)){n.hidden=false;n.innerHTML='<span style="padding:0 6px">Dizajn:</span>'+[["a","A"],["b","B"],["0","staro"]].map(([k,l])=>`<a href="?tema=${k}"${(T||"0")==k||(!T&&k=="0")?' aria-current="true"':""}>${l}</a>`).join("")}}
 </script>
 </body>
 </html>
