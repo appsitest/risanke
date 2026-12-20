@@ -1,6 +1,7 @@
 {
  "updated": "2026-12-20",
  "changes": [
+  "Ocenjenih 11 risank iz TV sporeda: Zbiralec zvokov, Pokec, Mala kraljična, Minuta v muzeju, Pošastki ter okvirno (po opisu RTV) Slastne medvedje zgodbe, Kuhar Štef, Mini papirni dol, Kavboj Vili, Zmedi gre v Zakajzato in Tigrček Taček.",
   "Novo: »📺 Zdaj na TV« — kaj se trenutno predvaja na TV SLO (Živ žav) in kako mirno je.",
   "Jezik je zdaj ločen po ponudnikih: Heidi je na VOYO sinhronizirana v slovenščino; Mumini (Mumindol) so tudi na RTV Živ žav.",
   "Povezave na ponudnike zdaj vodijo neposredno do risanke (ali do iskanja te risanke na platformi).",
@@ -5348,6 +5349,464 @@
     "y": "A little snail longs to see the world and sets off on the tail of a great whale; based on Julia Donaldson's picture book. A special of about 26 minutes.",
     "w": "The scene where the whale is beached is tense for the youngest."
    }
+  },
+  {
+   "t": "Zbiralec zvokov",
+   "o": "The Sound Collector, ITV 2023",
+   "e": "👂",
+   "a": [
+    4,
+    7
+   ],
+   "p": [
+    "tvslo"
+   ],
+   "r": [
+    2,
+    2,
+    2,
+    1,
+    1,
+    1,
+    1
+   ],
+   "y": "Kratke 5-minutne zgodbe, ki združujejo resnične posnetke in lutkovno animacijo: Zbiralec s punčko prisluhne vsakdanjim zvokom (zvonovi, dež, ptice) in jih spremeni v domišljijske dogodivščine. Nežno pripovedovanje.",
+   "q": "The Sound Collector",
+   "yr": 2023,
+   "s": [
+    {
+     "n": "RTV SLO – TV spored, TV SLO 1 (20. 12. 2026)",
+     "u": "https://www.rtvslo.si/tv/spored/tvs1/2026-12-20"
+    },
+    {
+     "n": "ITV: napovednik serije The Sound Collector",
+     "u": "https://www.itv.com/presscentre/media-releases/eagle-vs-bat-and-itv-release-official-trailer-brand-new-animated-childrens-series"
+    }
+   ],
+   "en": {
+    "t": "The Sound Collector",
+    "o": "ITV, 2023; on TV SLO as Zbiralec zvokov",
+    "y": "Short 5-minute stories mixing live action and stop-motion: the Sound Collector and a girl listen to everyday sounds (bells, rain, birds) and turn them into imaginative adventures. Gentle narration."
+   },
+   "src": "v5",
+   "lang": "sinh"
+  },
+  {
+   "t": "Pokec",
+   "o": "Pocoyo",
+   "e": "🧒",
+   "a": [
+    1,
+    4
+   ],
+   "p": [
+    "tvslo",
+    "yt"
+   ],
+   "pl": {
+    "yt": "tuje"
+   },
+   "r": [
+    2,
+    2,
+    2,
+    1,
+    1,
+    2,
+    1
+   ],
+   "y": "Radoveden fantek Pokec s prijatelji (racman Pako, sloniča, psiček) na prazni beli podlagi odkriva preproste stvari. Pripovedovalec se otrokom prijazno obrača, tempo je počasen.",
+   "q": "Pocoyo",
+   "ytq": "Pocoyo official",
+   "s": [
+    {
+     "n": "RTV SLO – TV spored, TV SLO 1 (20. 12. 2026)",
+     "u": "https://www.rtvslo.si/tv/spored/tvs1/2026-12-20"
+    },
+    {
+     "n": "Apple TV: Pokec",
+     "u": "https://tv.apple.com/si/show/pokec/umc.cmc.649nf9eb4h6e10hc1dmlwyg1v?l=sl"
+    }
+   ],
+   "en": {
+    "t": "Pocoyo",
+    "o": "on TV SLO as Pokec",
+    "y": "Curious little Pocoyo and his friends (Pato the duck, Elly, Loula) discover simple things on a plain white background. A friendly narrator talks to the children; the pace is slow."
+   },
+   "src": "v5",
+   "lang": "sinh"
+  },
+  {
+   "t": "Mala kraljična",
+   "o": "Little Princess, po knjigah Tonyja Rossa",
+   "e": "👑",
+   "a": [
+    3,
+    6
+   ],
+   "p": [
+    "tvslo",
+    "yt"
+   ],
+   "pl": {
+    "yt": "tuje"
+   },
+   "r": [
+    2,
+    2,
+    3,
+    2,
+    2,
+    2,
+    1
+   ],
+   "y": "Mala kraljična hoče vse po svoje — od lončka do stopnice za poredne. Kratke, duhovite zgodbe iz vsakdanjega življenja malčka; topel humor in mirna pripoved.",
+   "w": "Kraljična je pogosto trmasta in neposlušna — dober povod za pogovor.",
+   "q": "Little Princess",
+   "ytq": "Little Princess official",
+   "s": [
+    {
+     "n": "RTV SLO – TV spored, TV SLO 1 (20. 12. 2026)",
+     "u": "https://www.rtvslo.si/tv/spored/tvs1/2026-12-20"
+    },
+    {
+     "n": "TV Tropes: Little Princess, epizoda I Want To Be Good",
+     "u": "https://tvtropes.org/pmwiki/pmwiki.php/Recap/LittlePrincessS2E12IWantToBeGood"
+    }
+   ],
+   "en": {
+    "t": "Little Princess",
+    "o": "based on Tony Ross's books; on TV SLO as Mala kraljična",
+    "y": "The Little Princess wants everything her way — from the potty to the naughty step. Short, witty stories from a toddler's everyday life; warm humour and calm narration.",
+    "w": "The Princess is often stubborn and disobedient — a good conversation starter."
+   },
+   "src": "v5",
+   "lang": "sinh"
+  },
+  {
+   "t": "Minuta v muzeju",
+   "o": "Une minute au musée",
+   "e": "🖼️",
+   "a": [
+    5,
+    10
+   ],
+   "p": [
+    "tvslo"
+   ],
+   "r": [
+    2,
+    2,
+    3,
+    2,
+    1,
+    2,
+    1
+   ],
+   "y": "Rafael, Mona in najmlajši Nabi v enominutnih risankah predstavijo slavne umetnine — od antičnih kipov do van Goghove Zvezdnate noči. Kratko, poučno in mirno.",
+   "q": "Une minute au musée",
+   "s": [
+    {
+     "n": "RTV SLO – TV spored, TV SLO 1 (21. 12. 2026)",
+     "u": "https://www.rtvslo.si/tv/spored/tvs1/2026-12-21"
+    },
+    {
+     "n": "Louvre: Une Minute au Musée",
+     "u": "https://www.louvre.fr/louvreplus/une-minute-au-musee"
+    }
+   ],
+   "en": {
+    "t": "1 Minute in a Museum",
+    "o": "Une minute au musée; on TV SLO as Minuta v muzeju",
+    "y": "Raphaël, Mona and little Nabi present famous artworks in one-minute episodes — from ancient statues to van Gogh's Starry Night. Short, educational and calm."
+   },
+   "src": "v5",
+   "lang": "sinh"
+  },
+  {
+   "t": "Pošastki",
+   "o": "Momonsters, Studio 100",
+   "e": "👾",
+   "a": [
+    3,
+    6
+   ],
+   "p": [
+    "tvslo"
+   ],
+   "r": [
+    3,
+    3,
+    3,
+    3,
+    2,
+    3,
+    2
+   ],
+   "y": "Pet pošastkov (Haha, Hehe, Hihi, Hoho in Huhu) se uči, kako postati najboljši prijatelji otrok: v vsaki epizodi jim otrok iz druge države pokaže svojo najljubšo stvar, nato jo poskusijo še sami.",
+   "w": "Barvita in živahna, z veliko smeha in hrupa — bolj za dopoldne.",
+   "q": "Momonsters",
+   "yr": 2020,
+   "s": [
+    {
+     "n": "RTV SLO – TV spored, TV SLO 1 (20. 12. 2026)",
+     "u": "https://www.rtvslo.si/tv/spored/tvs1/2026-12-20"
+    },
+    {
+     "n": "Studio 100: Momonsters",
+     "u": "https://www.studio100film.com/en/catalog/momonsters/"
+    }
+   ],
+   "en": {
+    "t": "Momonsters",
+    "o": "Studio 100; on TV SLO as Pošastki",
+    "y": "Five little monsters (Haha, Hehe, Hihi, Hoho and Huhu) learn how to be children's best friends: in each episode a child from another country shows them a favourite activity, then they try it themselves.",
+    "w": "Colourful and lively, with lots of laughter and noise — better for the morning."
+   },
+   "src": "v5",
+   "lang": "sinh"
+  },
+  {
+   "t": "Slastne medvedje zgodbe",
+   "o": "risanka na TV SLO (Živ žav)",
+   "e": "🐻",
+   "a": [
+    3,
+    7
+   ],
+   "p": [
+    "tvslo"
+   ],
+   "al": [
+    "Slastni medvedji recepti"
+   ],
+   "r": [
+    2,
+    2,
+    2,
+    2,
+    1,
+    3,
+    2
+   ],
+   "sl": 1,
+   "y": "Dva medveda, ki imata rada dobro hrano, doživljata kratke prigode (npr. božič sredi poletja s kresničkami). Kratki vložki Slastni medvedji recepti prikazujejo njune recepte.",
+   "w": "Ocena je okvirna, narejena po opisu v sporedu RTV — preverite jo ob prvem ogledu.",
+   "q": "Slastne medvedje zgodbe",
+   "s": [
+    {
+     "n": "RTV SLO – TV spored, TV SLO 1 (20. 12. 2026)",
+     "u": "https://www.rtvslo.si/tv/spored/tvs1/2026-12-20"
+    }
+   ],
+   "en": {
+    "t": "Slastne medvedje zgodbe",
+    "o": "cartoon on TV SLO (Živ žav)",
+    "y": "Two food-loving bears have short adventures (e.g. Christmas in midsummer, with fireflies). The short spin-off segments show their recipes.",
+    "w": "The rating is approximate, based on RTV's schedule description — check it the first time you watch."
+   },
+   "src": "v5",
+   "lang": "sinh"
+  },
+  {
+   "t": "Kuhar Štef",
+   "o": "risanka na TV SLO (Živ žav)",
+   "e": "👨‍🍳",
+   "a": [
+    3,
+    7
+   ],
+   "p": [
+    "tvslo"
+   ],
+   "r": [
+    3,
+    2,
+    3,
+    2,
+    2,
+    3,
+    2
+   ],
+   "sl": 1,
+   "y": "Kuhar Štef vodi restavracijo v mestecu Njamidol, kjer s prebivalci rešuje vsakdanje zaplete okrog hrane in praznovanj.",
+   "w": "Ocena je okvirna, narejena po opisu v sporedu RTV — preverite jo ob prvem ogledu.",
+   "q": "Kuhar Štef",
+   "s": [
+    {
+     "n": "RTV SLO – TV spored, TV SLO 1 (20. 12. 2026)",
+     "u": "https://www.rtvslo.si/tv/spored/tvs1/2026-12-20"
+    }
+   ],
+   "en": {
+    "t": "Kuhar Štef",
+    "o": "cartoon on TV SLO (Živ žav)",
+    "y": "Chef Štef runs a restaurant in the little town of Njamidol, solving everyday problems about food and celebrations with the townsfolk.",
+    "w": "The rating is approximate, based on RTV's schedule description — check it the first time you watch."
+   },
+   "src": "v5",
+   "lang": "sinh"
+  },
+  {
+   "t": "Mini papirni dol",
+   "o": "risanka na TV SLO (Živ žav)",
+   "e": "📄",
+   "a": [
+    2,
+    6
+   ],
+   "p": [
+    "tvslo"
+   ],
+   "r": [
+    2,
+    2,
+    2,
+    2,
+    1,
+    3,
+    2
+   ],
+   "sl": 1,
+   "y": "Prijatelja Vit in Čok s prijatelji živita v svetu iz papirja; kratke zgodbe o igri in iskanju izgubljenih stvari.",
+   "w": "Ocena je okvirna, narejena po opisu v sporedu RTV — preverite jo ob prvem ogledu.",
+   "q": "Mini papirni dol",
+   "s": [
+    {
+     "n": "RTV SLO – TV spored, TV SLO 1 (20. 12. 2026)",
+     "u": "https://www.rtvslo.si/tv/spored/tvs1/2026-12-20"
+    }
+   ],
+   "en": {
+    "t": "Mini papirni dol",
+    "o": "cartoon on TV SLO (Živ žav)",
+    "y": "Friends Vit and Čok live in a world made of paper; short stories about play and finding lost things.",
+    "w": "The rating is approximate, based on RTV's schedule description — check it the first time you watch."
+   },
+   "src": "v5",
+   "lang": "sinh"
+  },
+  {
+   "t": "Kavboj Vili",
+   "o": "risanka na TV SLO (Živ žav)",
+   "e": "🤠",
+   "a": [
+    3,
+    7
+   ],
+   "p": [
+    "tvslo"
+   ],
+   "r": [
+    3,
+    3,
+    3,
+    2,
+    2,
+    3,
+    2
+   ],
+   "sl": 1,
+   "y": "Mali kavboj Vili s prijatelji Suzi in Žankom ter zajčki živi na ranču in pomaga vsakomur, ki zaide v težave.",
+   "w": "Ocena je okvirna, narejena po opisu v sporedu RTV — preverite jo ob prvem ogledu.",
+   "q": "Kavboj Vili",
+   "s": [
+    {
+     "n": "RTV SLO – TV spored, TV SLO 1 (20. 12. 2026)",
+     "u": "https://www.rtvslo.si/tv/spored/tvs1/2026-12-20"
+    }
+   ],
+   "en": {
+    "t": "Kavboj Vili",
+    "o": "cartoon on TV SLO (Živ žav)",
+    "y": "Little cowboy Vili lives on a ranch with his friends Suzi, Žanko and the bunnies and helps anyone in trouble.",
+    "w": "The rating is approximate, based on RTV's schedule description — check it the first time you watch."
+   },
+   "src": "v5",
+   "lang": "sinh"
+  },
+  {
+   "t": "Zmedi gre v Zakajzato",
+   "o": "risanka na TV SLO (Živ žav)",
+   "e": "🌀",
+   "a": [
+    3,
+    7
+   ],
+   "p": [
+    "tvslo"
+   ],
+   "r": [
+    3,
+    3,
+    3,
+    3,
+    2,
+    3,
+    2
+   ],
+   "sl": 1,
+   "y": "Zmedi raziskuje svet Zakajzate, kjer živijo ljudje in pošasti, in se uči, zakaj so stvari takšne, kot so.",
+   "w": "Ocena je okvirna, narejena po opisu v sporedu RTV — preverite jo ob prvem ogledu.",
+   "q": "Zmedi gre v Zakajzato",
+   "s": [
+    {
+     "n": "RTV SLO – TV spored, TV SLO 1 (21. 12. 2026)",
+     "u": "https://www.rtvslo.si/tv/spored/tvs1/2026-12-21"
+    }
+   ],
+   "en": {
+    "t": "Zmedi gre v Zakajzato",
+    "o": "cartoon on TV SLO (Živ žav)",
+    "y": "Zmedi explores the world of Zakajzato, home to people and monsters, and learns why things are the way they are.",
+    "w": "The rating is approximate, based on RTV's schedule description — check it the first time you watch."
+   },
+   "src": "v5",
+   "lang": "sinh"
+  },
+  {
+   "t": "Tigrček Taček",
+   "o": "risani film na TV SLO (Živ žav)",
+   "e": "🐯",
+   "a": [
+    4,
+    8
+   ],
+   "p": [
+    "tvslo",
+    "rtv"
+   ],
+   "r": [
+    3,
+    3,
+    3,
+    3,
+    2,
+    3,
+    3
+   ],
+   "sl": 1,
+   "y": "Pojoči maček Tigrček Taček in ulični glasbenik Franc v Londonu skupaj nastopata, dokler se nekega dne ne izgubita in se morata spet najti.",
+   "w": "Ocena je okvirna, narejena po opisu v sporedu RTV — preverite jo ob prvem ogledu. Zgodba o ločitvi je lahko za najmlajše žalostna.",
+   "q": "Tigrček Taček",
+   "s": [
+    {
+     "n": "RTV SLO – TV spored, TV SLO 1 (20. 12. 2026)",
+     "u": "https://www.rtvslo.si/tv/spored/tvs1/2026-12-20"
+    },
+    {
+     "n": "Posebne epizode risank: Tigrček Taček (RTV Živ žav)",
+     "u": "https://ziv-zav.rtvslo.si/predvajaj/posebne-epizode-risank/175096722"
+    }
+   ],
+   "en": {
+    "t": "Tigrček Taček",
+    "o": "animated film on TV SLO (Živ žav)",
+    "y": "Singing cat Tigrček Taček and street musician Franc perform together in London until one day they are separated and must find each other again.",
+    "w": "The rating is approximate, based on RTV's schedule description — check it the first time you watch. The separation story may be sad for the youngest."
+   },
+   "src": "v5",
+   "lang": "sinh"
   }
  ],
  "review": [
@@ -5462,16 +5921,6 @@
    }
   },
   {
-   "t": "Tigrček Taček",
-   "o": "",
-   "kje": "posebna epizoda",
-   "zakaj": "vir: RTV Živ žav – Posebne epizode",
-   "en": {
-    "kje": "special episode",
-    "zakaj": "source: RTV Živ žav – Special episodes"
-   }
-  },
-  {
    "t": "Palčič",
    "o": "",
    "kje": "posebna epizoda",
@@ -5510,6 +5959,7 @@
   "Tuji TV kanali": "Foreign TV channels"
  },
  "changesEn": [
+  "Rated 11 cartoons from the TV schedule: The Sound Collector, Pocoyo, Little Princess, 1 Minute in a Museum, Momonsters, plus approximate ratings (from RTV descriptions) for six more.",
   "New: “📺 On TV now” — what's on TV SLO (Živ žav) right now and how calm it is.",
   "Language is now shown per provider: Heidi is dubbed into Slovenian on VOYO; Moomins (Mumindol) are also on RTV Živ žav.",
   "Provider links now lead straight to the cartoon (or to a search for it on that platform).",

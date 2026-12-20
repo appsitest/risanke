@@ -656,7 +656,7 @@ setView(VW);
 renderStatic();draw();
 // live TV schedule (spored.json is refreshed by a GitHub Action from the public RTV schedule)
 {const nz=s=>s.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"").replace(/[^a-z0-9]+/g,"");
- const MT={};for(const d of D){MT[nz(d.t)]=d;for(const v of Object.values(d.pq||{}))MT[nz(v)]=d}
+ const MT={};for(const d of D){MT[nz(d.t)]=d;for(const v of [...Object.values(d.pq||{}),...(d.al||[])])MT[nz(v)]=d}
  let SP=null;const tz={timeZone:"Europe/Ljubljana"},hm=x=>new Date(x).toLocaleTimeString("sl-SI",{...tz,hour:"2-digit",minute:"2-digit"}),day=x=>new Date(x).toLocaleDateString("sv-SE",tz);
  const row=(x,today)=>{const d=MT[nz(x.name)],tm=`<time>${day(x.start)!=today?t("airTom")+" ":""}${hm(x.start)}</time>`,txt=`${tm}<span class="nm">${esc(d?L(d,"t"):x.name)}</span>${x.ep?`<span class="ep">${esc(x.ep)}</span>`:""}<span class="ch">${esc(x.ch)}</span>`;
   return d?`<button class="it" data-s="${d.slug}" title="${esc(x.desc||"")}">${txt}<span class="st" aria-label="${t("calmA")(d.m)}">${"★".repeat(d.m)}</span>${bed(d)}</button>`:`<div class="it" title="${esc(x.desc||"")}">${txt}<span class="nr">${t("airNR")}</span></div>`};
