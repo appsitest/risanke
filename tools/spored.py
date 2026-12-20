@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Prebere javni TV spored RTV SLO (TV SLO 1 in 2) za danes in jutri ter v spored.json zapiše risanke.
 Teče v GitHub Actions (.github/workflows/spored.yml)."""
-import json, re, sys, urllib.request
+import html, json, re, sys, urllib.request
 from datetime import datetime, timedelta
 from zoneinfo import ZoneInfo
 
@@ -15,7 +15,9 @@ def fetch(ch, day):
     return urllib.request.urlopen(req, timeout=30).read().decode("utf-8", "replace")
 
 def unesc(s):
-    return re.sub(r"\\(.)", r"\1", s).strip()
+    s = html.unescape(re.sub(r"\\(.)", r"\1", s))
+    s = re.sub(r"\s*<br\s*/?>\s*", ": ", s, flags=re.I)
+    return re.sub(r"<[^>]+>", "", s).strip()
 
 def parse(html, ch):
     seen, rows = set(), []
