@@ -145,6 +145,7 @@ main{padding:18px 0 34px}
 .air .nm{font-weight:800}.air .ep,.air .ch{color:var(--mute);font-size:13px}
 .air .st{color:var(--sun);letter-spacing:1px}.air .nr{font-size:12px;color:var(--mute)}
 .air details summary{cursor:pointer;font-size:13px;font-weight:800;color:var(--grape);margin-top:4px}
+.air .past{opacity:.55}
 .air .src{font-size:11px;color:var(--mute);margin:4px 0 0}
 .banner{background:var(--hot);color:#fff;border-radius:18px;padding:12px 16px;margin-bottom:14px;font-weight:800}
 .lhead{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:4px 16px;margin:0 0 14px}
@@ -341,9 +342,9 @@ footer .wrap{border-top:2px dashed currentColor;padding-top:16px}
 </section>
 
 <main class="wrap">
+  <div id="air"></div>
   <div class="pick" id="pick" hidden><h2 data-i="pickH"></h2><div class="pk"><button data-m="r"><b data-i="byR"></b><span data-i="pickR"></span></button><button data-m="p"><b data-i="byP"></b><span data-i="pickP"></span></button><button data-m="t" class="pt"><b data-i="tonight"></b><span data-i="pickT"></span></button></div></div>
   <div id="banner"></div>
-  <div id="air"></div>
   <div class="lhead"><div><p class="cnt" id="cnt">…</p><p class="upd" id="upd"></p></div><div class="view" role="group"><button data-v="grid" aria-pressed="true"><span aria-hidden="true">▦</span> <span data-i="vGrid"></span></button><button data-v="list" aria-pressed="false"><span aria-hidden="true">☰</span> <span data-i="vList"></span></button></div></div>
   <div class="grid" id="list"></div>
   <details class="rev" id="rev" hidden><summary data-i="revH"></summary><p style="margin:6px 0 0;font-size:14px;color:var(--mute)" data-i="revP"></p><ul id="revl"></ul></details>
@@ -422,7 +423,7 @@ sl:{title:"Kaj naj gleda otrok?",doc:"Kaj naj gleda otrok",
  na:"ni podatka",scoreA:s=>`Ocena ${s} od 5`,crit:"Merila ocene",calmX:n=>n?`Povprečje ${n} risank s te strani.`:"Na tej strani ni risank tega ponudnika.",
  onProv:n=>`Risanke pri tem ponudniku (${n})`,showOnly:n=>`Pokaži samo risanke pri ponudniku ${n}`,srcs:"📚 Viri:",noSrc:"uradnih podatkov o ponudniku nismo našli.",
  loadErr:"Podatkov ni bilo mogoče naložiti — osvežite stran.",
- airNow:"Zdaj na TV",airNext:"Naslednja risanka na TV",airLive:"V ŽIVO",airMore:n=>`Danes in jutri še na sporedu (${n})`,airNR:"❔ še ni ocenjena",airTom:"jutri",airSrc:"Spored: RTV Slovenija, osvežuje se samodejno."},
+ airNow:"Zdaj na TV",airNext:"Naslednja risanka na TV",airLive:"V ŽIVO",airDone:"Danes ni več risank na TV — naslednja",airToday:"Današnji spored risank",airTomL:"Jutri",airPast:"✓ že predvajano",airNone:"Naslednja risanka še ni v sporedu.",airNR:"❔ še ni ocenjena",airTom:"jutri",airSrc:"Spored: RTV Slovenija, osvežuje se samodejno."},
 en:{title:"What should my child watch?",doc:"What should my child watch",
  sub:"Calm cartoons for children: calmness rating, bedtime suitability and where to watch them in Slovenia.",noteS:"ℹ️ How are cartoons rated?",
  search:"Search, e.g. Pokémon",searchL:"Search for a cartoon",
@@ -469,7 +470,7 @@ en:{title:"What should my child watch?",doc:"What should my child watch",
  na:"no data",scoreA:s=>`Rating ${s} out of 5`,crit:"Rating criteria",calmX:n=>n?`Average of ${n} cartoons on this page.`:"No cartoons from this provider on this page.",
  onProv:n=>`Cartoons on this provider (${n})`,showOnly:n=>`Show only cartoons on ${n}`,srcs:"📚 Sources:",noSrc:"we found no official information about this provider.",
  loadErr:"Couldn't load the data — please refresh the page.",
- airNow:"On TV now",airNext:"Next cartoon on TV",airLive:"LIVE",airMore:n=>`Still on today and tomorrow (${n})`,airNR:"❔ not rated yet",airTom:"tomorrow",airSrc:"Schedule: RTV Slovenija, updated automatically."}};
+ airNow:"On TV now",airNext:"Next cartoon on TV",airLive:"LIVE",airDone:"No more cartoons on TV today — next one",airToday:"Today\u2019s cartoon schedule",airTomL:"Tomorrow",airPast:"✓ already aired",airNone:"The next cartoon isn\u2019t in the schedule yet.",airNR:"❔ not rated yet",airTom:"tomorrow",airSrc:"Schedule: RTV Slovenija, updated automatically."}};
 
 let LG=(()=>{const u=new URLSearchParams(location.search).get("lang");if(u=="en"||u=="sl")return u;try{return localStorage.getItem("risanke-lang")||"sl"}catch(e){return "sl"}})();
 const t=k=>I18N[LG][k];
@@ -658,16 +659,21 @@ renderStatic();draw();
 {const nz=s=>s.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"").replace(/[^a-z0-9]+/g,"");
  const MT={};for(const d of D){MT[nz(d.t)]=d;for(const v of [...Object.values(d.pq||{}),...(d.al||[])])MT[nz(v)]=d}
  let SP=null;const tz={timeZone:"Europe/Ljubljana"},hm=x=>new Date(x).toLocaleTimeString("sl-SI",{...tz,hour:"2-digit",minute:"2-digit"}),day=x=>new Date(x).toLocaleDateString("sv-SE",tz);
- const row=(x,today)=>{const d=MT[nz(x.name)],tm=`<time>${day(x.start)!=today?t("airTom")+" ":""}${hm(x.start)}</time>`,txt=`${tm}<span class="nm">${esc(d?L(d,"t"):x.name)}</span>${x.ep?`<span class="ep">${esc(x.ep)}</span>`:""}<span class="ch">${esc(x.ch)}</span>`;
-  return d?`<button class="it" data-s="${d.slug}" title="${esc(x.desc||"")}">${txt}<span class="st" aria-label="${t("calmA")(d.m)}">${"★".repeat(d.m)}</span>${bed(d)}</button>`:`<div class="it" title="${esc(x.desc||"")}">${txt}<span class="nr">${t("airNR")}</span></div>`};
- window.air=()=>{const el=$("air");if(!SP||!SP.items){el.innerHTML="";return}
-  const now=Date.now(),today=day(now),it=SP.items.filter(x=>Date.parse(x.end)>now);
-  if(!it.length){el.innerHTML="";return}
-  const cur=it.filter(x=>Date.parse(x.start)<=now),rest=it.filter(x=>Date.parse(x.start)>now),head=cur.length?cur:rest.slice(0,1),more=(cur.length?rest:rest.slice(1)).slice(0,30);
-  el.innerHTML=`<div class="air"><h3>📺 ${cur.length?t("airNow")+` <span class="live">${t("airLive")}</span>`:t("airNext")}</h3>${head.map(x=>row(x,today)).join("")}${more.length?`<details><summary>${t("airMore")(more.length)}</summary>${more.map(x=>row(x,today)).join("")}</details>`:""}<p class="src">${t("airSrc")}</p></div>`};
+ const row=(x,today,ps)=>{const d=MT[nz(x.name)],tm=`<time>${day(x.start)!=today?t("airTom")+" ":""}${hm(x.start)}</time>${ps?`<span class="nr">${t("airPast")}</span>`:""}`,txt=`${tm}<span class="nm">${esc(d?L(d,"t"):x.name)}</span>${x.ep?`<span class="ep">${esc(x.ep)}</span>`:""}<span class="ch">${esc(x.ch)}</span>`;
+  return d?`<button class="it${ps?" past":""}" data-s="${d.slug}" title="${esc(x.desc||"")}">${txt}<span class="st" aria-label="${t("calmA")(d.m)}">${"★".repeat(d.m)}</span>${bed(d)}</button>`:`<div class="it${ps?" past":""}" title="${esc(x.desc||"")}">${txt}<span class="nr">${t("airNR")}</span></div>`};
+ window.air=()=>{const el=$("air");if(!SP||!SP.items||!SP.items.length){el.innerHTML="";return}
+  const now=Date.now(),today=day(now),A=SP.items.filter(x=>day(x.start)>=today);
+  const cur=A.filter(x=>Date.parse(x.start)<=now&&Date.parse(x.end)>now),next=A.find(x=>Date.parse(x.start)>now);
+  const tod=A.filter(x=>day(x.start)==today),tom=A.filter(x=>day(x.start)>today);
+  const past=x=>Date.parse(x.end)<=now;
+  const h=cur.length?`${t("airNow")} <span class="live">${t("airLive")}</span>`:tod.length&&!tod.some(x=>!past(x))?t("airDone"):t("airNext");
+  const head=cur.length?cur:next?[next]:[];
+  const list=(xs,lbl)=>xs.length?`<details${lbl==t("airToday")?" open":""}><summary>${lbl} (${xs.length})</summary>${xs.map(x=>row(x,today,past(x))).join("")}</details>`:"";
+  el.innerHTML=`<div class="air"><h3>📺 ${h}</h3>${head.map(x=>row(x,today,false)).join("")||`<p class="nr">${t("airNone")}</p>`}${list(tod,t("airToday"))}${list(tom,t("airTomL"))}<p class="src">${t("airSrc")}</p></div>`};
  $("air").addEventListener("click",e=>{const b=e.target.closest("button.it");if(!b)return;const d=D.find(x=>x.slug==b.dataset.s);if(!d)return;
   $("q").value=L(d,"t");draw();setTimeout(()=>{const c=document.getElementById("r-"+d.slug);c?.classList.add("hl","open");c?.scrollIntoView({block:"center",behavior:"smooth"})},60)});
- fetch("spored.json",{cache:"no-store"}).then(r=>r.ok?r.json():null).then(j=>{SP=j;air()}).catch(()=>{});
+ const gj=u=>fetch(u,{cache:"no-store"}).then(r=>r.ok?r.json():Promise.reject());
+ gj("spored.json").catch(()=>gj("https://appsitest.github.io/risanke/spored.json")).then(j=>{SP=j;air()}).catch(()=>{});
  setInterval(()=>air(),60000);}
 if(location.hash.startsWith("#r-")){const d=D.find(x=>"#r-"+x.slug==decodeURIComponent(location.hash));if(d){$("q").value=L(d,"t");draw();setTimeout(()=>{const el=document.getElementById("r-"+d.slug);el?.classList.add("hl","open");el?.scrollIntoView({block:"center"})},80)}}
 if(location.hash.startsWith("#prog-"))setTimeout(()=>document.querySelector(location.hash)?.scrollIntoView(),50);
