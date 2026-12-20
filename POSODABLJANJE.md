@@ -44,3 +44,8 @@ Vrstni red: zvočni učinki, glasba, količina govora, vizualna nasičenost, kon
 - Pred objavo preveri, da je `data.json` veljaven JSON in da vsaka risanka v `p` uporablja ključe, ki obstajajo v `platforms`.
 - Pred objavo zaženi `python3 tools/share_pages.py`, ki obnovi strani za deljenje v mapi `r/`. Če tega ne narediš, jih po objavi obnovi delovni tok »Strani za deljenje«.
 - Objavi z `git commit` in `git push origin main`. GitHub Pages se objavi sam.
+
+## Neposredne povezave na ponudnike
+- Gumb ponudnika pri risanki vodi (po vrsti): `pu[k]` → vir v `s` na strani risanke (Živ žav `/predvajaj/` ali `/oddaja/`, VOYO `/serija/`) → iskanje te risanke na platformi (Netflix, Disney+, YouTube) ali Google `site:` iskanje.
+- Ko najdeš preverjeno stran risanke na platformi, jo dodaj kot `"pu": {"<ključ ponudnika>": "<URL>"}`. Če ima risanka pri ponudniku drug naslov (npr. Bluey = Brina na RTV), dodaj `"pq": {"rtv": "Brina"}`.
+- URL-jev ne ugibaj: dodaj samo tiste, ki jih najdeš v iskanju ali na strani ponudnika.

@@ -496,7 +496,14 @@ const PG=GR.flatMap(g=>Object.keys(P).filter(k=>P[k].g==g).sort((a,b)=>(P[b].sco
 // state (always starts empty)
 const on=new Set(),eras=new Set(),beds=new Set();let mode="",bx=false;
 const yt=s=>"https://www.youtube.com/results?search_query="+encodeURIComponent(s);
-const link=(d,k)=>k=="yt"?(d.u||yt(d.ytq||d.t)):P[k].u;
+const enc=encodeURIComponent,gs=(k,q)=>"https://www.google.com/search?q="+enc(`site:${new URL(P[k].u).hostname.replace(/^www\./,"")} "${q}"`);
+const SRCH={netflix:q=>"https://www.netflix.com/search?q="+enc(q),disney:q=>"https://www.disneyplus.com/search?q="+enc(q)};
+const DIRECT={rtv:/^https:\/\/ziv-zav\.rtvslo\.si\/(predvajaj|oddaja)\//,voyo:/^https:\/\/voyo\.si\/(serija|film|serije|filmi)\//};
+// direct link to the cartoon on the platform: explicit d.pu[k], a matching source page, else the platform's search for that title
+const link=(d,k)=>{if(d.pu&&d.pu[k])return d.pu[k];if(k=="yt")return d.u||yt(d.ytq||d.t);if(k=="radio")return P[k].u;
+ const m=DIRECT[k]&&(d.s||[]).find(x=>DIRECT[k].test(x.u));if(m)return m.u;
+ const intl=P[k].g=="Pretočne platforme"||P[k].g=="Tuji TV kanali";const q=(d.pq&&d.pq[k])||(intl?bare(d):d.t);
+ return SRCH[k]?SRCH[k](q):gs(k,q)};
 const bare=d=>d.q.replace(/\s*\(.*?\)\s*/g," ").trim();
 const PRI=[6,5,4,0,1,3,2];
 
@@ -555,7 +562,7 @@ function card(d,i){
  ${bedWhy(d)}
  <p>${esc(L(d,"y"))}</p>
  ${w?`<p class="warn">⚠️ ${esc(w)}</p>`:""}
- <div class="where"><span class="wh">${t("where")}</span><div class="pps">${d.p.map(k=>`<a class="pp" style="--pc:${P[k].c}" href="${esc(link(d,k))}"><span>${esc(pn(k))}</span><span class="pr ${P[k].free?"f":"p"}">${esc(ppr(k))}</span></a>`).join("")}</div></div>
+ <div class="where"><span class="wh">${t("where")}</span><div class="pps">${d.p.map(k=>`<a class="pp" style="--pc:${P[k].c}" href="${esc(link(d,k))}" target="_blank" rel="noopener"><span>${esc(pn(k))}</span><span class="pr ${P[k].free?"f":"p"}">${esc(ppr(k))}</span></a>`).join("")}</div></div>
  <details class="more"><summary>${t("more")}</summary><h4>${t("dimH")}</h4>${t("DIM").map(([n],i)=>{const v=d.r[i];return `<div class="dim" title="${esc(t("DIM")[i][1])}"><span>${n}</span><span class="seg">${[1,2,3,4,5].map(k=>`<i class="${v&&k<=v?"l"+v:""}"></i>`).join("")}</span><b class="num">${v||"–"}</b></div>`}).join("")}${d.audio?`<p style="font-size:13px;color:var(--mute)">${t("audioOnly")}</p>`:""}<h4>${t("srcH2")}</h4>${srcs(d)}</details>
  </div>
  </article>`;

@@ -1,6 +1,7 @@
 {
  "updated": "2026-12-20",
  "changes": [
+  "Povezave na ponudnike zdaj vodijo neposredno do risanke (ali do iskanja te risanke na platformi).",
   "Dodane risanke z Živ žava: Cmokci, Samo in Julija, Reaktivčki, Polž na potepu na kitovem repu; Bluey je na RTV kot Brina.",
   "Neocenjene risanke in ponudniki brez risank so skriti; dodana Medved Bojan in Medvedek Uhec; gumb Deli in hitri filter Za nocoj; Oktonavti na VOYO, Ovčka Shaun na Netflixu.",
   "Angleščina, čistejši videz, popravljena slovnica, filtri se ob odprtju ponastavijo, gumb za skok na vrh.",
@@ -1501,7 +1502,10 @@
      "n": "RTV SLO: Svetovna uspešnica Bluey tudi na TV Slovenija",
      "u": "https://www.rtvslo.si/rtv/za-medije/sporocila-za-javnost/svetovna-uspesnica-bluey-od-10-marca-tudi-na-televiziji-slovenija/700068"
     }
-   ]
+   ],
+   "pq": {
+    "rtv": "Brina"
+   }
   },
   {
    "t": "Maša in medved",
@@ -5494,6 +5498,7 @@
   "Tuji TV kanali": "Foreign TV channels"
  },
  "changesEn": [
+  "Provider links now lead straight to the cartoon (or to a search for it on that platform).",
   "Added Živ žav cartoons: Cmokci, Sam & Julia, Go Jetters, The Snail and the Whale; Bluey airs on RTV as Brina.",
   "Unrated cartoons and providers without cartoons are hidden; added Bojan the Bear and Little Uszatek Bear; Share button and For tonight filter; Octonauts on VOYO, Shaun the Sheep on Netflix.",
   "English version, cleaner layout, grammar fixes, filters reset on load, back-to-top button."
