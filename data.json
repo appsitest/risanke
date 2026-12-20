@@ -584,7 +584,7 @@
    "c": "#111",
    "free": 0,
    "pr": "v TV paketu",
-   "u": "https://www.cartoonnetwork.si/",
+   "u": "https://tv-spored.siol.net/kanal/cartoon",
    "rate": {
     "o": "Tuja otroška kanala v paketih operaterjev; Cartoonito za mlajše, Cartoon Network za šolarje.",
     "k": {
@@ -601,13 +601,239 @@
      "auto": "Spored teče brez premora.",
      "price": "Del TV paketa."
     },
-    "s": []
+    "s": [
+     {
+      "n": "TV spored Siol.net",
+      "u": "https://tv-spored.siol.net/kanal/cartoon"
+     }
+    ]
    },
    "g": "Tuji TV kanali",
    "en": {
     "n": "Cartoon Network / Cartoonito",
     "pr": "in TV package",
     "o": "Foreign children's channels in operators' packages; Cartoonito for younger children, Cartoon Network for schoolchildren.",
+    "x": {
+     "slo": "Not verified.",
+     "ads": "No data.",
+     "kid": "Linear TV channel.",
+     "auto": "Runs without a break.",
+     "price": "Part of a TV package."
+    }
+   },
+   "tv": 1
+  },
+  "minimax": {
+   "n": "Minimax",
+   "c": "#e2007a",
+   "free": 0,
+   "pr": "v TV paketu",
+   "u": "https://tv-spored.siol.net/kanal/minimax",
+   "tv": 1,
+   "rate": {
+    "o": "Otroški kanal v paketih operaterjev; risanke za predšolske otroke in šolarje.",
+    "k": {
+     "slo": null,
+     "ads": null,
+     "kid": 1,
+     "auto": 1,
+     "price": 3
+    },
+    "x": {
+     "slo": "Ni preverjeno.",
+     "ads": "Ni podatka.",
+     "kid": "Linearni TV kanal.",
+     "auto": "Spored teče brez premora.",
+     "price": "Del TV paketa."
+    },
+    "s": [
+     {
+      "n": "TV spored Siol.net",
+      "u": "https://tv-spored.siol.net/kanal/minimax"
+     }
+    ]
+   },
+   "g": "Tuji TV kanali",
+   "en": {
+    "n": "Minimax",
+    "pr": "in TV package",
+    "o": "Children's channel in operators' packages; cartoons for preschoolers and schoolchildren.",
+    "x": {
+     "slo": "Not verified.",
+     "ads": "No data.",
+     "kid": "Linear TV channel.",
+     "auto": "Runs without a break.",
+     "price": "Part of a TV package."
+    }
+   }
+  },
+  "jimjam": {
+   "n": "JimJam",
+   "c": "#f5a623",
+   "free": 0,
+   "pr": "v TV paketu",
+   "u": "https://tv-spored.siol.net/kanal/jimjam",
+   "tv": 1,
+   "rate": {
+    "o": "Kanal za predšolske otroke (AMC Networks); mirnejše risanke.",
+    "k": {
+     "slo": null,
+     "ads": null,
+     "kid": 1,
+     "auto": 1,
+     "price": 3
+    },
+    "x": {
+     "slo": "Ni preverjeno.",
+     "ads": "Ni podatka.",
+     "kid": "Linearni TV kanal.",
+     "auto": "Spored teče brez premora.",
+     "price": "Del TV paketa."
+    },
+    "s": [
+     {
+      "n": "TV spored Siol.net",
+      "u": "https://tv-spored.siol.net/kanal/jimjam"
+     }
+    ]
+   },
+   "g": "Tuji TV kanali",
+   "en": {
+    "n": "JimJam",
+    "pr": "in TV package",
+    "o": "Preschool channel (AMC Networks); calmer cartoons.",
+    "x": {
+     "slo": "Not verified.",
+     "ads": "No data.",
+     "kid": "Linear TV channel.",
+     "auto": "Runs without a break.",
+     "price": "Part of a TV package."
+    }
+   }
+  },
+  "babytv": {
+   "n": "BabyTV",
+   "c": "#7ec8e3",
+   "free": 0,
+   "pr": "v TV paketu",
+   "u": "https://tv-spored.siol.net/kanal/babytv",
+   "tv": 1,
+   "rate": {
+    "o": "Kanal za dojenčke in malčke (0–3 leta) s kratkimi vložki.",
+    "k": {
+     "slo": null,
+     "ads": null,
+     "kid": 1,
+     "auto": 1,
+     "price": 3
+    },
+    "x": {
+     "slo": "Ni preverjeno.",
+     "ads": "Ni podatka.",
+     "kid": "Linearni TV kanal.",
+     "auto": "Spored teče brez premora.",
+     "price": "Del TV paketa."
+    },
+    "s": [
+     {
+      "n": "TV spored Siol.net",
+      "u": "https://tv-spored.siol.net/kanal/babytv"
+     }
+    ]
+   },
+   "g": "Tuji TV kanali",
+   "en": {
+    "n": "BabyTV",
+    "pr": "in TV package",
+    "o": "Channel for babies and toddlers (0–3) with short segments.",
+    "x": {
+     "slo": "Not verified.",
+     "ads": "No data.",
+     "kid": "Linear TV channel.",
+     "auto": "Runs without a break.",
+     "price": "Part of a TV package."
+    }
+   }
+  },
+  "disneych": {
+   "n": "Disney Channel",
+   "c": "#1b3a8a",
+   "free": 0,
+   "pr": "v TV paketu",
+   "u": "https://tv-spored.siol.net/kanal/disney",
+   "tv": 1,
+   "rate": {
+    "o": "Disneyjev kanal; risanke in igrane serije za šolarje.",
+    "k": {
+     "slo": null,
+     "ads": null,
+     "kid": 1,
+     "auto": 1,
+     "price": 3
+    },
+    "x": {
+     "slo": "Ni preverjeno.",
+     "ads": "Ni podatka.",
+     "kid": "Linearni TV kanal.",
+     "auto": "Spored teče brez premora.",
+     "price": "Del TV paketa."
+    },
+    "s": [
+     {
+      "n": "TV spored Siol.net",
+      "u": "https://tv-spored.siol.net/kanal/disney"
+     }
+    ]
+   },
+   "g": "Tuji TV kanali",
+   "en": {
+    "n": "Disney Channel",
+    "pr": "in TV package",
+    "o": "Disney's channel; cartoons and live-action series for schoolchildren.",
+    "x": {
+     "slo": "Not verified.",
+     "ads": "No data.",
+     "kid": "Linear TV channel.",
+     "auto": "Runs without a break.",
+     "price": "Part of a TV package."
+    }
+   }
+  },
+  "boomerang": {
+   "n": "Boomerang",
+   "c": "#6a3ea1",
+   "free": 0,
+   "pr": "v TV paketu",
+   "u": "https://tv-spored.siol.net/kanal/boomerang",
+   "tv": 1,
+   "rate": {
+    "o": "Kanal Warner Bros. Discovery; klasične in nove risanke, veliko slapstick humorja.",
+    "k": {
+     "slo": null,
+     "ads": null,
+     "kid": 1,
+     "auto": 1,
+     "price": 3
+    },
+    "x": {
+     "slo": "Ni preverjeno.",
+     "ads": "Ni podatka.",
+     "kid": "Linearni TV kanal.",
+     "auto": "Spored teče brez premora.",
+     "price": "Del TV paketa."
+    },
+    "s": [
+     {
+      "n": "TV spored Siol.net",
+      "u": "https://tv-spored.siol.net/kanal/boomerang"
+     }
+    ]
+   },
+   "g": "Tuji TV kanali",
+   "en": {
+    "n": "Boomerang",
+    "pr": "in TV package",
+    "o": "Warner Bros. Discovery channel; classic and new cartoons, lots of slapstick.",
     "x": {
      "slo": "Not verified.",
      "ads": "No data.",
@@ -775,7 +1001,8 @@
     6
    ],
    "p": [
-    "yt"
+    "yt",
+    "boomerang"
    ],
    "ytq": "Krtek",
    "r": [
@@ -802,7 +1029,10 @@
     "o": "Krtek, Zdeněk Miler",
     "y": "No dialogue: the little mole helps animals and explores the world. Short episodes, soft music.",
     "w": "There are many unofficial uploads on YouTube — watch together and skip the ads."
-   }
+   },
+   "al": [
+    "Krtek"
+   ]
   },
   {
    "t": "Pingu",
@@ -1912,7 +2142,10 @@
     "o": "Bugs Bunny, Speedy Gonzales, Daffy Duck",
     "y": "Classic Warner Bros. humour with wordplay and absurdity.",
     "w": "Dynamite, traps and falls off cliffs; very fast pace."
-   }
+   },
+   "al": [
+    "Looney Tunes Cartoons"
+   ]
   },
   {
    "t": "Scooby-Doo",
@@ -1924,7 +2157,8 @@
    ],
    "p": [
     "max",
-    "cn"
+    "cn",
+    "boomerang"
    ],
    "r": [
     4,
@@ -1947,7 +2181,10 @@
     "o": "Hanna-Barbera, 1969–",
     "y": "A gang unmasks 'ghosts' who always turn out to be people in disguise — good for overcoming fear of monsters.",
     "w": "Monsters and dark scenes can frighten younger children."
-   }
+   },
+   "al": [
+    "Bodi kul, Scooby-Doo!"
+   ]
   },
   {
    "t": "Flintstonovi",
@@ -2072,7 +2309,8 @@
     10
    ],
    "p": [
-    "yt"
+    "yt",
+    "minimax"
    ],
    "r": [
     3,
@@ -2096,7 +2334,8 @@
     "o": "Garfield and Friends",
     "y": "A lazy cat, lasagne and dry humour.",
     "w": "More wordplay than action — boring for younger children."
-   }
+   },
+   "al": []
   },
   {
    "t": "Teletubiji",
@@ -2142,7 +2381,8 @@
     6
    ],
    "p": [
-    "disney"
+    "disney",
+    "disneych"
    ],
    "r": [
     3,
@@ -2164,7 +2404,10 @@
     "o": "Mickey Mouse Clubhouse / Funhouse",
     "y": "Mickey and friends solve simple puzzles and tasks together with the child.",
     "w": "Loud songs and talking to the viewer."
-   }
+   },
+   "al": [
+    "Duck the Halls: A Mickey Mouse Christmas Special"
+   ]
   },
   {
    "t": "Bing",
@@ -2744,7 +2987,8 @@
    ],
    "p": [
     "disney",
-    "netflix"
+    "netflix",
+    "disneych"
    ],
    "r": [
     4,
@@ -2766,7 +3010,10 @@
     "o": "Čudežna: Pikapolonica in Črni mačon",
     "y": "Two Parisian teenagers as superheroes; friendship and secrets.",
     "w": "Villains who turn people into monsters; teenage crushes."
-   }
+   },
+   "al": [
+    "Miraculous: Čarobni dragulji"
+   ]
   },
   {
    "t": "Lego Ninjago",
@@ -2868,7 +3115,11 @@
     "o": "Neverjetni svet Gumballa",
     "y": "A witty, creative comedy about the Watterson family.",
     "w": "One of the fastest paces on TV; sarcasm and noise."
-   }
+   },
+   "al": [
+    "Gumballov fantastični svet",
+    "Gumballov čudovito čudni svet"
+   ]
   },
   {
    "t": "Mladi titani, akcija!",
@@ -2902,7 +3153,10 @@
     "o": "Mladi titani, akcija!",
     "y": "A superhero parody full of silliness.",
     "w": "Extremely fast and loud, with little substance. Only occasionally."
-   }
+   },
+   "al": [
+    "Dajmo, najstniški velikani!"
+   ]
   },
   {
    "t": "Želve nindže",
@@ -5855,6 +6109,2301 @@
     "o": "foreign cartoon on TV SLO (Živ žav)",
     "y": "Huhu and his friend Pikec have gentle adventures: they clean up a polluted lake with a biologist, help when an avalanche blocks a railway tunnel, and sing songs with friends.",
     "w": "The rating is approximate, based on RTV's episode descriptions — check it the first time you watch. Some episodes have mildly tense rescue scenes (e.g. an avalanche)."
+   }
+  },
+  {
+   "t": "Batmobili",
+   "o": "Batwheels, 2022",
+   "e": "🦇",
+   "a": [
+    3,
+    6
+   ],
+   "p": [
+    "boomerang"
+   ],
+   "r": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3
+   ],
+   "lang": "preveri",
+   "src": "v6",
+   "y": "Batmanova vozila so živi junaki, ki z mladim Bamom lovijo zlikovce po Gotham Cityju. Akcija za najmlajše.",
+   "q": "Batwheels",
+   "s": [
+    {
+     "n": "TV spored Siol.net – Boomerang",
+     "u": "https://tv-spored.siol.net/kanal/boomerang"
+    }
+   ],
+   "en": {
+    "t": "Batwheels",
+    "o": "Batwheels, 2022",
+    "y": "Batman's vehicles come to life and, with young Bam, chase villains around Gotham City. Action for the youngest.",
+    "w": "Rescues and villains — tense for sensitive toddlers."
+   },
+   "w": "Reševalne akcije in zlikovci — za občutljive malčke napeto.",
+   "al": [
+    "Spoznaj batmobile"
+   ]
+  },
+  {
+   "t": "Dino Ranch: Raziskovalci otoka",
+   "o": "Dino Ranch: Island Explorers",
+   "e": "🦖",
+   "a": [
+    3,
+    6
+   ],
+   "p": [
+    "boomerang"
+   ],
+   "r": [
+    3,
+    3,
+    3,
+    3,
+    2,
+    3,
+    2
+   ],
+   "lang": "preveri",
+   "src": "v6",
+   "y": "Družina s kavbojskega ranča z dinozavri raziskuje skrivnostni otok in rešuje živali.",
+   "q": "Dino Ranch: Island Explorers",
+   "s": [
+    {
+     "n": "TV spored Siol.net – Boomerang",
+     "u": "https://tv-spored.siol.net/kanal/boomerang"
+    }
+   ],
+   "en": {
+    "t": "Dino Ranch: Island Explorers",
+    "o": "Dino Ranch: Island Explorers",
+    "y": "A cowboy family from a dinosaur ranch explores a mysterious island and rescues animals."
+   }
+  },
+  {
+   "t": "Gospod Bean: Animirana serija",
+   "o": "Mr. Bean: The Animated Series",
+   "e": "🧸",
+   "a": [
+    5,
+    10
+   ],
+   "p": [
+    "boomerang"
+   ],
+   "r": [
+    3,
+    3,
+    1,
+    3,
+    3,
+    4,
+    2
+   ],
+   "lang": "preveri",
+   "src": "v6",
+   "y": "Gospod Bean in njegov medvedek Teddy zabredeta v smešne zaplete — skoraj brez besed, vse v slapstick humorju.",
+   "q": "Mr. Bean: The Animated Series",
+   "s": [
+    {
+     "n": "TV spored Siol.net – Boomerang",
+     "u": "https://tv-spored.siol.net/kanal/boomerang"
+    }
+   ],
+   "en": {
+    "t": "Mr. Bean: The Animated Series",
+    "o": "Mr. Bean: The Animated Series",
+    "y": "Mr. Bean and his Teddy get into funny scrapes — almost without words, all slapstick.",
+    "w": "Fast pace and chaotic gags."
+   },
+   "w": "Hiter tempo in kaotične šale."
+  },
+  {
+   "t": "Grizzy in glodavčki",
+   "o": "Grizzy & the Lemmings",
+   "e": "🐻",
+   "a": [
+    5,
+    10
+   ],
+   "p": [
+    "boomerang"
+   ],
+   "r": [
+    4,
+    4,
+    1,
+    4,
+    4,
+    5,
+    3
+   ],
+   "lang": "preveri",
+   "src": "v6",
+   "y": "Medved Grizzy in nagajivi glodavčki se brez besed preganjajo po gozdni hiši. Neprestan slapstick.",
+   "q": "Grizzy & the Lemmings",
+   "s": [
+    {
+     "n": "TV spored Siol.net – Boomerang",
+     "u": "https://tv-spored.siol.net/kanal/boomerang"
+    }
+   ],
+   "en": {
+    "t": "Grizzy & the Lemmings",
+    "o": "Grizzy & the Lemmings",
+    "y": "Grizzy the bear and the mischievous lemmings chase each other around a forest cabin without words. Non-stop slapstick.",
+    "w": "Very fast pace, loud sound effects, constant destruction — not for bedtime."
+   },
+   "w": "Zelo hiter tempo, glasni zvočni učinki, nenehno uničevanje — ni za pred spanjem."
+  },
+  {
+   "t": "Lamput",
+   "o": "Lamput, 2017",
+   "e": "🟠",
+   "a": [
+    6,
+    10
+   ],
+   "p": [
+    "boomerang"
+   ],
+   "r": [
+    4,
+    4,
+    1,
+    4,
+    4,
+    5,
+    3
+   ],
+   "lang": "preveri",
+   "src": "v6",
+   "y": "Oranžni pobegli kapljasti Lamput se spreminja v vse mogoče, da bi ubežal dvema znanstvenikoma. Brez besed, sama lovljenja.",
+   "q": "Lamput",
+   "s": [
+    {
+     "n": "TV spored Siol.net – Boomerang",
+     "u": "https://tv-spored.siol.net/kanal/boomerang"
+    }
+   ],
+   "en": {
+    "t": "Lamput",
+    "o": "Lamput, 2017",
+    "y": "Lamput, an orange blob, shape-shifts to escape two scientists. No words, all chase.",
+    "w": "Constant chasing and fast cuts."
+   },
+   "w": "Neprestano lovljenje in hiter rez."
+  },
+  {
+   "t": "Mojster Dolgoušček",
+   "o": "Bugs Bunny Builders, 2022",
+   "e": "🐰",
+   "a": [
+    3,
+    6
+   ],
+   "p": [
+    "boomerang"
+   ],
+   "r": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    2
+   ],
+   "lang": "preveri",
+   "src": "v6",
+   "y": "Zajec Dolgoušček in Looney Tunes ekipa kot gradbinci gradijo vse od mostov do igrišč. Looney Tunes za predšolske.",
+   "q": "Bugs Bunny Builders",
+   "s": [
+    {
+     "n": "TV spored Siol.net – Boomerang",
+     "u": "https://tv-spored.siol.net/kanal/boomerang"
+    }
+   ],
+   "en": {
+    "t": "Bugs Bunny Builders",
+    "o": "Bugs Bunny Builders, 2022",
+    "y": "Bugs Bunny and the Looney Tunes crew build everything from bridges to playgrounds. Looney Tunes for preschoolers."
+   },
+   "al": [
+    "Mojster Dolgoušček: Čas za čelade"
+   ]
+  },
+  {
+   "t": "Muš-Muš in Muštončki",
+   "o": "Mush-Mush & the Mushables, 2020",
+   "e": "🍄",
+   "a": [
+    3,
+    7
+   ],
+   "p": [
+    "boomerang"
+   ],
+   "r": [
+    2,
+    2,
+    3,
+    2,
+    2,
+    2,
+    2
+   ],
+   "lang": "preveri",
+   "src": "v6",
+   "y": "Drobni gozdni prebivalci z gobjimi klobučki varujejo svoj del gozda. Topla, mirna zgodba o naravi in prijateljstvu.",
+   "q": "Mush-Mush & the Mushables",
+   "s": [
+    {
+     "n": "TV spored Siol.net – Boomerang",
+     "u": "https://tv-spored.siol.net/kanal/boomerang"
+    }
+   ],
+   "en": {
+    "t": "Mush-Mush & the Mushables",
+    "o": "Mush-Mush & the Mushables, 2020",
+    "y": "Tiny forest dwellers with mushroom caps protect their part of the forest. A warm, calm story about nature and friendship."
+   }
+  },
+  {
+   "t": "Wabbit",
+   "o": "Wabbit / New Looney Tunes, 2015",
+   "e": "🥕",
+   "a": [
+    6,
+    10
+   ],
+   "p": [
+    "boomerang"
+   ],
+   "r": [
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    2
+   ],
+   "lang": "preveri",
+   "src": "v6",
+   "y": "Zajec Dolgoušček v novih kratkih zgodbah prelisiči lovce, mačke in vesoljce. Klasični Looney Tunes slapstick.",
+   "q": "Wabbit / New Looney Tunes",
+   "s": [
+    {
+     "n": "TV spored Siol.net – Boomerang",
+     "u": "https://tv-spored.siol.net/kanal/boomerang"
+    }
+   ],
+   "en": {
+    "t": "New Looney Tunes",
+    "o": "Wabbit / New Looney Tunes, 2015",
+    "y": "Bugs Bunny outwits hunters, cats and aliens in new short stories. Classic Looney Tunes slapstick.",
+    "w": "Fast gags and cartoon violence."
+   },
+   "w": "Hitre gege in pretepi v risankah."
+  },
+  {
+   "t": "SuperThings",
+   "o": "SuperThings: Rivals of Kaboom",
+   "e": "💥",
+   "a": [
+    6,
+    10
+   ],
+   "p": [
+    "boomerang"
+   ],
+   "r": [
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    3
+   ],
+   "lang": "preveri",
+   "src": "v6",
+   "y": "Junaki in zlikovci iz zbirateljskih figuric SuperThings se bojujejo za mesto Kaboom.",
+   "q": "SuperThings",
+   "s": [
+    {
+     "n": "TV spored Siol.net – Boomerang",
+     "u": "https://tv-spored.siol.net/kanal/boomerang"
+    }
+   ],
+   "en": {
+    "t": "SuperThings: Rivals of Kaboom",
+    "o": "SuperThings: Rivals of Kaboom",
+    "y": "Heroes and villains from the SuperThings collectible figures battle over Kaboom City.",
+    "w": "Lots of fights and explosions; toy-based cartoon."
+   },
+   "w": "Veliko spopadov in eksplozij; risanka po igračah.",
+   "al": [
+    "Superthings Rivalstvo v Kaboomu in moč Kazooma"
+   ]
+  },
+  {
+   "t": "Lana Dolgobrada",
+   "o": "Lana Longbeard, 2024",
+   "e": "🏴‍☠️",
+   "a": [
+    6,
+    11
+   ],
+   "p": [
+    "cn"
+   ],
+   "r": [
+    3,
+    4,
+    4,
+    4,
+    3,
+    4,
+    3
+   ],
+   "lang": "preveri",
+   "src": "v6",
+   "y": "Dvanajstletna Lana z očetom kapitanom pluje po svetu na ladji Mighty Windbreaker in išče pustolovščine.",
+   "q": "Lana Longbeard",
+   "s": [
+    {
+     "n": "TV spored Siol.net – Cartoon Network",
+     "u": "https://tv-spored.siol.net/kanal/cartoon"
+    }
+   ],
+   "en": {
+    "t": "Lana Longbeard",
+    "o": "Lana Longbeard, 2024",
+    "y": "Twelve-year-old Lana sails the world with her captain dad on the Mighty Windbreaker, looking for adventure.",
+    "w": "Lively adventure with fights and fast humour."
+   },
+   "w": "Živahna pustolovščina s spopadi in hitrim humorjem."
+  },
+  {
+   "t": "Redna predstava",
+   "o": "Regular Show, 2010",
+   "e": "🦝",
+   "a": [
+    10,
+    14
+   ],
+   "p": [
+    "cn"
+   ],
+   "r": [
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    3
+   ],
+   "lang": "preveri",
+   "src": "v6",
+   "y": "Prijatelja Mordecai in Rigby se izogibata delu v parku, vsakdanji dolgčas pa se sprevrže v nadrealne pustolovščine.",
+   "q": "Regular Show",
+   "s": [
+    {
+     "n": "TV spored Siol.net – Cartoon Network",
+     "u": "https://tv-spored.siol.net/kanal/cartoon"
+    }
+   ],
+   "en": {
+    "t": "Regular Show",
+    "o": "Regular Show, 2010",
+    "y": "Friends Mordecai and Rigby dodge work at the park, and everyday boredom turns into surreal adventures.",
+    "w": "For older kids: surreal humour and occasional scary scenes."
+   },
+   "w": "Za starejše otroke: nadrealni humor in občasno strašljivi prizori."
+  },
+  {
+   "t": "Totalna Dramarama",
+   "o": "Total DramaRama, 2018",
+   "e": "🎭",
+   "a": [
+    7,
+    12
+   ],
+   "p": [
+    "cn"
+   ],
+   "r": [
+    4,
+    4,
+    4,
+    5,
+    4,
+    5,
+    3
+   ],
+   "lang": "preveri",
+   "src": "v6",
+   "y": "Liki iz Totalne drame kot malčki v vrtcu — kaotični, glasni in zelo hitri prizori.",
+   "q": "Total DramaRama",
+   "s": [
+    {
+     "n": "TV spored Siol.net – Cartoon Network",
+     "u": "https://tv-spored.siol.net/kanal/cartoon"
+    }
+   ],
+   "en": {
+    "t": "Total DramaRama",
+    "o": "Total DramaRama, 2018",
+    "y": "The Total Drama characters as daycare toddlers — chaotic, loud and very fast.",
+    "w": "Very fast pace, shouting and gross-out humour."
+   },
+   "w": "Zelo hiter tempo, kričanje in grob humor."
+  },
+  {
+   "t": "Čas pustolovščine",
+   "o": "Adventure Time, 2010",
+   "e": "🗡️",
+   "a": [
+    8,
+    14
+   ],
+   "p": [
+    "cn"
+   ],
+   "r": [
+    3,
+    3,
+    4,
+    4,
+    3,
+    4,
+    3
+   ],
+   "lang": "preveri",
+   "src": "v6",
+   "y": "Fant Finn in čarobni pes Jake doživljata pustolovščine v čudni deželi Ooo.",
+   "q": "Adventure Time",
+   "s": [
+    {
+     "n": "TV spored Siol.net – Cartoon Network",
+     "u": "https://tv-spored.siol.net/kanal/cartoon"
+    }
+   ],
+   "en": {
+    "t": "Adventure Time",
+    "o": "Adventure Time, 2010",
+    "y": "Finn the boy and Jake the magical dog go on adventures in the strange Land of Ooo.",
+    "w": "For schoolchildren: fantasy violence and some darker themes."
+   },
+   "w": "Za šolarje: domišljijsko nasilje in nekaj temnejših tem.",
+   "al": [
+    "Čas pustolovščine: Stranske naloge"
+   ]
+  },
+  {
+   "t": "Hrček in Metka",
+   "o": "Hamster & Gretel, 2022",
+   "e": "🐹",
+   "a": [
+    6,
+    11
+   ],
+   "p": [
+    "disneych"
+   ],
+   "r": [
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    3
+   ],
+   "lang": "preveri",
+   "src": "v6",
+   "y": "Hrček s superjunaško močjo in njegova lastnica Metka branita mesto pred zlikovci, starejši brat pa jima pomaga.",
+   "q": "Hamster & Gretel",
+   "s": [
+    {
+     "n": "TV spored Siol.net – Disney Channel",
+     "u": "https://tv-spored.siol.net/kanal/disney"
+    }
+   ],
+   "en": {
+    "t": "Hamster & Gretel",
+    "o": "Hamster & Gretel, 2022",
+    "y": "A superpowered hamster and his owner Gretel protect the city from villains, with her big brother's help.",
+    "w": "Fast, loud superhero humour."
+   },
+   "w": "Hiter, glasen superjunaški humor."
+  },
+  {
+   "t": "Kiff",
+   "o": "Kiff, 2023",
+   "e": "🐿️",
+   "a": [
+    6,
+    11
+   ],
+   "p": [
+    "disneych"
+   ],
+   "r": [
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    2
+   ],
+   "lang": "preveri",
+   "src": "v6",
+   "y": "Optimistična veverica Kiff in zajček Barry iz vsakdanjih stvari naredita veliko zmedo. Veliko pesmi.",
+   "q": "Kiff",
+   "s": [
+    {
+     "n": "TV spored Siol.net – Disney Channel",
+     "u": "https://tv-spored.siol.net/kanal/disney"
+    }
+   ],
+   "en": {
+    "t": "Kiff",
+    "o": "Kiff, 2023",
+    "y": "Optimistic squirrel Kiff and bunny Barry turn everyday things into big chaos. Lots of songs.",
+    "w": "Very lively and loud."
+   },
+   "w": "Zelo živahna in glasna."
+  },
+  {
+   "t": "Phineas in Ferb",
+   "o": "Phineas and Ferb, 2007",
+   "e": "📐",
+   "a": [
+    6,
+    12
+   ],
+   "p": [
+    "disneych"
+   ],
+   "r": [
+    3,
+    4,
+    4,
+    4,
+    3,
+    4,
+    2
+   ],
+   "lang": "preveri",
+   "src": "v6",
+   "y": "Polbrata vsak poletni dan izumita nekaj nemogočega, njun kljunaš Perry pa je skrivni agent.",
+   "q": "Phineas and Ferb",
+   "s": [
+    {
+     "n": "TV spored Siol.net – Disney Channel",
+     "u": "https://tv-spored.siol.net/kanal/disney"
+    }
+   ],
+   "en": {
+    "t": "Phineas and Ferb",
+    "o": "Phineas and Ferb, 2007",
+    "y": "Two stepbrothers invent something impossible every summer day, while their platypus Perry is a secret agent.",
+    "w": "Fast pace, lots of songs and gags."
+   },
+   "w": "Hiter tempo, veliko pesmi in šal."
+  },
+  {
+   "t": "Prep & Landing: The Snowball Protocol",
+   "o": "Prep & Landing: The Snowball Protocol",
+   "e": "🎁",
+   "a": [
+    5,
+    10
+   ],
+   "p": [
+    "disneych"
+   ],
+   "r": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    4,
+    3
+   ],
+   "lang": "preveri",
+   "src": "v6",
+   "y": "Božična posebna oddaja: Božičkovi vilinski agenti pripravljajo domove na prihod Božička.",
+   "q": "Prep & Landing: The Snowball Protocol",
+   "s": [
+    {
+     "n": "TV spored Siol.net – Disney Channel",
+     "u": "https://tv-spored.siol.net/kanal/disney"
+    }
+   ],
+   "en": {
+    "t": "Prep & Landing: The Snowball Protocol",
+    "o": "Prep & Landing: The Snowball Protocol",
+    "y": "Christmas special: Santa's elf agents get homes ready for Santa's arrival.",
+    "w": "Tense action plot."
+   },
+   "w": "Napet akcijski zaplet."
+  },
+  {
+   "t": "The LEGO Star Wars Holiday Special",
+   "o": "The LEGO Star Wars Holiday Special, 2020",
+   "e": "🧱",
+   "a": [
+    7,
+    12
+   ],
+   "p": [
+    "disneych"
+   ],
+   "r": [
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    3
+   ],
+   "lang": "preveri",
+   "src": "v6",
+   "y": "LEGO pustolovščina z junaki Vojne zvezd, ki potujejo skozi čas.",
+   "q": "The LEGO Star Wars Holiday Special",
+   "s": [
+    {
+     "n": "TV spored Siol.net – Disney Channel",
+     "u": "https://tv-spored.siol.net/kanal/disney"
+    }
+   ],
+   "en": {
+    "t": "The LEGO Star Wars Holiday Special",
+    "o": "The LEGO Star Wars Holiday Special, 2020",
+    "y": "A LEGO adventure with Star Wars heroes travelling through time.",
+    "w": "Lightsaber duels and space battles."
+   },
+   "w": "Spopadi s svetlobnimi meči in vesoljske bitke."
+  },
+  {
+   "t": "Vampirina: Najstniška vampirka",
+   "o": "Vampirina: Teenage Vampire, 2025",
+   "e": "🧛",
+   "a": [
+    8,
+    13
+   ],
+   "p": [
+    "disneych"
+   ],
+   "r": [
+    3,
+    3,
+    4,
+    3,
+    3,
+    3,
+    2
+   ],
+   "lang": "preveri",
+   "src": "v6",
+   "y": "Najstniška vampirka Vampirina se vpiše na umetniško šolo in skriva svojo skrivnost. Igrana serija (ne risanka).",
+   "q": "Vampirina: Teenage Vampire",
+   "s": [
+    {
+     "n": "TV spored Siol.net – Disney Channel",
+     "u": "https://tv-spored.siol.net/kanal/disney"
+    }
+   ],
+   "en": {
+    "t": "Vampirina: Teenage Vampire",
+    "o": "Vampirina: Teenage Vampire, 2025",
+    "y": "Teen vampire Vampirina joins a performing arts school and hides her secret. Live-action series (not a cartoon)."
+   }
+  },
+  {
+   "t": "Veliko mesto, Greens",
+   "o": "Big City Greens, 2018",
+   "e": "🥬",
+   "a": [
+    6,
+    11
+   ],
+   "p": [
+    "disneych"
+   ],
+   "r": [
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    2
+   ],
+   "lang": "preveri",
+   "src": "v6",
+   "y": "Podeželska družina Green se preseli v veliko mesto; razposajeni Cricket povzroča zmedo.",
+   "q": "Big City Greens",
+   "s": [
+    {
+     "n": "TV spored Siol.net – Disney Channel",
+     "u": "https://tv-spored.siol.net/kanal/disney"
+    }
+   ],
+   "en": {
+    "t": "Big City Greens",
+    "o": "Big City Greens, 2018",
+    "y": "The country Green family moves to the big city; mischievous Cricket causes chaos.",
+    "w": "Lively, loud, mischievous behaviour."
+   },
+   "w": "Živahna, glasna, nagajivo vedenje."
+  },
+  {
+   "t": "Veličastnih 6",
+   "o": "Big Hero 6, 2014",
+   "e": "🤖",
+   "a": [
+    7,
+    12
+   ],
+   "p": [
+    "disneych"
+   ],
+   "r": [
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    4
+   ],
+   "lang": "preveri",
+   "src": "v6",
+   "y": "Mladi izumitelj Hiro in robot Baymax z ekipo prijateljev postaneta superjunaka.",
+   "q": "Big Hero 6",
+   "s": [
+    {
+     "n": "TV spored Siol.net – Disney Channel",
+     "u": "https://tv-spored.siol.net/kanal/disney"
+    }
+   ],
+   "en": {
+    "t": "Big Hero 6",
+    "o": "Big Hero 6, 2014",
+    "y": "Young inventor Hiro and the robot Baymax become superheroes with a team of friends.",
+    "w": "Death of a loved one and tense action scenes."
+   },
+   "w": "Smrt bližnjega in napeti akcijski prizori."
+  },
+  {
+   "t": "Čarovniki onkraj trga Waverly",
+   "o": "Wizards Beyond Waverly Place, 2024",
+   "e": "🪄",
+   "a": [
+    8,
+    13
+   ],
+   "p": [
+    "disneych"
+   ],
+   "r": [
+    3,
+    3,
+    4,
+    3,
+    3,
+    3,
+    2
+   ],
+   "lang": "preveri",
+   "src": "v6",
+   "y": "Odrasli Justin Russo mora izučiti mlado čarovnico Billie. Igrana serija (ne risanka).",
+   "q": "Wizards Beyond Waverly Place",
+   "s": [
+    {
+     "n": "TV spored Siol.net – Disney Channel",
+     "u": "https://tv-spored.siol.net/kanal/disney"
+    }
+   ],
+   "en": {
+    "t": "Wizards Beyond Waverly Place",
+    "o": "Wizards Beyond Waverly Place, 2024",
+    "y": "Grown-up Justin Russo has to train young wizard Billie. Live-action series (not a cartoon)."
+   }
+  },
+  {
+   "t": "A veš, koliko te imam rad",
+   "o": "Guess How Much I Love You, 2011",
+   "e": "🐇",
+   "a": [
+    2,
+    5
+   ],
+   "p": [
+    "jimjam"
+   ],
+   "r": [
+    1,
+    2,
+    2,
+    1,
+    1,
+    1,
+    1
+   ],
+   "lang": "preveri",
+   "src": "v6",
+   "y": "Mali rjavi zajček in veliki zajec odkrivata naravo skozi letne čase. Nežno in počasi, po znani slikanici.",
+   "q": "Guess How Much I Love You",
+   "s": [
+    {
+     "n": "TV spored Siol.net – JimJam",
+     "u": "https://tv-spored.siol.net/kanal/jimjam"
+    }
+   ],
+   "en": {
+    "t": "Guess How Much I Love You",
+    "o": "Guess How Much I Love You, 2011",
+    "y": "Little Nutbrown Hare and Big Nutbrown Hare explore nature through the seasons. Gentle and slow, after the famous picture book."
+   }
+  },
+  {
+   "t": "Boribon",
+   "o": "Boribon",
+   "e": "🧸",
+   "a": [
+    2,
+    5
+   ],
+   "p": [
+    "jimjam"
+   ],
+   "r": [
+    2,
+    2,
+    2,
+    1,
+    1,
+    1,
+    1
+   ],
+   "lang": "preveri",
+   "src": "v6",
+   "y": "Medvedek Boribon in punčka Annipanni doživljata drobne vsakdanje prigode. Madžarska risanka po slikanicah.",
+   "q": "Boribon",
+   "s": [
+    {
+     "n": "TV spored Siol.net – JimJam",
+     "u": "https://tv-spored.siol.net/kanal/jimjam"
+    }
+   ],
+   "en": {
+    "t": "Boribon",
+    "o": "Boribon",
+    "y": "Boribon the bear and Annipanni have small everyday adventures. A Hungarian cartoon after picture books."
+   }
+  },
+  {
+   "t": "Kliford, pasji dnevi",
+   "o": "Clifford's Puppy Days, 2003",
+   "e": "🐶",
+   "a": [
+    2,
+    6
+   ],
+   "p": [
+    "jimjam"
+   ],
+   "r": [
+    2,
+    2,
+    3,
+    2,
+    2,
+    2,
+    1
+   ],
+   "lang": "preveri",
+   "src": "v6",
+   "y": "Rdeči kužek Kliford in njegova lastnica Emily Elizabeth v mestu odkrivata prijateljstvo in prijaznost.",
+   "q": "Clifford's Puppy Days",
+   "s": [
+    {
+     "n": "TV spored Siol.net – JimJam",
+     "u": "https://tv-spored.siol.net/kanal/jimjam"
+    }
+   ],
+   "en": {
+    "t": "Clifford's Puppy Days",
+    "o": "Clifford's Puppy Days, 2003",
+    "y": "Little red puppy Clifford and Emily Elizabeth discover friendship and kindness in the city."
+   }
+  },
+  {
+   "t": "Leo, gozdni čuvaj",
+   "o": "Leo the Wildlife Ranger, 2014",
+   "e": "🦁",
+   "a": [
+    3,
+    7
+   ],
+   "p": [
+    "jimjam"
+   ],
+   "r": [
+    3,
+    3,
+    3,
+    3,
+    2,
+    3,
+    2
+   ],
+   "lang": "preveri",
+   "src": "v6",
+   "y": "Mladi čuvaj Leo s sestrico in prijatelji raziskuje živali po svetu. Poučno.",
+   "q": "Leo the Wildlife Ranger",
+   "s": [
+    {
+     "n": "TV spored Siol.net – JimJam",
+     "u": "https://tv-spored.siol.net/kanal/jimjam"
+    }
+   ],
+   "en": {
+    "t": "Leo the Wildlife Ranger",
+    "o": "Leo the Wildlife Ranger, 2014",
+    "y": "Young ranger Leo explores animals around the world with his sister and friends. Educational."
+   }
+  },
+  {
+   "t": "Mifi",
+   "o": "Miffy's Adventures Big and Small, 2015",
+   "e": "🐰",
+   "a": [
+    1,
+    4
+   ],
+   "p": [
+    "jimjam"
+   ],
+   "r": [
+    1,
+    2,
+    2,
+    1,
+    1,
+    1,
+    1
+   ],
+   "lang": "preveri",
+   "src": "v6",
+   "y": "Zajčica Mifi s prijatelji doživlja drobne vsakdanje pustolovščine. Zelo mirno, preprosto in počasi.",
+   "q": "Miffy's Adventures Big and Small",
+   "s": [
+    {
+     "n": "TV spored Siol.net – JimJam",
+     "u": "https://tv-spored.siol.net/kanal/jimjam"
+    }
+   ],
+   "en": {
+    "t": "Miffy's Adventures Big and Small",
+    "o": "Miffy's Adventures Big and Small, 2015",
+    "y": "Miffy and her friends have small everyday adventures. Very calm, simple and slow."
+   }
+  },
+  {
+   "t": "Mumfie in njegove neverjetne pustolovščine",
+   "o": "The Magic Adventures of Mumfie, 1994",
+   "e": "🐘",
+   "a": [
+    3,
+    7
+   ],
+   "p": [
+    "jimjam"
+   ],
+   "r": [
+    2,
+    2,
+    3,
+    2,
+    2,
+    2,
+    2
+   ],
+   "lang": "preveri",
+   "src": "v6",
+   "y": "Slonček Mumfie s prijatelji potuje po čarobnem otoku in pomaga drugim.",
+   "q": "The Magic Adventures of Mumfie",
+   "s": [
+    {
+     "n": "TV spored Siol.net – JimJam",
+     "u": "https://tv-spored.siol.net/kanal/jimjam"
+    }
+   ],
+   "en": {
+    "t": "The Magic Adventures of Mumfie",
+    "o": "The Magic Adventures of Mumfie, 1994",
+    "y": "Mumfie the little elephant travels a magical island with his friends, helping others."
+   },
+   "old": 1
+  },
+  {
+   "t": "Pettson in Findus",
+   "o": "Pettson and Findus",
+   "e": "🐱",
+   "a": [
+    3,
+    8
+   ],
+   "p": [
+    "jimjam"
+   ],
+   "r": [
+    2,
+    2,
+    3,
+    2,
+    1,
+    2,
+    1
+   ],
+   "lang": "preveri",
+   "src": "v6",
+   "y": "Starec Pettson in govoreči maček Findus na švedski kmetiji izumljata in se igrata. Topel humor.",
+   "q": "Pettson and Findus",
+   "s": [
+    {
+     "n": "TV spored Siol.net – JimJam",
+     "u": "https://tv-spored.siol.net/kanal/jimjam"
+    }
+   ],
+   "en": {
+    "t": "Pettson and Findus",
+    "o": "Pettson and Findus",
+    "y": "Old Pettson and talking cat Findus invent and play on a Swedish farm. Warm humour."
+   }
+  },
+  {
+   "t": "Trojčki",
+   "o": "The Triplets (Les Tres Bessones)",
+   "e": "👧",
+   "a": [
+    4,
+    8
+   ],
+   "p": [
+    "jimjam"
+   ],
+   "r": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    2
+   ],
+   "lang": "preveri",
+   "src": "v6",
+   "y": "Nagajive trojčice skozi čarobno knjigo potujejo v pravljice in zgodovino.",
+   "q": "The Triplets (Les Tres Bessones)",
+   "s": [
+    {
+     "n": "TV spored Siol.net – JimJam",
+     "u": "https://tv-spored.siol.net/kanal/jimjam"
+    }
+   ],
+   "en": {
+    "t": "The Triplets",
+    "o": "The Triplets (Les Tres Bessones)",
+    "y": "Mischievous triplet girls travel into fairy tales and history through a magic book."
+   }
+  },
+  {
+   "t": "Grisu",
+   "o": "Grisù, 2022",
+   "e": "🐉",
+   "a": [
+    4,
+    8
+   ],
+   "p": [
+    "jimjam"
+   ],
+   "r": [
+    3,
+    3,
+    3,
+    3,
+    2,
+    3,
+    2
+   ],
+   "lang": "preveri",
+   "src": "v6",
+   "y": "Zmajček Grisu bi rad postal gasilec, čeprav mu ob kihanju uidejo plameni.",
+   "q": "Grisù",
+   "s": [
+    {
+     "n": "TV spored Siol.net – JimJam",
+     "u": "https://tv-spored.siol.net/kanal/jimjam"
+    }
+   ],
+   "en": {
+    "t": "Grisù",
+    "o": "Grisù, 2022",
+    "y": "Little dragon Grisù wants to be a firefighter, even though he breathes fire when he sneezes."
+   }
+  },
+  {
+   "t": "Jagodka",
+   "o": "Strawberry Shortcake",
+   "e": "🍓",
+   "a": [
+    3,
+    7
+   ],
+   "p": [
+    "jimjam"
+   ],
+   "r": [
+    3,
+    3,
+    3,
+    3,
+    2,
+    3,
+    2
+   ],
+   "lang": "preveri",
+   "src": "v6",
+   "y": "Jagodka s prijateljicami v slaščičarni peče in rešuje drobne težave.",
+   "q": "Strawberry Shortcake",
+   "s": [
+    {
+     "n": "TV spored Siol.net – JimJam",
+     "u": "https://tv-spored.siol.net/kanal/jimjam"
+    }
+   ],
+   "en": {
+    "t": "Strawberry Shortcake",
+    "o": "Strawberry Shortcake",
+    "y": "Strawberry Shortcake and friends bake and solve small problems at their bakery."
+   }
+  },
+  {
+   "t": "Woozle in Pip",
+   "o": "Woozle & Pip",
+   "e": "🐾",
+   "a": [
+    2,
+    6
+   ],
+   "p": [
+    "jimjam"
+   ],
+   "r": [
+    2,
+    2,
+    2,
+    2,
+    1,
+    2,
+    1
+   ],
+   "lang": "preveri",
+   "src": "v6",
+   "y": "Prijatelja Woozle in Pip skupaj raziskujeta svet in naravo. Kratke, mirne epizode.",
+   "q": "Woozle & Pip",
+   "s": [
+    {
+     "n": "TV spored Siol.net – JimJam",
+     "u": "https://tv-spored.siol.net/kanal/jimjam"
+    }
+   ],
+   "en": {
+    "t": "Woozle & Pip",
+    "o": "Woozle & Pip",
+    "y": "Friends Woozle and Pip explore the world and nature together. Short, calm episodes."
+   }
+  },
+  {
+   "t": "Železniška postaja Chuggington",
+   "o": "Chuggington, 2008",
+   "e": "🚂",
+   "a": [
+    2,
+    6
+   ],
+   "p": [
+    "jimjam"
+   ],
+   "r": [
+    3,
+    3,
+    3,
+    3,
+    2,
+    3,
+    2
+   ],
+   "lang": "preveri",
+   "src": "v6",
+   "y": "Mladi vlaki Wilson, Brewster in Koko se učijo voziti in pomagati na železniški postaji.",
+   "q": "Chuggington",
+   "s": [
+    {
+     "n": "TV spored Siol.net – JimJam",
+     "u": "https://tv-spored.siol.net/kanal/jimjam"
+    }
+   ],
+   "en": {
+    "t": "Chuggington",
+    "o": "Chuggington, 2008",
+    "y": "Young trains Wilson, Brewster and Koko learn to drive and help at the depot."
+   }
+  },
+  {
+   "t": "Doodleboo",
+   "o": "Doodleboo",
+   "e": "✏️",
+   "a": [
+    2,
+    5
+   ],
+   "p": [
+    "jimjam"
+   ],
+   "r": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    1
+   ],
+   "lang": "preveri",
+   "src": "v6",
+   "y": "Doodleboo nariše smešne risbe, ki oživijo, ko jih pobarva. Kratke epizode.",
+   "q": "Doodleboo",
+   "s": [
+    {
+     "n": "TV spored Siol.net – JimJam",
+     "u": "https://tv-spored.siol.net/kanal/jimjam"
+    }
+   ],
+   "en": {
+    "t": "Doodleboo",
+    "o": "Doodleboo",
+    "y": "Doodleboo draws funny pictures that come to life once coloured. Short episodes."
+   }
+  },
+  {
+   "t": "Družina Jazbečjak",
+   "o": "The Fox-Badger Family, 2018",
+   "e": "🦡",
+   "a": [
+    3,
+    6
+   ],
+   "p": [
+    "jimjam"
+   ],
+   "r": [
+    2,
+    2,
+    3,
+    2,
+    2,
+    2,
+    2
+   ],
+   "lang": "preveri",
+   "src": "v6",
+   "y": "Družina jazbecev mora svoj brlog deliti z lisico in njeno hčerko — zgodbe o sobivanju in novi družini.",
+   "q": "The Fox-Badger Family",
+   "s": [
+    {
+     "n": "TV spored Siol.net – JimJam",
+     "u": "https://tv-spored.siol.net/kanal/jimjam"
+    }
+   ],
+   "en": {
+    "t": "The Fox-Badger Family",
+    "o": "The Fox-Badger Family, 2018",
+    "y": "A badger family has to share its burrow with a fox and her daughter — stories about living together and a blended family."
+   }
+  },
+  {
+   "t": "ALVINNN!!! In veverički",
+   "o": "ALVINNN!!! and the Chipmunks, 2015",
+   "e": "🐿️",
+   "a": [
+    6,
+    10
+   ],
+   "p": [
+    "minimax"
+   ],
+   "r": [
+    4,
+    5,
+    4,
+    4,
+    4,
+    4,
+    2
+   ],
+   "lang": "preveri",
+   "src": "v6",
+   "y": "Pojoči veverički Alvin, Simon in Theodore ter njihov skrbnik Dave v hrupnih vsakdanjih zapletih.",
+   "q": "ALVINNN!!! and the Chipmunks",
+   "s": [
+    {
+     "n": "TV spored Siol.net – Minimax",
+     "u": "https://tv-spored.siol.net/kanal/minimax"
+    }
+   ],
+   "en": {
+    "t": "ALVINNN!!! and the Chipmunks",
+    "o": "ALVINNN!!! and the Chipmunks, 2015",
+    "y": "Singing chipmunks Alvin, Simon and Theodore and their guardian Dave in noisy everyday scrapes.",
+    "w": "Loud and fast, with shouting and mischief."
+   },
+   "w": "Glasna, hitra, s kričanjem in nagajanjem."
+  },
+  {
+   "t": "Barbie in dotik čarovnije",
+   "o": "Barbie: A Touch of Magic, 2023",
+   "e": "🦄",
+   "a": [
+    5,
+    9
+   ],
+   "p": [
+    "minimax"
+   ],
+   "r": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    2
+   ],
+   "lang": "preveri",
+   "src": "v6",
+   "y": "Barbie in prijateljice skrbijo za čarobne pegaze. Prijateljstvo in čarovnija.",
+   "q": "Barbie: A Touch of Magic",
+   "s": [
+    {
+     "n": "TV spored Siol.net – Minimax",
+     "u": "https://tv-spored.siol.net/kanal/minimax"
+    }
+   ],
+   "en": {
+    "t": "Barbie: A Touch of Magic",
+    "o": "Barbie: A Touch of Magic, 2023",
+    "y": "Barbie and her friends look after magical pegasi. Friendship and magic."
+   },
+   "al": [
+    "Barbi in dotik čarovnije"
+   ]
+  },
+  {
+   "t": "Barbie in diamantni grad",
+   "o": "Barbie and the Diamond Castle, 2008",
+   "e": "💎",
+   "a": [
+    4,
+    9
+   ],
+   "p": [
+    "minimax"
+   ],
+   "r": [
+    3,
+    3,
+    3,
+    3,
+    2,
+    3,
+    2
+   ],
+   "lang": "preveri",
+   "src": "v6",
+   "y": "Prijateljici Liana in Alexa iščeta diamantni grad in rešujeta glasbeno princeso. Veliko pesmi.",
+   "q": "Barbie and the Diamond Castle",
+   "s": [
+    {
+     "n": "TV spored Siol.net – Minimax",
+     "u": "https://tv-spored.siol.net/kanal/minimax"
+    }
+   ],
+   "en": {
+    "t": "Barbie and the Diamond Castle",
+    "o": "Barbie and the Diamond Castle, 2008",
+    "y": "Friends Liana and Alexa search for the diamond castle and rescue a musical princess. Lots of songs."
+   }
+  },
+  {
+   "t": "Barbie in skrivnostna vrata",
+   "o": "Barbie and the Secret Door, 2014",
+   "e": "🚪",
+   "a": [
+    4,
+    9
+   ],
+   "p": [
+    "minimax"
+   ],
+   "r": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    2
+   ],
+   "lang": "preveri",
+   "src": "v6",
+   "y": "Sramežljiva princesa Alexa najde skrivnostna vrata v čarobno deželo. Muzikal.",
+   "q": "Barbie and the Secret Door",
+   "s": [
+    {
+     "n": "TV spored Siol.net – Minimax",
+     "u": "https://tv-spored.siol.net/kanal/minimax"
+    }
+   ],
+   "en": {
+    "t": "Barbie and the Secret Door",
+    "o": "Barbie and the Secret Door, 2014",
+    "y": "Shy princess Alexa finds a secret door to a magical land. A musical."
+   }
+  },
+  {
+   "t": "Radovedni Jurij",
+   "o": "Curious George, 2006",
+   "e": "🐒",
+   "a": [
+    2,
+    6
+   ],
+   "p": [
+    "minimax"
+   ],
+   "r": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    1
+   ],
+   "lang": "preveri",
+   "src": "v6",
+   "y": "Radovedna opička Jurij preizkuša vse mogoče in se pri tem uči o naravoslovju in matematiki. Umirjen tempo.",
+   "q": "Curious George",
+   "s": [
+    {
+     "n": "TV spored Siol.net – Minimax",
+     "u": "https://tv-spored.siol.net/kanal/minimax"
+    }
+   ],
+   "en": {
+    "t": "Curious George",
+    "o": "Curious George, 2006",
+    "y": "Curious monkey George tries everything and learns about science and maths along the way. Gentle pace."
+   },
+   "al": [
+    "Curious George"
+   ]
+  },
+  {
+   "t": "Divja brata Kratt",
+   "o": "Wild Kratts, 2011",
+   "e": "🐆",
+   "a": [
+    5,
+    10
+   ],
+   "p": [
+    "minimax"
+   ],
+   "r": [
+    3,
+    3,
+    4,
+    3,
+    3,
+    4,
+    2
+   ],
+   "lang": "preveri",
+   "src": "v6",
+   "y": "Brata Kratt s posebnimi oblekami dobita živalske moči in raziskujeta živali po svetu. Poučno, a živahno.",
+   "q": "Wild Kratts",
+   "s": [
+    {
+     "n": "TV spored Siol.net – Minimax",
+     "u": "https://tv-spored.siol.net/kanal/minimax"
+    }
+   ],
+   "en": {
+    "t": "Wild Kratts",
+    "o": "Wild Kratts, 2011",
+    "y": "The Kratt brothers get animal powers from special suits and explore wildlife worldwide. Educational but lively."
+   }
+  },
+  {
+   "t": "Geronimo Stilton",
+   "o": "Geronimo Stilton, 2009",
+   "e": "🐭",
+   "a": [
+    6,
+    10
+   ],
+   "p": [
+    "minimax"
+   ],
+   "r": [
+    3,
+    3,
+    4,
+    3,
+    3,
+    4,
+    3
+   ],
+   "lang": "preveri",
+   "src": "v6",
+   "y": "Mišji novinar Geronimo s prijatelji rešuje skrivnosti po svetu.",
+   "q": "Geronimo Stilton",
+   "s": [
+    {
+     "n": "TV spored Siol.net – Minimax",
+     "u": "https://tv-spored.siol.net/kanal/minimax"
+    }
+   ],
+   "en": {
+    "t": "Geronimo Stilton",
+    "o": "Geronimo Stilton, 2009",
+    "y": "Mouse journalist Geronimo solves mysteries around the world with his friends.",
+    "w": "Adventures with villains and chases."
+   },
+   "w": "Pustolovščine z zlikovci in lovljenji."
+  },
+  {
+   "t": "Krudovi: Družinsko drevo",
+   "o": "The Croods: Family Tree, 2021",
+   "e": "🪨",
+   "a": [
+    6,
+    11
+   ],
+   "p": [
+    "minimax"
+   ],
+   "r": [
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    2
+   ],
+   "lang": "preveri",
+   "src": "v6",
+   "y": "Prazgodovinska družina Krud mora živeti skupaj s sodobnejšo družino Boljši.",
+   "q": "The Croods: Family Tree",
+   "s": [
+    {
+     "n": "TV spored Siol.net – Minimax",
+     "u": "https://tv-spored.siol.net/kanal/minimax"
+    }
+   ],
+   "en": {
+    "t": "The Croods: Family Tree",
+    "o": "The Croods: Family Tree, 2021",
+    "y": "The prehistoric Croods have to live together with the more modern Bettermans.",
+    "w": "Fast, loud slapstick."
+   },
+   "w": "Hiter, glasen slapstick.",
+   "al": [
+    "Krudovi - družinsko drevo."
+   ]
+  },
+  {
+   "t": "Lego Friends: The Next Chapter",
+   "o": "LEGO Friends: The Next Chapter, 2023",
+   "e": "🧱",
+   "a": [
+    6,
+    10
+   ],
+   "p": [
+    "minimax"
+   ],
+   "r": [
+    3,
+    3,
+    4,
+    3,
+    3,
+    3,
+    2
+   ],
+   "lang": "preveri",
+   "src": "v6",
+   "y": "Prijatelji v Heartlake Cityju odkrivajo svoje talente in rešujejo vsakdanje težave.",
+   "q": "LEGO Friends: The Next Chapter",
+   "s": [
+    {
+     "n": "TV spored Siol.net – Minimax",
+     "u": "https://tv-spored.siol.net/kanal/minimax"
+    }
+   ],
+   "en": {
+    "t": "LEGO Friends: The Next Chapter",
+    "o": "LEGO Friends: The Next Chapter, 2023",
+    "y": "Friends in Heartlake City discover their talents and solve everyday problems."
+   }
+  },
+  {
+   "t": "Mali šef",
+   "o": "The Boss Baby: Back in Business, 2018",
+   "e": "👶",
+   "a": [
+    6,
+    11
+   ],
+   "p": [
+    "minimax"
+   ],
+   "r": [
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    2
+   ],
+   "lang": "preveri",
+   "src": "v6",
+   "y": "Dojenček v obleki vodi podjetje Baby Corp in z bratom Timom rešuje norčave poslovne zaplete.",
+   "q": "The Boss Baby: Back in Business",
+   "s": [
+    {
+     "n": "TV spored Siol.net – Minimax",
+     "u": "https://tv-spored.siol.net/kanal/minimax"
+    }
+   ],
+   "en": {
+    "t": "The Boss Baby",
+    "o": "The Boss Baby: Back in Business, 2018",
+    "y": "A baby in a suit runs Baby Corp and solves zany business problems with his brother Tim.",
+    "w": "Fast pace and chaotic humour."
+   },
+   "w": "Hiter tempo in kaotičen humor.",
+   "al": [
+    "Mali šef – spet v akciji",
+    "Mali šef: Nazaj v zibki"
+   ]
+  },
+  {
+   "t": "Open Season: Call of Nature",
+   "o": "Open Season: Call of Nature, 2023",
+   "e": "🐻",
+   "a": [
+    6,
+    10
+   ],
+   "p": [
+    "minimax"
+   ],
+   "r": [
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    2
+   ],
+   "lang": "preveri",
+   "src": "v6",
+   "y": "Medved Boog in jelen Elliot s prijatelji v gozdu ter turisti na bližnjem kampu.",
+   "q": "Open Season: Call of Nature",
+   "s": [
+    {
+     "n": "TV spored Siol.net – Minimax",
+     "u": "https://tv-spored.siol.net/kanal/minimax"
+    }
+   ],
+   "en": {
+    "t": "Open Season: Call of Nature",
+    "o": "Open Season: Call of Nature, 2023",
+    "y": "Boog the bear and Elliot the deer with their forest friends and the tourists at a nearby campsite.",
+    "w": "Lively slapstick."
+   },
+   "w": "Živahen slapstick.",
+   "al": [
+    "Open Season - Call of Nature"
+   ]
+  },
+  {
+   "t": "Pogumni kužek Pat",
+   "o": "Pat the Dog, 2017",
+   "e": "🐕",
+   "a": [
+    5,
+    10
+   ],
+   "p": [
+    "minimax"
+   ],
+   "r": [
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    2
+   ],
+   "lang": "preveri",
+   "src": "v6",
+   "y": "Kuža Pat in njegov lastnik Lola doživljata smešne in nore pustolovščine.",
+   "q": "Pat the Dog",
+   "s": [
+    {
+     "n": "TV spored Siol.net – Minimax",
+     "u": "https://tv-spored.siol.net/kanal/minimax"
+    }
+   ],
+   "en": {
+    "t": "Pat the Dog",
+    "o": "Pat the Dog, 2017",
+    "y": "Pat the dog and his owner have funny, crazy adventures.",
+    "w": "Fast slapstick."
+   },
+   "w": "Hiter slapstick."
+  },
+  {
+   "t": "Sestri",
+   "o": "Les Sisters, 2017",
+   "e": "👭",
+   "a": [
+    6,
+    10
+   ],
+   "p": [
+    "minimax"
+   ],
+   "r": [
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    2
+   ],
+   "lang": "preveri",
+   "src": "v6",
+   "y": "Sestri Wendy in Marine se nenehno prepirata, a se imata rade. Po francoskem stripu.",
+   "q": "Les Sisters",
+   "s": [
+    {
+     "n": "TV spored Siol.net – Minimax",
+     "u": "https://tv-spored.siol.net/kanal/minimax"
+    }
+   ],
+   "en": {
+    "t": "The Sisters",
+    "o": "Les Sisters, 2017",
+    "y": "Sisters Wendy and Marine argue all the time but love each other. After a French comic.",
+    "w": "Lots of arguing and shouting."
+   },
+   "w": "Veliko prepirov in kričanja."
+  },
+  {
+   "t": "Zorrove zgodbe",
+   "o": "Zorro: The Chronicles, 2015",
+   "e": "🗡️",
+   "a": [
+    7,
+    12
+   ],
+   "p": [
+    "minimax"
+   ],
+   "r": [
+    3,
+    4,
+    3,
+    4,
+    3,
+    4,
+    3
+   ],
+   "lang": "preveri",
+   "src": "v6",
+   "y": "Mladi Diego kot Zorro brani prebivalce Los Angelesa pred krivico.",
+   "q": "Zorro: The Chronicles",
+   "s": [
+    {
+     "n": "TV spored Siol.net – Minimax",
+     "u": "https://tv-spored.siol.net/kanal/minimax"
+    }
+   ],
+   "en": {
+    "t": "Zorro: The Chronicles",
+    "o": "Zorro: The Chronicles, 2015",
+    "y": "Young Diego, as Zorro, defends the people of Los Angeles against injustice.",
+    "w": "Sword fights and combat."
+   },
+   "w": "Mečevanje in spopadi."
+  },
+  {
+   "t": "Skrivnostna ulica",
+   "o": "Mystery Lane",
+   "e": "🔎",
+   "a": [
+    7,
+    11
+   ],
+   "p": [
+    "minimax"
+   ],
+   "r": [
+    3,
+    3,
+    4,
+    3,
+    3,
+    3,
+    3
+   ],
+   "lang": "preveri",
+   "src": "v6",
+   "y": "Hrček detektiv s prijatelji razrešuje skrivnosti v mestecu, polnem čudnih pripetljajev. Francoska serija studia Hari.",
+   "q": "Mystery Lane",
+   "s": [
+    {
+     "n": "TV spored Siol.net – Minimax",
+     "u": "https://tv-spored.siol.net/kanal/minimax"
+    },
+    {
+     "n": "Hari Studios – Mystery Lane",
+     "u": "https://hari-studios.com/en/productions/mystery-lane"
+    }
+   ],
+   "en": {
+    "t": "Mystery Lane",
+    "o": "Mystery Lane",
+    "y": "A hamster detective and friends solve mysteries in a town full of odd happenings. French series by Studio Hari.",
+    "w": "Mildly spooky mysteries."
+   },
+   "w": "Rahlo strašljive skrivnosti."
+  },
+  {
+   "t": "BabyTV – oddaje za dojenčke",
+   "o": "kratki vložki kanala BabyTV",
+   "e": "🍼",
+   "a": [
+    0,
+    3
+   ],
+   "p": [
+    "babytv"
+   ],
+   "r": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    1
+   ],
+   "lang": "preveri",
+   "src": "v6",
+   "sl": 1,
+   "y": "Kratke oddaje in pesmice za dojenčke in malčke (npr. Zapri oči, Charlie in številke, Billy Bam Bam, Kiku doma). Počasne, nežne barve in glasba.",
+   "w": "Ocena velja za ves kanal. NIJZ in pediatri do 2. leta zaslonov ne priporočajo, do 5. leta pa največ 1 uro na dan v družbi odraslega.",
+   "q": "BabyTV",
+   "s": [
+    {
+     "n": "TV spored Siol.net – BabyTV",
+     "u": "https://tv-spored.siol.net/kanal/babytv"
+    }
+   ],
+   "ch": "BabyTV",
+   "en": {
+    "t": "BabyTV – shows for babies",
+    "o": "short BabyTV segments",
+    "y": "Short shows and songs for babies and toddlers (e.g. Close Your Eyes, Charlie and the Numbers, Billy Bam Bam). Slow, gentle colours and music.",
+    "w": "The rating covers the whole channel. Paediatricians recommend no screens before age 2 and at most 1 hour a day up to age 5, with an adult."
+   }
+  },
+  {
+   "t": "Pets Klub",
+   "o": "Petz Club, 2014",
+   "e": "🐾",
+   "a": [
+    4,
+    8
+   ],
+   "p": [
+    "minimax"
+   ],
+   "r": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    2
+   ],
+   "lang": "preveri",
+   "src": "v6",
+   "y": "Trije otroci in njihov pes iščejo izgubljene hišne ljubljenčke in jih vračajo lastnikom. Prijazne mini detektivske zgodbe.",
+   "q": "Petz Club",
+   "s": [
+    {
+     "n": "TV spored Siol.net – Minimax",
+     "u": "https://tv-spored.siol.net/kanal/minimax"
+    },
+    {
+     "n": "Wikipedia – Petz Club",
+     "u": "https://en.wikipedia.org/wiki/Petz_Club"
+    }
+   ],
+   "en": {
+    "t": "Petz Club",
+    "o": "Petz Club, 2014",
+    "y": "Three kids and their dog track down lost pets and return them to their owners. Gentle mini detective stories."
+   }
+  },
+  {
+   "t": "Nekoč so bili... predmeti",
+   "o": "Once Upon a Time... The Objects, 2023",
+   "e": "💡",
+   "a": [
+    6,
+    10
+   ],
+   "p": [
+    "minimax"
+   ],
+   "r": [
+    2,
+    3,
+    3,
+    2,
+    2,
+    2,
+    1
+   ],
+   "lang": "preveri",
+   "src": "v6",
+   "y": "Poučna serija iz družine Nekoč je bilo...: zgodovina vsakdanjih predmetov in izumov, razložena z mirno pripovedjo.",
+   "q": "Once Upon a Time... The Objects",
+   "s": [
+    {
+     "n": "TV spored Siol.net – Minimax",
+     "u": "https://tv-spored.siol.net/kanal/minimax"
+    },
+    {
+     "n": "Wikipedia – Once Upon a Time... The Objects",
+     "u": "https://en.wikipedia.org/wiki/Once_Upon_a_Time..._The_Objects"
+    }
+   ],
+   "en": {
+    "t": "Once Upon a Time... The Objects",
+    "o": "Once Upon a Time... The Objects, 2023",
+    "y": "Educational series from the Once Upon a Time... family: the history of everyday objects and inventions, calmly narrated."
+   }
+  },
+  {
+   "t": "Underdog in pasji branilci",
+   "o": "Underdog, 2024 (verjetno)",
+   "e": "🦸",
+   "a": [
+    6,
+    10
+   ],
+   "p": [
+    "minimax"
+   ],
+   "r": [
+    3,
+    4,
+    3,
+    4,
+    3,
+    4,
+    3
+   ],
+   "lang": "preveri",
+   "src": "v6",
+   "y": "Nerodni pasji superjunak s prijatelji brani mesto pred zlikovci. Smešna akcija.",
+   "q": "Underdog",
+   "s": [
+    {
+     "n": "TV spored Siol.net – Minimax",
+     "u": "https://tv-spored.siol.net/kanal/minimax"
+    },
+    {
+     "n": "Kidscreen – Underdog",
+     "u": "https://kidscreen.com/?p=214983"
+    }
+   ],
+   "en": {
+    "t": "Underdog",
+    "o": "Underdog, 2024 (verjetno)",
+    "y": "A clumsy superhero dog and friends defend the city from villains. Funny action.",
+    "w": "Approximate rating: the series' identity (probably the 2024 Underdog) is not confirmed."
+   },
+   "sl": 1,
+   "w": "Približna ocena: istovetnost serije (verjetno nova Underdog iz 2024) ni potrjena."
+  },
+  {
+   "t": "Karters",
+   "o": "Karters, 2024",
+   "e": "🏎️",
+   "a": [
+    4,
+    8
+   ],
+   "p": [
+    "boomerang"
+   ],
+   "r": [
+    3,
+    3,
+    3,
+    4,
+    3,
+    4,
+    2
+   ],
+   "lang": "preveri",
+   "src": "v6",
+   "y": "Tri dekleta in fant z gokarti raziskujejo čarobno deželo Unicornia in rešujejo čarobne živalce.",
+   "q": "Karters",
+   "s": [
+    {
+     "n": "TV spored Siol.net – Boomerang",
+     "u": "https://tv-spored.siol.net/kanal/boomerang"
+    },
+    {
+     "n": "European Animation Journal – Karters",
+     "u": "https://www.europeananimationjournal.com/2024/10/23/a-master-toy-line-for-animated-series-karters"
+    }
+   ],
+   "en": {
+    "t": "Karters",
+    "o": "Karters, 2024",
+    "y": "Three girls and a boy explore the magical land of Unicornia in go-karts, rescuing magical pets.",
+    "w": "Races and a fast pace."
+   },
+   "w": "Dirke in hiter tempo."
+  },
+  {
+   "t": "Pogubljenčki",
+   "o": "The Doomies, 2026 (verjetno)",
+   "e": "👹",
+   "a": [
+    9,
+    13
+   ],
+   "p": [
+    "disneych"
+   ],
+   "r": [
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4
+   ],
+   "lang": "preveri",
+   "src": "v6",
+   "y": "Prijatelja Bobby in Romy lovita pošasti v francoskem obmorskem mestecu in po nesreči odpreta prehod v podzemlje.",
+   "q": "The Doomies",
+   "s": [
+    {
+     "n": "TV spored Siol.net – Disney Channel",
+     "u": "https://tv-spored.siol.net/kanal/disney"
+    },
+    {
+     "n": "Disney+ Press – The Doomies",
+     "u": "https://press.disneyplus.com/news/disney-plus-animated-series-the-doomies-premieres-june-26"
+    }
+   ],
+   "en": {
+    "t": "The Doomies",
+    "o": "The Doomies, 2026 (verjetno)",
+    "y": "Friends Bobby and Romy hunt monsters in a French seaside town and accidentally open a portal to the underworld.",
+    "w": "Scary monsters — the creators call it a horror for kids. Not for bedtime. The Slovenian title match is not confirmed."
+   },
+   "sl": 1,
+   "w": "Strašljive pošasti — avtorji jo opisujejo kot grozljivko za otroke. Ni za pred spanjem. Ujemanje slovenskega naslova ni potrjeno."
+  },
+  {
+   "t": "JimJam – druge oddaje",
+   "o": "ostale oddaje kanala JimJam",
+   "e": "🧸",
+   "a": [
+    2,
+    6
+   ],
+   "p": [
+    "jimjam"
+   ],
+   "r": [
+    2,
+    3,
+    3,
+    3,
+    2,
+    3,
+    2
+   ],
+   "lang": "preveri",
+   "src": "v6",
+   "y": "Približna ocena za oddaje kanala JimJam, ki jih še nismo ocenili posebej (npr. Bobi in Pika, Kaja, Juhuji!, Tomica in prijatelji, Žiga). JimJam predvaja risanke za predšolske otroke, večinoma umirjene.",
+   "q": "JimJam",
+   "s": [
+    {
+     "n": "TV spored Siol.net – JimJam",
+     "u": "https://tv-spored.siol.net/kanal/jimjam"
+    }
+   ],
+   "en": {
+    "t": "JimJam – other shows",
+    "o": "ostale oddaje kanala JimJam",
+    "y": "Approximate rating for JimJam shows we have not rated one by one yet. JimJam shows preschool cartoons, mostly calm.",
+    "w": "The rating is for the channel, not a single show."
+   },
+   "sl": 1,
+   "w": "Ocena velja za kanal, ne za posamezno oddajo.",
+   "ch": "JimJam"
+  },
+  {
+   "t": "Mali glodavčki",
+   "o": "Baby Lemmings (verjetno)",
+   "e": "🐹",
+   "a": [
+    3,
+    6
+   ],
+   "p": [
+    "boomerang"
+   ],
+   "r": [
+    3,
+    3,
+    1,
+    3,
+    3,
+    3,
+    2
+   ],
+   "lang": "preveri",
+   "src": "v6",
+   "sl": 1,
+   "q": "Baby Lemmings",
+   "y": "Verjetno predšolska serija Baby Lemmings studia Hari: glodavčki iz Grizzyja kot dojenčki, v nežnejšem slapsticku brez besed.",
+   "w": "Približna ocena: ujemanje naslova ni potrjeno.",
+   "s": [
+    {
+     "n": "TV spored Siol.net – Boomerang",
+     "u": "https://tv-spored.siol.net/kanal/boomerang"
+    },
+    {
+     "n": "AWN – Baby Lemmings",
+     "u": "https://awn.com/news/hari-greenlights-3dcg-animated-preschool-series-baby-lemmings"
+    }
+   ],
+   "en": {
+    "t": "Baby Lemmings (probably)",
+    "o": "Baby Lemmings",
+    "y": "Probably Studio Hari's preschool series Baby Lemmings: the lemmings from Grizzy as babies, in gentler wordless slapstick.",
+    "w": "Approximate rating: the title match is not confirmed."
+   }
+  },
+  {
+   "t": "Hotel za male živali",
+   "o": "Pet Hotel (verjetno)",
+   "e": "🏨",
+   "a": [
+    3,
+    7
+   ],
+   "p": [
+    "minimax"
+   ],
+   "r": [
+    2,
+    3,
+    3,
+    3,
+    2,
+    3,
+    2
+   ],
+   "lang": "preveri",
+   "src": "v6",
+   "sl": 1,
+   "q": "Pet Hotel",
+   "y": "Verjetno serija Pet Hotel: dve mački, pes in morski prašiček živijo v majhnem hotelu za živali. Kratke, prijazne zgodbe.",
+   "w": "Približna ocena: ujemanje naslova ni potrjeno.",
+   "s": [
+    {
+     "n": "TV spored Siol.net – Minimax",
+     "u": "https://tv-spored.siol.net/kanal/minimax"
+    },
+    {
+     "n": "C21 Media – Pet Hotel",
+     "u": "https://www.c21media.net/marketplace/tencentvideo/pet-hotel/18710"
+    }
+   ],
+   "en": {
+    "t": "Pet Hotel (probably)",
+    "o": "Pet Hotel",
+    "y": "Probably the series Pet Hotel: two cats, a dog and a guinea pig live in a tiny pet hotel. Short, gentle stories.",
+    "w": "Approximate rating: the title match is not confirmed."
    }
   }
  ],

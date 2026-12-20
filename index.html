@@ -434,7 +434,7 @@ sl:{title:"Kaj naj gleda otrok?",doc:"Kaj naj gleda otrok",
  sAlani:"Alani (alaniroots.com)",sCSM:"Vsebina in starost",sProv:"Ocena ponudnika",sOffer:"Ponudba",
  sEdit:"🔬 Ocena dražljajev in primernost pred spanjem: uredniška presoja po <a href=\"#kako\">merilih spodaj</a>, ne strokovna ocena",
  sOrig:o=>`✍️ Izvor vnosa: ${o}; podatki niso preverjeni vsak posebej`,
- ORIG:{v1:"prvi izbor",v2:"razširjen izbor, december 2026",v3:"razširjen izbor, december 2026",v4:"po ponudbi RTV 365, VOYO in katalogu Alani, december 2026",v5:"dopolnjeno po katalogu Alani in Slovenskem filmskem arhivu, december 2026"},
+ ORIG:{v1:"prvi izbor",v2:"razširjen izbor, december 2026",v3:"razširjen izbor, december 2026",v4:"po ponudbi RTV 365, VOYO in katalogu Alani, december 2026",v5:"dopolnjeno po katalogu Alani in Slovenskem filmskem arhivu, december 2026",v6:"po TV sporedu otroških kanalov (Siol.net), december 2026"},
  ALANI:{"stran risanke":"stran risanke","omenjena v katalogu":"omenjena v katalogu","v katalogu označena kot visoka stimulacija":"v katalogu označena kot zelo stimulativna"},
  DIM:[["Zvočni učinki","Bumi, piski, sirene, eksplozije in drugi nenadni zvoki. 1 = redki in mehki, 5 = skoraj neprekinjeni."],["Glasba in hrup v ozadju","Ali glasba teče ves čas in kako glasna je pod govorom. 1 = tišina ali mirna glasba, 5 = stalna glasna podlaga."],["Količina govora","Koliko besed na minuto mora otrok predelati. 1 = brez besed, 5 = neprekinjeno govorjenje ali kričanje v zaslon."],["Vizualna nasičenost","Količina barv, predmetov in gibanja hkrati v kadru. 1 = preprosto, mehke barve, 5 = polno, neonsko."],["Kontrasti in bliskanje","Ostri prehodi med svetlim in temnim, utripanje, svetlobni učinki. 1 = mehko, 5 = pogosti bliski."],["Dinamičnost animacije","Hitrost rezov in gibanja kamere. 1 = dolgi mirni kadri, 5 = rez vsakih nekaj sekund, nenehna akcija."],["Napetost in nasilje","Strašni liki, spopadi, nevarnost. 1 = brez, 5 = pogosti spopadi ali strah."]],
  CR:[["slo","🇸🇮 Slovenščina"],["ads","📢 Brez oglasov"],["kid","🔒 Otroški profil in nadzor"],["auto","⏭️ Brez samodejnega predvajanja"],["price","💰 Cena"],["calm","🌿 Mirnost ponudbe"]],
@@ -481,7 +481,7 @@ en:{title:"What should my child watch?",doc:"What should my child watch",
  sAlani:"Alani (alaniroots.com)",sCSM:"Content and age",sProv:"Provider rating",sOffer:"Availability",
  sEdit:"🔬 Stimulation rating and bedtime suitability: editorial judgement based on the <a href=\"#kako\">criteria below</a>, not an expert assessment",
  sOrig:o=>`✍️ Entry origin: ${o}; data not verified individually`,
- ORIG:{v1:"first selection",v2:"extended selection, December 2026",v3:"extended selection, December 2026",v4:"from the RTV 365, VOYO and Alani catalogues, December 2026",v5:"added from the Alani catalogue and Slovenian Film Archive, December 2026"},
+ ORIG:{v1:"first selection",v2:"extended selection, December 2026",v3:"extended selection, December 2026",v4:"from the RTV 365, VOYO and Alani catalogues, December 2026",v5:"added from the Alani catalogue and Slovenian Film Archive, December 2026",v6:"from children's TV channel schedules (Siol.net), December 2026"},
  ALANI:{"stran risanke":"cartoon page","omenjena v katalogu":"mentioned in the catalogue","v katalogu označena kot visoka stimulacija":"marked as highly stimulating in the catalogue"},
  DIM:[["Sound effects","Bangs, beeps, sirens, explosions and other sudden sounds. 1 = rare and soft, 5 = almost constant."],["Background music and noise","Whether music plays all the time and how loud it is under speech. 1 = silence or calm music, 5 = constant loud soundtrack."],["Amount of speech","How many words per minute the child has to process. 1 = no words, 5 = non-stop talking or shouting at the screen."],["Visual busyness","How many colours, objects and movements are in the frame at once. 1 = simple, soft colours, 5 = packed, neon."],["Contrast and flashing","Sharp light–dark transitions, blinking, light effects. 1 = soft, 5 = frequent flashes."],["Animation pace","Speed of cuts and camera movement. 1 = long calm shots, 5 = a cut every few seconds, constant action."],["Tension and violence","Scary characters, fights, danger. 1 = none, 5 = frequent fights or fear."]],
  CR:[["slo","🇸🇮 Slovenian language"],["ads","📢 No ads"],["kid","🔒 Kids' profile and controls"],["auto","⏭️ No autoplay"],["price","💰 Price"],["calm","🌿 Calmness of the offer"]],
@@ -533,7 +533,7 @@ const enc=encodeURIComponent,gs=(k,q)=>"https://www.google.com/search?q="+enc(`s
 const SRCH={netflix:q=>"https://www.netflix.com/search?q="+enc(q),disney:q=>"https://www.disneyplus.com/search?q="+enc(q)};
 const DIRECT={rtv:/^https:\/\/ziv-zav\.rtvslo\.si\/(predvajaj|oddaja)\//,voyo:/^https:\/\/voyo\.si\/(serija|film|serije|filmi)\//};
 // direct link to the cartoon on the platform: explicit d.pu[k], a matching source page, else the platform's search for that title
-const link=(d,k)=>{if(d.pu&&d.pu[k])return d.pu[k];if(k=="yt")return d.u||yt(d.ytq||d.t);if(k=="radio")return P[k].u;
+const link=(d,k)=>{if(d.pu&&d.pu[k])return d.pu[k];if(k=="yt")return d.u||yt(d.ytq||d.t);if(k=="radio"||P[k].tv)return P[k].u;
  const m=DIRECT[k]&&(d.s||[]).find(x=>DIRECT[k].test(x.u));if(m)return m.u;
  const intl=P[k].g=="Pretočne platforme"||P[k].g=="Tuji TV kanali";const q=(d.pq&&d.pq[k])||(intl?bare(d):d.t);
  return SRCH[k]?SRCH[k](q):gs(k,q)};
@@ -675,18 +675,19 @@ setView(VW);
 renderStatic();draw();
 // live TV schedule (spored.json is refreshed by a GitHub Action from the public RTV schedule)
 {const nz=s=>s.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"").replace(/[^a-z0-9]+/g,"");
- const MT={};for(const d of D){MT[nz(d.t)]=d;for(const v of [...Object.values(d.pq||{}),...(d.al||[])])MT[nz(v)]=d}
+ const MT={},CHM={};for(const d of D){MT[nz(d.t)]=d;for(const v of [...Object.values(d.pq||{}),...(d.al||[])])MT[nz(v)]=d;if(d.ch)CHM[d.ch]=d}
+ const M=x=>MT[nz(x.name)]||CHM[x.ch];const NM=(x,d)=>esc(d&&!d.ch?L(d,"t"):x.name);
  let SP=null;const tz={timeZone:"Europe/Ljubljana"},hm=x=>new Date(x).toLocaleTimeString("sl-SI",{...tz,hour:"2-digit",minute:"2-digit"}),day=x=>new Date(x).toLocaleDateString("sv-SE",tz);
  const RTVCH=["TV SLO 1","TV SLO 2"],CHO=["TV SLO 1","TV SLO 2","Minimax","JimJam","BabyTV","Disney Channel","Cartoon Network","Boomerang"];
  const lvl=d=>d?(d.m>=4?"lo":d.m==3?"md":"hi"):"";
  const sum=d=>d?`<span class="st" aria-label="${t("calmA")(d.m)}">${"★".repeat(d.m)}</span>${bed(d)}`:`<span class="nr">${t("airNR")}</span>`;
- const row=(x,today,now)=>{const d=MT[nz(x.name)],ps=Date.parse(x.end)<=now,on=!ps&&Date.parse(x.start)<=now;
-  const inner=`<time>${hm(x.start)}</time><span><span class="nm">${esc(d?L(d,"t"):x.name)}</span>${x.ep?`<span class="ep">${esc(x.ep)}</span>`:""}</span><span class="rt">${on?`<span class="live">${t("airLive")}</span>`:ps?`<span class="nr">${t("airPast")}</span>`:""}${sum(d)}</span>`;
+ const row=(x,today,now)=>{const d=M(x),ps=Date.parse(x.end)<=now,on=!ps&&Date.parse(x.start)<=now;
+  const inner=`<time>${hm(x.start)}</time><span><span class="nm">${NM(x,d)}</span>${x.ep?`<span class="ep">${esc(x.ep)}</span>`:""}</span><span class="rt">${on?`<span class="live">${t("airLive")}</span>`:ps?`<span class="nr">${t("airPast")}</span>`:""}${sum(d)}</span>`;
   const cl=`it${ps?" past":""}${on?" now":""}`;
   return d?`<button class="${cl}" data-s="${d.slug}" title="${esc(x.desc||"")}">${inner}</button>`:`<div class="${cl}" title="${esc(x.desc||"")}">${inner}</div>`};
  let TAB="now",CALM=false;
  window.air=()=>{const el=$("air");if(!SP||!SP.items||!SP.items.length){el.innerHTML="";return}
-  const now=Date.now(),today=day(now),ok=x=>!CALM||MT[nz(x.name)]?.calm;
+  const now=Date.now(),today=day(now),ok=x=>!CALM||M(x)?.calm;
   const A=SP.items.filter(x=>day(x.start)>=today&&ok(x));
   const chs=[...new Set(SP.items.map(x=>x.ch))].sort((a,b)=>(CHO.indexOf(a)+99)%99-(CHO.indexOf(b)+99)%99||a.localeCompare(b));
   if(TAB!="now"&&!chs.includes(TAB))TAB="now";
@@ -694,10 +695,10 @@ renderStatic();draw();
   let body="";
   if(TAB=="now"){
    const tiles=chs.map(c=>A.filter(x=>x.ch==c&&Date.parse(x.end)>now)).filter(xs=>xs.length).sort((a,b)=>(Date.parse(a[0].start)>now)-(Date.parse(b[0].start)>now)).map(xs=>{const c=xs[0].ch;
-    const x=xs[0],on=Date.parse(x.start)<=now,d=MT[nz(x.name)],n=xs[1],dn=n&&MT[nz(n.name)];
+    const x=xs[0],on=Date.parse(x.start)<=now,d=M(x),n=xs[1],dn=n&&M(n);
     const pc=on?Math.min(100,Math.round((now-Date.parse(x.start))/(Date.parse(x.end)-Date.parse(x.start))*100)):0;
     const tag=d?"button":"div";
-    return `<${tag} class="tile ${lvl(d)}"${d?` data-s="${d.slug}"`:""} title="${esc(x.desc||"")}"><span class="tch"><span>${esc(c)}</span><span>${on?`${hm(x.start)}–${hm(x.end)}`:`${day(x.start)!=today?t("airTom")+" ":""}${t("airAt")} ${hm(x.start)}`}</span></span><span class="tnm">${esc(d?L(d,"t"):x.name)}</span>${on?`<span class="bar"><i style="width:${pc}%"></i></span>`:""}<span class="tsum">${sum(d)}</span>${n?`<span class="tnx">${t("airThen")} ${hm(n.start)} · ${esc(dn?L(dn,"t"):n.name)}${dn?" "+"★".repeat(dn.m):""}</span>`:""}</${tag}>`}).filter(Boolean);
+    return `<${tag} class="tile ${lvl(d)}"${d?` data-s="${d.slug}"`:""} title="${esc(x.desc||"")}"><span class="tch"><span>${esc(c)}</span><span>${on?`${hm(x.start)}–${hm(x.end)}`:`${day(x.start)!=today?t("airTom")+" ":""}${t("airAt")} ${hm(x.start)}`}</span></span><span class="tnm">${NM(x,d)}</span>${on?`<span class="bar"><i style="width:${pc}%"></i></span>`:""}<span class="tsum">${sum(d)}</span>${n?`<span class="tnx">${t("airThen")} ${hm(n.start)} · ${NM(n,dn)}${dn?" "+"★".repeat(dn.m):""}</span>`:""}</${tag}>`}).filter(Boolean);
    body=tiles.length?`<div class="tiles">${tiles.join("")}</div>`:`<p class="nr">${t(CALM?"airNoCalm":"airNone")}</p>`;
   }else{
    const xs=A.filter(x=>x.ch==TAB&&(RTVCH.includes(TAB)||Date.parse(x.end)>now)),td=xs.filter(x=>day(x.start)==today),tm=xs.filter(x=>day(x.start)>today);
