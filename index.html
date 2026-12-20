@@ -272,8 +272,15 @@ main{padding:18px 0 34px}
 .psrc a{font-weight:800}
 .srcs{background:var(--card);border:2.5px solid var(--ink);border-radius:22px;padding:16px 20px;max-width:820px;box-shadow:0 5px 0 var(--grape)}
 .srcs h2{font-size:clamp(24px,4vw,32px);margin-bottom:10px}
+.fold>summary{list-style:none;display:flex;align-items:center;justify-content:space-between;gap:12px;cursor:pointer;min-height:44px}
+.fold>summary::-webkit-details-marker{display:none}
+.fold>summary h2{margin:0!important}
+.fold>summary::after{content:"▾";font-size:26px;font-weight:800;transition:transform .2s;flex:none}
+.fold[open]>summary::after{transform:rotate(180deg)}
+.fold[open]>summary{margin-bottom:12px}
+.crit .fold>summary,.crit .fold>summary::after{color:light-dark(#fff,#1b1830)!important}
 .srcs ul{margin:0;padding-left:20px;display:grid;gap:6px;font-size:15px}
-.crit{background:var(--deep);color:var(--bg);padding:36px 0;border-radius:36px 36px 0 0}
+.crit{background:var(--deep);color:var(--bg);padding:22px 0;border-radius:36px 36px 0 0}
 .crit h2{color:light-dark(#fff,#1b1830);margin-bottom:16px}
 .cg{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:14px}
 .cr{background:var(--bg);color:var(--ink);border-radius:20px;padding:16px;border:2.5px solid var(--ink)}
@@ -404,15 +411,16 @@ footer .wrap{border-top:2px dashed currentColor;padding-top:16px}
 </section>
 
 <section class="wrap" style="padding:0 18px 34px">
-  <div class="srcs"><h2 data-i="srcH"></h2><ul data-i="srcL"></ul></div>
+  <details class="srcs fold" id="viri"><summary><h2 data-i="srcH"></h2></summary><ul data-i="srcL"></ul></details>
 </section>
 
 <section class="crit" id="kako">
   <div class="wrap">
-    <h2 data-i="critH"></h2>
+    <details class="fold" id="kakoD"><summary><h2 data-i="critH"></h2></summary>
     <div class="cg" data-i="critC"></div>
     <div class="dl" id="dl"></div>
     <p class="legend" data-i="legend"></p>
+    </details>
   </div>
 </section>
 <div class="toast" id="toast" role="status"></div>
@@ -846,6 +854,9 @@ if(S.run&&leftMs()<=0){commit();S={age:S.age};save()}
 if(S.run)lock(true);
 tick();
 }
+{const op=h=>{const m={"#kako":"kakoD","#viri":"viri"}[h];if(m)$(m).open=true};
+addEventListener("click",e=>{const a=e.target.closest('a[href^="#"]');if(a)op(a.getAttribute("href"))},true);
+addEventListener("hashchange",()=>op(location.hash));op(location.hash);}
 </script>
 </body>
 </html>
