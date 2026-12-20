@@ -228,6 +228,69 @@ main{padding:18px 0 34px}
 .legend{margin-top:18px;max-width:780px;font-size:15px;color:light-dark(#fff,#1b1830)}
 footer{background:var(--deep);color:light-dark(#e8e1ff,#3a3460);padding:0 0 80px;font-size:14px}
 footer .wrap{border-top:2px dashed currentColor;padding-top:16px}
+
+/* cards v2 */
+.c{--cc:var(--sky);background:var(--card);border:2px solid color-mix(in srgb,var(--ink) 75%,transparent);border-radius:20px;padding:0 16px 14px;display:flex;flex-direction:column;gap:9px;box-shadow:0 4px 0 var(--cc);animation:pop .25s ease-out both}
+.c.lo{--cc:var(--mint)}.c.md{--cc:var(--sun)}.c.hi{--cc:var(--pink)}
+.hd{margin:0 -16px;padding:12px 12px 10px 16px;border-radius:18px 18px 0 0;background:color-mix(in srgb,var(--cc) 20%,var(--card));display:flex;gap:12px;align-items:center}
+.em{width:46px;height:46px;font-size:25px;border-width:2px}
+.c h3{font-size:21px}
+.chev{display:none}
+.sum{display:flex;flex-wrap:wrap;align-items:center;gap:4px 10px;font-size:13px;font-weight:800}
+.sum .stars{font-size:18px;letter-spacing:1px;color:#f5a400}.sum .stars i{font-style:normal;color:var(--line)}
+.sum .mood{color:var(--mute)}
+.bc{border-radius:999px;padding:2px 10px;font-size:12px;font-weight:800;white-space:nowrap}
+.bc.yes{background:color-mix(in srgb,var(--mint) 30%,var(--card))}.bc.mid{background:color-mix(in srgb,var(--sun) 35%,var(--card))}.bc.no{background:color-mix(in srgb,var(--hot) 22%,var(--card))}
+.body{display:flex;flex-direction:column;gap:9px;flex:1}
+.why{font-size:13px!important;color:var(--mute);font-weight:700}
+.warn{background:none!important;padding:0!important;color:var(--hot);font-size:14px!important}
+.where{margin-top:auto;padding-top:8px;border-top:2px dashed var(--line);gap:6px}
+.pps{display:flex;flex-wrap:wrap;gap:6px}
+.pp{display:inline-flex;align-items:center;gap:6px;text-decoration:none;color:var(--ink);font-weight:800;font-size:13px;border:2px solid var(--line);border-radius:999px;padding:3px 4px 3px 10px;min-height:34px}
+.pp:hover{border-color:var(--ink)}
+.pp span:first-child::before{content:"";display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:6px;background:var(--pc)}
+.pp .pr{font-size:11px;padding:2px 8px}
+.share{width:34px;height:34px;font-size:15px}
+/* list view */
+.view{display:flex;border:2px solid var(--ink);border-radius:12px;overflow:hidden;align-self:center}
+.view button{border:0;background:var(--card);padding:4px 12px;min-height:38px;font-weight:800;font-size:14px;cursor:pointer}
+.view button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+.grid.lv{grid-template-columns:1fr;gap:8px}
+.lv .c{padding:0 14px;gap:0;box-shadow:none;border-left:7px solid var(--cc);cursor:pointer;animation:none}
+.lv .hd{background:none;margin:0 -14px;padding:8px 10px 2px 12px}
+.lv .em{width:34px;height:34px;font-size:19px;border-width:1.5px}
+.lv .hd{gap:10px}
+.lv .c h3{font-size:18px}
+.lv .o{display:none}
+.lv .sum .mood{display:none}
+.lv .sum{padding:0 0 8px 44px}
+.lv .tags,.lv .body{display:none}
+.lv .c.open{cursor:auto;padding-bottom:12px}
+.lv .c.open .tags,.lv .c.open .body{display:flex}.lv .c.open .tags{padding:0 0 8px}
+.lv .c.open .o{display:block}
+.lv .chev{display:block;color:var(--mute);transition:transform .2s}.lv .c.open .chev{transform:rotate(180deg)}
+.lv .share{display:none}.lv .c.open .share{display:grid}
+.lhead{align-items:center}
+/* header v2 */
+.note{display:block;text-align:center}
+.note summary{cursor:pointer;font-weight:800;color:var(--deep);list-style:none;min-height:32px}
+.note summary::-webkit-details-marker{display:none}
+.note p{margin:6px 0 0;text-align:left}
+.pk .pt{background:color-mix(in srgb,#2b2350 12%,var(--card))!important}
+@media (max-width:700px){
+ header.wrap{padding:44px 16px 10px}
+ .tv{width:60px}
+ header h1{font-size:30px}
+ header p{font-size:14px}
+ .deco{display:none}
+ .srch{margin-top:12px}
+ .pick{padding:14px}.pick h2{font-size:22px;margin-bottom:10px}.pk{gap:8px}
+ .pk button{padding:10px 14px;border-radius:14px}.pk b{font-size:18px}.pk span{font-size:13px}
+ .lhead .cnt{font-size:18px}
+ .lv .sum{padding-left:0}
+ .pk{grid-template-columns:1fr}.pk span{display:none}.pk button{flex-direction:row;align-items:center;min-height:48px;padding:8px 14px}
+ .lang button{min-height:32px;padding:2px 10px}
+}
 </style>
 </head>
 <body>
@@ -241,7 +304,7 @@ footer .wrap{border-top:2px dashed currentColor;padding-top:16px}
   <h1 id="ttl"></h1>
   <p data-i="sub"></p>
   <div class="srch"><span aria-hidden="true">🔎</span><input id="q" type="search" autocomplete="off"></div>
-  <p class="note" data-i="note"></p>
+  <details class="note"><summary data-i="noteS"></summary><p data-i="note"></p></details>
 </header>
 
 <section class="ctl" id="ctl">
@@ -267,9 +330,9 @@ footer .wrap{border-top:2px dashed currentColor;padding-top:16px}
 </section>
 
 <main class="wrap">
-  <div class="pick" id="pick" hidden><h2 data-i="pickH"></h2><div class="pk"><button data-m="r"><b data-i="byR"></b><span data-i="pickR"></span></button><button data-m="p"><b data-i="byP"></b><span data-i="pickP"></span></button></div></div>
+  <div class="pick" id="pick" hidden><h2 data-i="pickH"></h2><div class="pk"><button data-m="r"><b data-i="byR"></b><span data-i="pickR"></span></button><button data-m="p"><b data-i="byP"></b><span data-i="pickP"></span></button><button data-m="t" class="pt"><b data-i="tonight"></b><span data-i="pickT"></span></button></div></div>
   <div id="banner"></div>
-  <div class="lhead"><p class="cnt" id="cnt">…</p><p class="upd" id="upd"></p></div>
+  <div class="lhead"><div><p class="cnt" id="cnt">…</p><p class="upd" id="upd"></p></div><div class="view" role="group"><button data-v="grid" aria-pressed="true"><span aria-hidden="true">▦</span> <span data-i="vGrid"></span></button><button data-v="list" aria-pressed="false"><span aria-hidden="true">☰</span> <span data-i="vList"></span></button></div></div>
   <div class="grid" id="list"></div>
   <details class="rev" id="rev" hidden><summary data-i="revH"></summary><p style="margin:6px 0 0;font-size:14px;color:var(--mute)" data-i="revP"></p><ul id="revl"></ul></details>
 </main>
@@ -302,13 +365,13 @@ footer .wrap{border-top:2px dashed currentColor;padding-top:16px}
 <script>
 const I18N={
 sl:{title:"Kaj naj gleda otrok?",doc:"Kaj naj gleda otrok",
- sub:"Mirne in kakovostne risanke — nove, tiste s TV-ja in tiste, ob katerih smo odraščali — z oceno mirnosti, primernostjo pred spanjem in podatkom, kje jih gledati.",
+ sub:"Mirne risanke za otroke: ocena mirnosti, primernost pred spanjem in kje jih gledati.",noteS:"ℹ️ Kako so risanke ocenjene?",
  search:"Poišči, npr. Pokémon",searchL:"Išči risanko",
  note:"<b>Pošteno:</b> uradnega seznama risank, ki bi jih »odobrili psihologi«, v Sloveniji ni. Ocene so uredniška presoja po merilih slovenskih strokovnjakov (NIJZ, razvojna psihologija, pediatri), opisanih <a href=\"#kako\">na dnu strani</a>. Ponudba se spreminja, zato jo preverite pri ponudniku.",
- filters:"🎛️ Filtri",byR:"🎬 Po risankah",byP:"📺 Po ponudnikih",tonight:"🌙 Za nocoj",share:"Deli risanko",copied:"Povezava je kopirana 📋",clear:"✖ <span class=\"ct\">Počisti</span>",
+ filters:"🎛️ Filtri",byR:"🎬 Po risankah",byP:"📺 Po ponudnikih",tonight:"🌙 Za nocoj",vGrid:"Kartice",vList:"Seznam",share:"Deli risanko",copied:"Povezava je kopirana 📋",clear:"✖ <span class=\"ct\">Počisti</span>",
  lAge:"🎂 Starost",ageOn:"upoštevaj",lBed:"🌙 Pred spanjem",bYes:"🌙 Primerno",bMid:"☀️ Raje podnevi",bNo:"🚫 Ni primerno",
  lEra:"📅 Obdobje",eOld:"📼 Klasike",eNew:"✨ Novejše",lPrice:"💶 Cena",free:"🎁 Samo brezplačno",lProv:"📺 Ponudniki",
- pickH:"Kako želite izbirati?",pickR:"Starost, primernost pred spanjem, klasike ali novejše risanke",pickP:"Kje gledate: RTV 365, Netflix, YouTube … z oceno vsakega ponudnika",
+ pickH:"Kako želite izbirati?",pickT:"Takoj mirne risanke, primerne pred spanjem",pickR:"Starost, primernost pred spanjem, klasike ali novejše risanke",pickP:"Kje gledate: RTV 365, Netflix, YouTube … z oceno vsakega ponudnika",
  revH:"🆕 Novo najdeno, čaka na oceno",revP:"Te risanke še nimajo ocene dražljajev.",
  progH:"📺 Ponudniki in njihove ocene",backF:"⬆ Nazaj na filtre",
  progP:"Vsak ponudnik je ocenjen posebej, od 1 do 5, po šestih merilih. »Mirnost ponudbe« je povprečna mirnost risank s te strani, ki jih ponudnik predvaja. Kjer podatka nismo našli, piše »ni podatka« in merilo ne šteje v skupno oceno. Cene se lahko spremenijo.",
@@ -335,7 +398,7 @@ sl:{title:"Kaj naj gleda otrok?",doc:"Kaj naj gleda otrok",
  calmA:m=>`Mirnost ${m} od 5`,
  bedY:"🌙 Primerno pred spanjem",bedYa:"brez zaslona, mirno poslušanje",bedYv:"mirno, počasen tempo",bedM:"☀️ Raje podnevi",bedN:"🚫 Ni za pred spanjem",
  WHY:["glasni zvoki","stalna glasna glasba","veliko govora","prenatrpana slika","bliskanje","hiter tempo","napetost ali spopadi"],
- whyFast:"tempo je za umirjanje prehiter",whyLate:"premalo umirjeno za večer",
+ whyL:"Zakaj ne zvečer:",BC:{yes:"🌙 Pred spanjem",mid:"☀️ Raje podnevi",no:"🚫 Ne pred spanjem"},whyFast:"tempo je za umirjanje prehiter",whyLate:"premalo umirjeno za večer",
  where:"Kje gledati",rateT:"Ocena ponudnika",more:"Več: dražljaji in viri",dimH:"Ocena dražljajev",srcH2:"Viri",audioOnly:"Zvočna vsebina — slike ni.",
  sAlani:"Alani (alaniroots.com)",sCSM:"Vsebina in starost",sProv:"Ocena ponudnika",sOffer:"Ponudba",
  sEdit:"🔬 Ocena dražljajev in primernost pred spanjem: uredniška presoja po <a href=\"#kako\">merilih spodaj</a>, ne strokovna ocena",
@@ -348,13 +411,13 @@ sl:{title:"Kaj naj gleda otrok?",doc:"Kaj naj gleda otrok",
  onProv:n=>`Risanke pri tem ponudniku (${n})`,showOnly:n=>`Pokaži samo risanke pri ponudniku ${n}`,srcs:"📚 Viri:",noSrc:"uradnih podatkov o ponudniku nismo našli.",
  loadErr:"Podatkov ni bilo mogoče naložiti — osvežite stran."},
 en:{title:"What should my child watch?",doc:"What should my child watch",
- sub:"Calm, quality cartoons — new ones, ones from TV and the ones we grew up with — rated for calmness and bedtime suitability, with where to watch them in Slovenia.",
+ sub:"Calm cartoons for children: calmness rating, bedtime suitability and where to watch them in Slovenia.",noteS:"ℹ️ How are cartoons rated?",
  search:"Search, e.g. Pokémon",searchL:"Search for a cartoon",
  note:"<b>To be fair:</b> there is no official list of cartoons 'approved by psychologists' in Slovenia. The ratings are an editorial judgement based on criteria from Slovenian experts (NIJZ, developmental psychology, paediatricians), described <a href=\"#kako\">at the bottom of the page</a>. Availability changes, so check with the provider.",
- filters:"🎛️ Filters",byR:"🎬 By cartoon",byP:"📺 By provider",tonight:"🌙 For tonight",share:"Share this cartoon",copied:"Link copied 📋",clear:"✖ <span class=\"ct\">Clear</span>",
+ filters:"🎛️ Filters",byR:"🎬 By cartoon",byP:"📺 By provider",tonight:"🌙 For tonight",vGrid:"Cards",vList:"List",share:"Share this cartoon",copied:"Link copied 📋",clear:"✖ <span class=\"ct\">Clear</span>",
  lAge:"🎂 Age",ageOn:"use",lBed:"🌙 Before bed",bYes:"🌙 Suitable",bMid:"☀️ Better by day",bNo:"🚫 Not suitable",
  lEra:"📅 Era",eOld:"📼 Classics",eNew:"✨ Newer",lPrice:"💶 Price",free:"🎁 Free only",lProv:"📺 Providers",
- pickH:"How would you like to choose?",pickR:"Age, bedtime suitability, classic or newer cartoons",pickP:"Where you watch: RTV 365, Netflix, YouTube … with a rating for each provider",
+ pickH:"How would you like to choose?",pickT:"Calm cartoons that are good before bed, right away",pickR:"Age, bedtime suitability, classic or newer cartoons",pickP:"Where you watch: RTV 365, Netflix, YouTube … with a rating for each provider",
  revH:"🆕 Recently found, awaiting a rating",revP:"These cartoons don't have a stimulation rating yet.",
  progH:"📺 Providers and their ratings",backF:"⬆ Back to filters",
  progP:"Each provider is rated separately from 1 to 5 on six criteria. 'Calmness of the offer' is the average calmness of the cartoons on this page that the provider shows. Where we found no data, it says 'no data' and the criterion doesn't count towards the overall score. Prices may change.",
@@ -381,7 +444,7 @@ en:{title:"What should my child watch?",doc:"What should my child watch",
  calmA:m=>`Calmness ${m} out of 5`,
  bedY:"🌙 Good before bed",bedYa:"no screen, calm listening",bedYv:"calm, slow pace",bedM:"☀️ Better by day",bedN:"🚫 Not for bedtime",
  WHY:["loud sounds","constant loud music","lots of talking","busy visuals","flashing","fast pace","tension or fights"],
- whyFast:"too fast-paced to wind down",whyLate:"not calm enough for the evening",
+ whyL:"Why not at night:",BC:{yes:"🌙 Good at bedtime",mid:"☀️ Better by day",no:"🚫 Not at bedtime"},whyFast:"too fast-paced to wind down",whyLate:"not calm enough for the evening",
  where:"Where to watch",rateT:"Provider rating",more:"More: stimulation and sources",dimH:"Stimulation rating",srcH2:"Sources",audioOnly:"Audio content — no picture.",
  sAlani:"Alani (alaniroots.com)",sCSM:"Content and age",sProv:"Provider rating",sOffer:"Availability",
  sEdit:"🔬 Stimulation rating and bedtime suitability: editorial judgement based on the <a href=\"#kako\">criteria below</a>, not an expert assessment",
@@ -467,10 +530,12 @@ function rows(){
  }).sort((x,y)=>y.m-x.m||(y.old|0)-(x.old|0));
 }
 function bed(d){
- if(d.calm)return `<div class="bed yes"><b>${t("bedY")}</b><span>${d.audio?t("bedYa"):t("bedYv")}</span></div>`;
+ return `<span class="bc ${d.bed}">${t("BC")[d.bed]}</span>`;
+}
+function bedWhy(d){
+ if(d.calm)return `<p class="why">${d.audio?t("bedYa"):t("bedYv")}</p>`;
  const hi=d.r.map((v,i)=>[v,i]).filter(([v])=>v>=4).sort((a,b)=>b[0]-a[0]||PRI.indexOf(a[1])-PRI.indexOf(b[1])).slice(0,3).map(([,i])=>t("WHY")[i]);
- const why=hi.length?hi.join(", "):d.r[5]>2?t("whyFast"):t("whyLate");
- return `<div class="bed ${d.m<=2?"no":"mid"}"><b>${d.m<=2?t("bedN"):t("bedM")}</b><span>· ${why}</span></div>`;
+ return `<p class="why">${t("whyL")} ${hi.length?hi.join(", "):d.r[5]>2?t("whyFast"):t("whyLate")}</p>`;
 }
 function srcs(d){
  const S=[];
@@ -481,16 +546,18 @@ function srcs(d){
  return `<ul class="src">${S.map(([e,k,n,u])=>`<li>${e} ${k}: <a href="${esc(u)}">${n}${u[0]=="#"?"":" ↗"}</a></li>`).join("")}<li>${t("sEdit")}</li><li>${t("sOrig")(t("ORIG")[d.src]||"—")}</li></ul>`;
 }
 function card(d,i){
- const w=L(d,"w");
- return `<article class="c" id="r-${d.slug}" style="--cc:var(${COL[d.id%COL.length]});animation-delay:${Math.min(i,10)*25}ms">
- <div class="hd"><div class="em" aria-hidden="true">${d.e||"🎬"}</div><div class="ti"><h3>${esc(L(d,"t"))}</h3>${L(d,"o")&&L(d,"o")!=L(d,"t")?`<div class="o">${esc(L(d,"o"))}</div>`:""}</div><button class="share" data-s="${d.slug}" aria-label="${t("share")}" title="${t("share")}">🔗</button></div>
- <div class="calm"><div class="stars" role="img" aria-label="${t("calmA")(d.m)}">${[1,2,3,4,5].map(i=>`<i class="${i<=d.m?"f":""}">⭐</i>`).join("")}</div><span>${t("MOOD")[d.m]}</span></div>
- <div class="tags"><span class="t">${t("ageT")(d.a[0],d.a[1])}</span>${d.old?`<span class="t k">${t("classic")}</span>`:""}${d.m<=2?`<span class="t hi">${t("hiS")}</span>`:""}<span class="t">${t("LANG")[d.lang]}</span>${d.audio?`<span class="t">${t("audio")}</span>`:""}</div>
- ${bed(d)}
+ const w=L(d,"w"),lv=d.m>=4?"lo":d.m==3?"md":"hi";
+ return `<article class="c ${lv}" id="r-${d.slug}" style="animation-delay:${Math.min(i,10)*20}ms">
+ <div class="hd"><div class="em" aria-hidden="true">${d.e||"🎬"}</div><div class="ti"><h3>${esc(L(d,"t"))}</h3>${L(d,"o")&&L(d,"o")!=L(d,"t")?`<div class="o">${esc(L(d,"o"))}</div>`:""}</div><button class="share" data-s="${d.slug}" aria-label="${t("share")}" title="${t("share")}">🔗</button><span class="chev" aria-hidden="true">▾</span></div>
+ <div class="sum"><span class="stars" role="img" aria-label="${t("calmA")(d.m)}">${"★".repeat(d.m)}<i>${"★".repeat(5-d.m)}</i></span><span class="mood">${t("MOOD")[d.m]}</span>${bed(d)}</div>
+ <div class="tags"><span class="t">${t("ageT")(d.a[0],d.a[1])}</span><span class="t">${t("LANG")[d.lang]}</span>${d.old?`<span class="t k">${t("classic")}</span>`:""}${d.audio?`<span class="t">${t("audio")}</span>`:""}</div>
+ <div class="body">
+ ${bedWhy(d)}
  <p>${esc(L(d,"y"))}</p>
  ${w?`<p class="warn">⚠️ ${esc(w)}</p>`:""}
- <div class="where"><span class="wh">${t("where")}</span>${d.p.map(k=>`<div class="wr"><a class="w" style="--pc:${P[k].c}" href="${esc(link(d,k))}"><span>${esc(pn(k))}</span><span class="pr ${P[k].free?"f":"p"}">${esc(ppr(k))}</span></a><a class="ps" href="#prog-${k}" title="${t("rateT")}">⭐ ${sc1(P[k].score)}</a></div>`).join("")}</div>
+ <div class="where"><span class="wh">${t("where")}</span><div class="pps">${d.p.map(k=>`<a class="pp" style="--pc:${P[k].c}" href="${esc(link(d,k))}"><span>${esc(pn(k))}</span><span class="pr ${P[k].free?"f":"p"}">${esc(ppr(k))}</span></a>`).join("")}</div></div>
  <details class="more"><summary>${t("more")}</summary><h4>${t("dimH")}</h4>${t("DIM").map(([n],i)=>{const v=d.r[i];return `<div class="dim" title="${esc(t("DIM")[i][1])}"><span>${n}</span><span class="seg">${[1,2,3,4,5].map(k=>`<i class="${v&&k<=v?"l"+v:""}"></i>`).join("")}</span><b class="num">${v||"–"}</b></div>`}).join("")}${d.audio?`<p style="font-size:13px;color:var(--mute)">${t("audioOnly")}</p>`:""}<h4>${t("srcH2")}</h4>${srcs(d)}</details>
+ </div>
  </article>`;
 }
 function draw(){
@@ -534,7 +601,7 @@ function setLang(l){if(l==LG)return;LG=l;try{localStorage.setItem("risanke-lang"
  staticText();renderStatic();draw();}
 document.querySelectorAll(".lang button").forEach(b=>b.addEventListener("click",()=>setLang(b.dataset.l)));
 document.querySelectorAll(".mb").forEach(b=>b.addEventListener("click",()=>setMode(b.dataset.m)));
-$("pick").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;setMode(b.dataset.m);const tg=$("ftog");if(getComputedStyle(tg).display!="none"&&tg.getAttribute("aria-expanded")!="true")tg.click();$("ctl").scrollIntoView({block:"start"})});
+$("pick").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;if(b.dataset.m=="t"){$("tonight").click();return}setMode(b.dataset.m);const tg=$("ftog");if(getComputedStyle(tg).display!="none"&&tg.getAttribute("aria-expanded")!="true")tg.click();$("ctl").scrollIntoView({block:"start"})});
 $("best").addEventListener("click",e=>{if(e.target.closest(".bmore")){bx=!bx;draw();return}
  const br=e.target.closest(".br");if(br){const k=br.dataset.k;on.has(k)?on.delete(k):on.add(k);draw();return}
  const b=e.target.closest(".bt");if(!b)return;if(b.dataset.t){$("q").value=b.dataset.t;draw();$("list").scrollIntoView()}else{on.add(b.dataset.k);draw()}});
@@ -556,8 +623,13 @@ $("plist").addEventListener("click",e=>{
  if(r){$("q").value=r.dataset.t;draw();$("list").scrollIntoView()}
  if(sh){setMode("p");on.clear();on.add(sh.dataset.k);if(!P[sh.dataset.k].free)$("free").checked=false;$("q").value="";draw();$("list").scrollIntoView()}
 });
+let VW=(()=>{try{return localStorage.getItem("risanke-view")}catch(e){}})()||(matchMedia("(max-width:700px)").matches?"list":"grid");
+function setView(v){VW=v;$("list").classList.toggle("lv",v=="list");document.querySelectorAll(".view button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.v==v))}
+document.querySelectorAll(".view button").forEach(b=>b.addEventListener("click",()=>{setView(b.dataset.v);try{localStorage.setItem("risanke-view",b.dataset.v)}catch(e){}}));
+$("list").addEventListener("click",e=>{if(VW!="list"||e.target.closest(".share,a,summary,.body"))return;const c=e.target.closest(".c");if(c)c.classList.toggle("open")});
+setView(VW);
 renderStatic();draw();
-if(location.hash.startsWith("#r-")){const d=D.find(x=>"#r-"+x.slug==decodeURIComponent(location.hash));if(d){$("q").value=L(d,"t");draw();setTimeout(()=>{const el=document.getElementById("r-"+d.slug);el?.classList.add("hl");el?.scrollIntoView({block:"center"})},80)}}
+if(location.hash.startsWith("#r-")){const d=D.find(x=>"#r-"+x.slug==decodeURIComponent(location.hash));if(d){$("q").value=L(d,"t");draw();setTimeout(()=>{const el=document.getElementById("r-"+d.slug);el?.classList.add("hl","open");el?.scrollIntoView({block:"center"})},80)}}
 if(location.hash.startsWith("#prog-"))setTimeout(()=>document.querySelector(location.hash)?.scrollIntoView(),50);
 }).catch(e=>{console.error(e);$("cnt").textContent=t("loadErr")});
 
