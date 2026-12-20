@@ -54,6 +54,13 @@ header p{margin:6px auto 0;max-width:54ch;color:var(--mute);font-weight:600}
 .mode{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
 .mb{border:2.5px solid var(--ink);background:var(--card);border-radius:14px;padding:6px 16px;min-height:44px;font:800 16px Nunito,sans-serif;cursor:pointer;box-shadow:0 3px 0 var(--ink)}
 .mb[aria-pressed=true]{background:var(--grape);color:#fff}
+.tn{border:2.5px solid var(--ink);background:color-mix(in srgb,var(--sky) 30%,var(--card));border-radius:14px;padding:6px 14px;min-height:44px;font:800 16px Nunito,sans-serif;cursor:pointer;box-shadow:0 3px 0 var(--ink)}
+.tn[aria-pressed=true]{background:#2b2350;color:#ffe9a8}
+.share{flex:none;border:2px solid var(--ink);background:var(--card);border-radius:999px;width:38px;height:38px;display:grid;place-items:center;font-size:17px;cursor:pointer;margin-left:auto}
+.share:hover{background:var(--sun)}
+.c:target,.c.hl{outline:4px solid var(--sun);outline-offset:3px}
+.toast{position:fixed;left:50%;bottom:84px;transform:translateX(-50%);z-index:9;background:#2b2350;color:#fff;font-weight:800;border-radius:999px;padding:10px 18px;box-shadow:0 6px 18px rgb(0 0 0/.3);transition:opacity .3s}
+.toast:not(.on){opacity:0;pointer-events:none}
 .clr{margin-left:auto;background:var(--pink)!important;color:#fff;border-color:var(--ink)}
 .fbody{margin-top:10px;display:grid;gap:8px}
 .ctl:not([data-m]) .fbody{display:none}
@@ -101,6 +108,7 @@ header p{margin:6px auto 0;max-width:54ch;color:var(--mute);font-weight:600}
  .fp{display:none;padding-top:10px}
  .ctl.open .fp{display:block}
  .mode .mb{flex:1 1 0;padding:6px 8px;font-size:15px}
+ .clr{order:3}.tn{order:4;flex:1 1 100%;min-height:40px;font-size:15px}
  .clr{flex:none;margin:0;padding:5px 12px}.clr .ct{display:none}
  .age{flex-wrap:nowrap;gap:8px}.age .tg{padding:0 10px}.age input[type=range]{flex:1 1 auto;width:auto}.age output{min-width:4em;font-size:16px}
  .best{padding:6px 10px}.best>b{flex-basis:100%}
@@ -237,6 +245,7 @@ footer .wrap{border-top:2px dashed currentColor;padding-top:16px}
       <div class="mode" role="group">
         <button class="mb" data-m="r" aria-pressed="false" data-i="byR"></button>
         <button class="mb" data-m="p" aria-pressed="false" data-i="byP"></button>
+        <button class="tn" id="tonight" aria-pressed="false" data-i="tonight"></button>
         <button class="chip clr" id="clr" hidden data-i="clear" aria-label="Počisti / Clear"></button>
       </div>
       <div class="fbody">
@@ -279,6 +288,7 @@ footer .wrap{border-top:2px dashed currentColor;padding-top:16px}
     <p class="legend" data-i="legend"></p>
   </div>
 </section>
+<div class="toast" id="toast" role="status"></div>
 <button class="top" id="top" tabindex="-1">⬆</button>
 <button class="fab" id="fab" tabindex="-1"><span data-i="filters"></span> <b id="fabN"></b></button>
 <footer><div class="wrap" data-i="foot"></div></footer>
@@ -289,7 +299,7 @@ sl:{title:"Kaj naj gleda otrok?",doc:"Kaj naj gleda otrok",
  sub:"Mirne in kakovostne risanke — nove, tiste s TV-ja in tiste, ob katerih smo odraščali — z oceno mirnosti, primernostjo pred spanjem in podatkom, kje jih gledati.",
  search:"Poišči, npr. Pokémon",searchL:"Išči risanko",
  note:"<b>Pošteno:</b> uradnega seznama risank, ki bi jih »odobrili psihologi«, v Sloveniji ni. Ocene so uredniška presoja po merilih slovenskih strokovnjakov (NIJZ, razvojna psihologija, pediatri), opisanih <a href=\"#kako\">na dnu strani</a>. Ponudba se spreminja, zato jo preverite pri ponudniku.",
- filters:"🎛️ Filtri",byR:"🎬 Po risankah",byP:"📺 Po ponudnikih",clear:"✖ <span class=\"ct\">Počisti</span>",
+ filters:"🎛️ Filtri",byR:"🎬 Po risankah",byP:"📺 Po ponudnikih",tonight:"🌙 Za nocoj",share:"Deli risanko",copied:"Povezava je kopirana 📋",clear:"✖ <span class=\"ct\">Počisti</span>",
  lAge:"🎂 Starost",ageOn:"upoštevaj",lBed:"🌙 Pred spanjem",bYes:"🌙 Primerno",bMid:"☀️ Raje podnevi",bNo:"🚫 Ni primerno",
  lEra:"📅 Obdobje",eOld:"📼 Klasike",eNew:"✨ Novejše",lPrice:"💶 Cena",free:"🎁 Samo brezplačno",lProv:"📺 Ponudniki",
  pickH:"Kako želite izbirati?",pickR:"Starost, primernost pred spanjem, klasike ali novejše risanke",pickP:"Kje gledate: RTV 365, Netflix, YouTube … z oceno vsakega ponudnika",
@@ -335,7 +345,7 @@ en:{title:"What should my child watch?",doc:"What should my child watch",
  sub:"Calm, quality cartoons — new ones, ones from TV and the ones we grew up with — rated for calmness and bedtime suitability, with where to watch them in Slovenia.",
  search:"Search, e.g. Pokémon",searchL:"Search for a cartoon",
  note:"<b>To be fair:</b> there is no official list of cartoons 'approved by psychologists' in Slovenia. The ratings are an editorial judgement based on criteria from Slovenian experts (NIJZ, developmental psychology, paediatricians), described <a href=\"#kako\">at the bottom of the page</a>. Availability changes, so check with the provider.",
- filters:"🎛️ Filters",byR:"🎬 By cartoon",byP:"📺 By provider",clear:"✖ <span class=\"ct\">Clear</span>",
+ filters:"🎛️ Filters",byR:"🎬 By cartoon",byP:"📺 By provider",tonight:"🌙 For tonight",share:"Share this cartoon",copied:"Link copied 📋",clear:"✖ <span class=\"ct\">Clear</span>",
  lAge:"🎂 Age",ageOn:"use",lBed:"🌙 Before bed",bYes:"🌙 Suitable",bMid:"☀️ Better by day",bNo:"🚫 Not suitable",
  lEra:"📅 Era",eOld:"📼 Classics",eNew:"✨ Newer",lPrice:"💶 Price",free:"🎁 Free only",lProv:"📺 Providers",
  pickH:"How would you like to choose?",pickR:"Age, bedtime suitability, classic or newer cartoons",pickP:"Where you watch: RTV 365, Netflix, YouTube … with a rating for each provider",
@@ -382,6 +392,7 @@ let LG=(()=>{const u=new URLSearchParams(location.search).get("lang");if(u=="en"
 const t=k=>I18N[LG][k];
 const $=i=>document.getElementById(i);
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+let toastT;function toast(m){const e=$("toast");e.textContent=m;e.classList.add("on");clearTimeout(toastT);toastT=setTimeout(()=>e.classList.remove("on"),2200)}
 const COL=["--pink","--sun","--mint","--sky","--grape","--tang"];
 function staticText(){
  document.documentElement.lang=LG;document.title=t("doc");
@@ -397,7 +408,7 @@ try{localStorage.removeItem("risanke3")}catch(e){}
 
 fetch("data.json").then(r=>r.json()).then(J=>{
 const P=J.platforms,D=J.cartoons;
-D.forEach((d,i)=>{d.id=i;const v=d.r.filter(x=>x>0),av=v.reduce((a,b)=>a+b,0)/v.length;d.m=Math.min(5,Math.max(1,Math.round(5.6-(av-1)*1.4)));d.calm=d.m>=4&&d.r[5]<=2;d.bed=d.calm?"yes":d.m<=2?"no":"mid"});
+D.forEach((d,i)=>{d.id=i;d.slug=d.t.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"").replace(/[^a-z0-9]+/g,"-").replace(/^-|-$/g,"");const v=d.r.filter(x=>x>0),av=v.reduce((a,b)=>a+b,0)/v.length;d.m=Math.min(5,Math.max(1,Math.round(5.6-(av-1)*1.4)));d.calm=d.m>=4&&d.r[5]<=2;d.bed=d.calm?"yes":d.m<=2?"no":"mid"});
 const norm=s=>s.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"");
 // localized data accessors
 const L=(d,k)=>LG=="en"&&d.en&&d.en[k]!=null?d.en[k]:d[k];
@@ -465,8 +476,8 @@ function srcs(d){
 }
 function card(d,i){
  const w=L(d,"w");
- return `<article class="c" style="--cc:var(${COL[d.id%COL.length]});animation-delay:${Math.min(i,10)*25}ms">
- <div class="hd"><div class="em" aria-hidden="true">${d.e||"🎬"}</div><div class="ti"><h3>${esc(L(d,"t"))}</h3>${L(d,"o")&&L(d,"o")!=L(d,"t")?`<div class="o">${esc(L(d,"o"))}</div>`:""}</div></div>
+ return `<article class="c" id="r-${d.slug}" style="--cc:var(${COL[d.id%COL.length]});animation-delay:${Math.min(i,10)*25}ms">
+ <div class="hd"><div class="em" aria-hidden="true">${d.e||"🎬"}</div><div class="ti"><h3>${esc(L(d,"t"))}</h3>${L(d,"o")&&L(d,"o")!=L(d,"t")?`<div class="o">${esc(L(d,"o"))}</div>`:""}</div><button class="share" data-s="${d.slug}" aria-label="${t("share")}" title="${t("share")}">🔗</button></div>
  <div class="calm"><div class="stars" role="img" aria-label="${t("calmA")(d.m)}">${[1,2,3,4,5].map(i=>`<i class="${i<=d.m?"f":""}">⭐</i>`).join("")}</div><span>${t("MOOD")[d.m]}</span></div>
  <div class="tags"><span class="t">${t("ageT")(d.a[0],d.a[1])}</span>${d.old?`<span class="t k">${t("classic")}</span>`:""}${d.m<=2?`<span class="t hi">${t("hiS")}</span>`:""}<span class="t">${t("LANG")[d.lang]}</span>${d.audio?`<span class="t">${t("audio")}</span>`:""}</div>
  ${bed(d)}
@@ -487,6 +498,7 @@ function draw(){
  document.querySelectorAll("#era .chip").forEach(c=>c.setAttribute("aria-pressed",eras.has(c.dataset.e)));
  const ctl=$("ctl");if(mode)ctl.dataset.m=mode;else delete ctl.dataset.m;
  document.querySelectorAll(".mb").forEach(b=>b.setAttribute("aria-pressed",b.dataset.m==mode));
+ $("tonight").setAttribute("aria-pressed",mode=="r"&&beds.size==1&&beds.has("yes")&&!eras.size&&!q);
  $("pick").hidden=!!mode||!!q;
  const nf=(+ageOn+beds.size+fr+on.size+eras.size+!!q)||"";
  $("fabN").textContent=$("ftogN").textContent=nf;
@@ -525,6 +537,11 @@ $("bedc").addEventListener("click",e=>{const b=e.target.closest(".chip");if(!b)r
 $("era").addEventListener("click",e=>{const b=e.target.closest(".chip");if(!b)return;const k=b.dataset.e;eras.has(k)?eras.delete(k):eras.add(k);draw()});
 $("age").addEventListener("input",()=>{$("ageOn").checked=true;draw()});
 ["ageOn","free","q"].forEach(i=>$(i).addEventListener("input",draw));
+$("tonight").addEventListener("click",()=>{const was=$("tonight").getAttribute("aria-pressed")=="true";
+ mode="r";on.clear();$("free").checked=false;eras.clear();beds.clear();$("q").value="";if(!was)beds.add("yes");draw()});
+$("list").addEventListener("click",async e=>{const b=e.target.closest(".share");if(!b)return;
+ const d=D.find(x=>x.slug==b.dataset.s),u=location.origin+location.pathname+(LG=="en"?"?lang=en":"")+"#r-"+d.slug;
+ try{if(navigator.share&&matchMedia("(pointer:coarse)").matches){await navigator.share({title:L(d,"t"),text:L(d,"y"),url:u});return}await navigator.clipboard.writeText(u);toast(t("copied"))}catch(err){if(err&&err.name=="AbortError")return;prompt(t("share"),u)}});
 $("clr").addEventListener("click",()=>{on.clear();eras.clear();beds.clear();["ageOn","free"].forEach(i=>$(i).checked=false);$("q").value="";draw()});
 $("plist").addEventListener("click",e=>{
  const r=e.target.closest(".rl"),sh=e.target.closest(".pshow");
@@ -532,6 +549,7 @@ $("plist").addEventListener("click",e=>{
  if(sh){setMode("p");on.clear();on.add(sh.dataset.k);if(!P[sh.dataset.k].free)$("free").checked=false;$("q").value="";draw();$("list").scrollIntoView()}
 });
 renderStatic();draw();
+if(location.hash.startsWith("#r-")){const d=D.find(x=>"#r-"+x.slug==decodeURIComponent(location.hash));if(d){$("q").value=L(d,"t");draw();setTimeout(()=>{const el=document.getElementById("r-"+d.slug);el?.classList.add("hl");el?.scrollIntoView({block:"center"})},80)}}
 if(location.hash.startsWith("#prog-"))setTimeout(()=>document.querySelector(location.hash)?.scrollIntoView(),50);
 }).catch(e=>{console.error(e);$("cnt").textContent=t("loadErr")});
 
