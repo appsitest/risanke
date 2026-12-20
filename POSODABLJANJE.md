@@ -54,3 +54,4 @@ Vrstni red: zvočni učinki, glasba, količina govora, vizualna nasičenost, kon
 ## TV spored
 - `spored.json` samodejno osvežuje workflow „TV spored risank“ (vsaki 2 uri) iz javnega sporeda RTV SLO. Ne urejaj ga ročno; pred pushem naredi `git pull --rebase`.
 - Risanke iz sporeda, ki jih še ni v `cartoons` (na strani piše »še ni ocenjena«), so dobri kandidati za dodajanje — preberi `spored.json` in jih oceni z viri.
+- Kanal OTO: javnega sporeda zaenkrat nismo našli (tv-spored.siol.net/kanal/oto izpiše »Za izbrane filtre ni sporeda«, 24ur.com nima strani s sporedom). Če se pojavi zanesljiv vir, ga dodaj v tools/spored.py (OTO je otroški kanal — vse oddaje so za otroke).
