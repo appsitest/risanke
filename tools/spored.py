@@ -46,17 +46,23 @@ def siol_probe():
     home = urllib.request.urlopen(req, timeout=30).read().decode("utf-8", "replace")
     slugs = sorted(set(re.findall(r'/kanal/([A-Za-z0-9_-]+)', home)))
     print("SIOL kanali:", slugs, file=sys.stderr)
-    kids = [k for k in slugs if KIDS.search(k)]
+    kids = [k for k in slugs if KIDS.search(k)] + ["nickelodeon", "nick", "nickjr", "nickjunior", "cartoonnetwork", "cartoon", "cartoonito", "minimax", "jimjam", "ducktv", "babytv", "disneychannel", "disney", "disneyjunior", "boomerang", "kika", "rtl-kockica", "kockica", "pikaboo"]
     print("SIOL otroški:", kids, file=sys.stderr)
     day = datetime.now(TZ).date()
-    for k in kids[:6]:
+    for k in kids:
         req = urllib.request.Request(f"https://tv-spored.siol.net/kanal/{k}/datum/{day:%Y%m%d}", headers={"User-Agent": "Mozilla/5.0 (risanke spored)"})
-        p = urllib.request.urlopen(req, timeout=30).read().decode("utf-8", "replace")
+        try:
+            p = urllib.request.urlopen(req, timeout=30).read().decode("utf-8", "replace")
+        except Exception as e:
+            print(f"SIOL {k}: napaka {e}", file=sys.stderr); continue
         n = len(re.findall(rf"/kanal/{re.escape(k)}/oddaja/", p))
         print(f"SIOL {k}: {len(p)} B, povezav na oddaje {n}, prazno={'ni sporeda' in p}", file=sys.stderr)
     for k in kids:
         req = urllib.request.Request(f"https://tv-spored.siol.net/kanal/{k}/datum/{day:%Y%m%d}", headers={"User-Agent": "Mozilla/5.0 (risanke spored)"})
-        p = urllib.request.urlopen(req, timeout=30).read().decode("utf-8", "replace")
+        try:
+            p = urllib.request.urlopen(req, timeout=30).read().decode("utf-8", "replace")
+        except Exception:
+            continue
         i = p.find(f"/kanal/{k}/oddaja/")
         if i >= 0:
             print(f"SIOL vzorec {k}:", p[max(0, i - 1500):i + 2500].replace("\n", " "), file=sys.stderr)
