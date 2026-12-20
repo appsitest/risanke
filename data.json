@@ -1,6 +1,7 @@
 {
  "updated": "2026-12-20",
  "changes": [
+  "Dodane risanke z Živ žava: Cmokci, Samo in Julija, Reaktivčki, Polž na potepu na kitovem repu; Bluey je na RTV kot Brina.",
   "Neocenjene risanke in ponudniki brez risank so skriti; dodana Medved Bojan in Medvedek Uhec; gumb Deli in hitri filter Za nocoj; Oktonavti na VOYO, Ovčka Shaun na Netflixu.",
   "Angleščina, čistejši videz, popravljena slovnica, filtri se ob odprtju ponastavijo, gumb za skok na vrh.",
   "RTV razdeljen na TV Slovenija, Živ žav, Čist hudo, Radio in ZKP; dodanih 32 risank z Alani, RTV 365 in VOYO; 21 najdenih čaka na oceno.",
@@ -1467,12 +1468,13 @@
   },
   {
    "t": "Bluey",
-   "o": "Ludo Studio, ABC Kids",
+   "o": "na RTV Živ žav kot Brina; Ludo Studio, ABC Kids",
    "a": [
     3,
     8
    ],
    "p": [
+    "rtv",
     "disney"
    ],
    "r": [
@@ -1484,16 +1486,22 @@
     3,
     1
    ],
-   "lang": "preveri",
+   "lang": "sinh",
    "y": "Igra, domišljija in čustva v družini; pogosto jo navajajo kot zgled kakovostne otroške serije.",
    "e": "🐶",
    "q": "Bluey (2018 TV series)",
    "src": "v1",
    "en": {
     "t": "Bluey",
-    "o": "Ludo Studio, ABC Kids",
+    "o": "on RTV Živ žav as Brina; Ludo Studio, ABC Kids",
     "y": "Play, imagination and emotions in a family; often cited as a model of quality children's television."
-   }
+   },
+   "s": [
+    {
+     "n": "RTV SLO: Svetovna uspešnica Bluey tudi na TV Slovenija",
+     "u": "https://www.rtvslo.si/rtv/za-medije/sporocila-za-javnost/svetovna-uspesnica-bluey-od-10-marca-tudi-na-televiziji-slovenija/700068"
+    }
+   ]
   },
   {
    "t": "Maša in medved",
@@ -5157,19 +5165,176 @@
     "o": "Miś Uszatek, 1975",
     "y": "A Polish stop-motion series about a teddy bear with a floppy ear; every episode ends with going to bed."
    }
+  },
+  {
+   "t": "Cmokci",
+   "o": "risanka na RTV Živ žav",
+   "e": "🫧",
+   "a": [
+    3,
+    6
+   ],
+   "p": [
+    "rtv",
+    "tvslo"
+   ],
+   "r": [
+    2,
+    2,
+    2,
+    2,
+    1,
+    2,
+    2
+   ],
+   "lang": "sinh",
+   "y": "Pet drobnih radovednih prijateljčkov (rožnati, zeleni, rumeni, modri in oranžni) raziskuje otroško sobo, ko ni nikogar blizu, in se pri igri spoznava.",
+   "w": "Ocena je okvirna, narejena po opisu RTV — preverite jo ob prvem ogledu. Nekatere epizode imajo rahlo strašljive trenutke (pošast iz škatle za jajca).",
+   "q": "Cmokci",
+   "sl": 1,
+   "src": "v5",
+   "s": [
+    {
+     "n": "RTV Živ žav – Risanke",
+     "u": "https://ziv-zav.rtvslo.si/risanke"
+    },
+    {
+     "n": "Cmokci: Bu! (RTV Živ žav)",
+     "u": "https://ziv-zav.rtvslo.si/predvajaj/cmokci/174973466"
+    }
+   ],
+   "en": {
+    "t": "Cmokci",
+    "o": "cartoon on RTV Živ žav",
+    "y": "Five tiny curious friends (pink, green, yellow, blue and orange) explore a child's room when nobody is around and get to know each other through play.",
+    "w": "The rating is approximate, based on RTV's description — check it the first time you watch. Some episodes have mildly scary moments (a monster made from an egg carton)."
+   }
+  },
+  {
+   "t": "Samo in Julija",
+   "o": "Het Muizenhuis, po knjigah Karine Schaapman",
+   "e": "🐭",
+   "a": [
+    3,
+    7
+   ],
+   "p": [
+    "rtv",
+    "tvslo"
+   ],
+   "r": [
+    1,
+    2,
+    2,
+    1,
+    1,
+    1,
+    1
+   ],
+   "lang": "sinh",
+   "y": "Lutkovna (stop-motion) serija: miška Julija se preseli v mišjo graščino iz kartona, odpadnih materialov in starih tkanin ter tam spozna Sama. Nežna zgodba o prijateljstvu.",
+   "q": "Het Muizenhuis",
+   "src": "v5",
+   "s": [
+    {
+     "n": "RTV Živ žav – Risanke",
+     "u": "https://ziv-zav.rtvslo.si/risanke"
+    },
+    {
+     "n": "RTV SLO: Nova risanka Samo in Julija",
+     "u": "https://www.rtvslo.si/kultura/film-in-tv/nova-risanka-samo-in-julija-miski-ki-v-svetu-izdelanem-iz-odpadkov-najdeta-prijateljstvo/796363"
+    }
+   ],
+   "en": {
+    "t": "Sam & Julia",
+    "o": "The Mouse Mansion (Het Muizenhuis), based on Karina Schaapman's books",
+    "y": "A stop-motion series: Julia the mouse moves into a mouse mansion made of cardboard, scrap materials and vintage fabrics, where she meets Sam. A gentle story about friendship."
+   }
+  },
+  {
+   "t": "Reaktivčki",
+   "o": "Go Jetters, BBC",
+   "e": "🌍",
+   "a": [
+    4,
+    7
+   ],
+   "p": [
+    "rtv",
+    "tvslo"
+   ],
+   "r": [
+    3,
+    3,
+    3,
+    3,
+    2,
+    3,
+    2
+   ],
+   "lang": "sinh",
+   "y": "Zuli, Kian, Lars in Foz s plešočim samorogom mentorjem potujejo po svetu in spoznavajo znamenitosti, npr. goro Rushmore. Poučno o zemljepisu.",
+   "w": "Živahna, s pesmicami in nagajivim zlikovcem Zafrkom — bolj za dopoldne.",
+   "q": "Go Jetters",
+   "src": "v5",
+   "s": [
+    {
+     "n": "RTV Živ žav – Risanke",
+     "u": "https://ziv-zav.rtvslo.si/risanke"
+    },
+    {
+     "n": "Reaktivčki: Gora Rushmore, ZDA (RTV Živ žav)",
+     "u": "https://ziv-zav.rtvslo.si/predvajaj/reaktivcki/174870534"
+    }
+   ],
+   "en": {
+    "t": "Go Jetters",
+    "o": "BBC; on RTV Živ žav as Reaktivčki",
+    "y": "Xuli, Kyan, Lars and Foz travel the world with their dancing mentor Ubercorn and learn about landmarks such as Mount Rushmore. Educational geography.",
+    "w": "Lively, with songs and the mischievous villain Grandmorf — better for the morning."
+   }
+  },
+  {
+   "t": "Polž na potepu na kitovem repu",
+   "o": "The Snail and the Whale, 2019",
+   "e": "🐌",
+   "a": [
+    3,
+    8
+   ],
+   "p": [
+    "rtv"
+   ],
+   "r": [
+    2,
+    2,
+    2,
+    2,
+    1,
+    1,
+    2
+   ],
+   "lang": "sinh",
+   "y": "Polžek si želi videti svet in odpluje na repu velikega kita; po slikanici Julie Donaldson. Posebna epizoda, približno 26 minut.",
+   "w": "Prizor, ko kit obleži na plaži, je za najmlajše napet.",
+   "yr": 2019,
+   "q": "The Snail and the Whale",
+   "src": "v5",
+   "s": [
+    {
+     "n": "Posebne epizode risank: Polž na potepu na kitovem repu",
+     "u": "https://ziv-zav.rtvslo.si/predvajaj/posebne-epizode-risank/174742363"
+    }
+   ],
+   "en": {
+    "t": "The Snail and the Whale",
+    "o": "2019; on RTV Živ žav as Polž na potepu na kitovem repu",
+    "y": "A little snail longs to see the world and sets off on the tail of a great whale; based on Julia Donaldson's picture book. A special of about 26 minutes.",
+    "w": "The scene where the whale is beached is tense for the youngest."
+   }
   }
  ],
  "review": [
-  {
-   "t": "Cmokci",
-   "o": "",
-   "kje": "RTV SLO, za 3+",
-   "zakaj": "vir: katalog Alani, RTV Živ žav",
-   "en": {
-    "kje": "RTV SLO, ages 3+",
-    "zakaj": "source: Alani catalogue, RTV Živ žav"
-   }
-  },
   {
    "t": "Cofek",
    "o": "",
@@ -5221,37 +5386,7 @@
    }
   },
   {
-   "t": "Reaktivčki",
-   "o": "",
-   "kje": "RTV Živ žav",
-   "zakaj": "vir: RTV Živ žav – Risanke",
-   "en": {
-    "kje": "RTV Živ žav",
-    "zakaj": "source: RTV Živ žav – Cartoons"
-   }
-  },
-  {
-   "t": "Brina",
-   "o": "",
-   "kje": "RTV Živ žav",
-   "zakaj": "vir: RTV Živ žav – Risanke",
-   "en": {
-    "kje": "RTV Živ žav",
-    "zakaj": "source: RTV Živ žav – Cartoons"
-   }
-  },
-  {
    "t": "Lenina kmetija",
-   "o": "",
-   "kje": "RTV Živ žav",
-   "zakaj": "vir: RTV Živ žav – Risanke",
-   "en": {
-    "kje": "RTV Živ žav",
-    "zakaj": "source: RTV Živ žav – Cartoons"
-   }
-  },
-  {
-   "t": "Samo in Julija",
    "o": "",
    "kje": "RTV Živ žav",
    "zakaj": "vir: RTV Živ žav – Risanke",
@@ -5359,6 +5494,7 @@
   "Tuji TV kanali": "Foreign TV channels"
  },
  "changesEn": [
+  "Added Živ žav cartoons: Cmokci, Sam & Julia, Go Jetters, The Snail and the Whale; Bluey airs on RTV as Brina.",
   "Unrated cartoons and providers without cartoons are hidden; added Bojan the Bear and Little Uszatek Bear; Share button and For tonight filter; Octonauts on VOYO, Shaun the Sheep on Netflix.",
   "English version, cleaner layout, grammar fixes, filters reset on load, back-to-top button."
  ]
