@@ -1,6 +1,7 @@
 {
  "updated": "2026-12-20",
  "changes": [
+  "Neocenjene risanke in ponudniki brez risank so skriti; dodana Medved Bojan in Medvedek Uhec.",
   "Angleščina, čistejši videz, popravljena slovnica, filtri se ob odprtju ponastavijo, gumb za skok na vrh.",
   "RTV razdeljen na TV Slovenija, Živ žav, Čist hudo, Radio in ZKP; dodanih 32 risank z Alani, RTV 365 in VOYO; 21 najdenih čaka na oceno.",
   "Ocene programov (RTV 365 – Živ žav, YouTube, Netflix …) z viri; Živ žav je zdaj na RTV 365; viri Alani.",
@@ -5055,6 +5056,87 @@
     "y": "Card duels; for older schoolchildren.",
     "w": "Alani labels it highly stimulating; fights and flashes."
    }
+  },
+  {
+   "t": "Medved Bojan",
+   "o": "Branko Ranitović in Dušan Povh, 1978–1998",
+   "e": "🐻",
+   "a": [
+    2,
+    6
+   ],
+   "p": [
+    "yt"
+   ],
+   "r": [
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "lang": "brez",
+   "y": "Slovenska klasika: medved slikar s čopičem pobarva svoj svet. Kratke epizode brez dialogov, mirna glasba.",
+   "old": 1,
+   "yr": 1978,
+   "ytq": "Medved Bojan risanka",
+   "q": "Medved Bojan",
+   "sl": 1,
+   "src": "v5",
+   "alani": {
+    "u": "https://www.alaniroots.com/risanke",
+    "l": "omenjena v katalogu"
+   },
+   "s": [
+    {
+     "n": "Slovenski filmski arhiv: Medved Bojan",
+     "u": "https://bsf.si/en/movie/medved-bojan"
+    }
+   ],
+   "en": {
+    "t": "Bojan the Bear",
+    "o": "Branko Ranitović and Dušan Povh, 1978–1998",
+    "y": "A Slovenian classic: a painter bear colours his own world with a brush. Short episodes without dialogue, calm music."
+   }
+  },
+  {
+   "t": "Medvedek Uhec",
+   "o": "Miś Uszatek, 1975",
+   "e": "🧸",
+   "a": [
+    2,
+    5
+   ],
+   "p": [
+    "yt"
+   ],
+   "r": [
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1
+   ],
+   "lang": "preveri",
+   "y": "Poljska lutkovna serija o plišastem medvedku s povešenim ušesom; vsaka epizoda se konča z odhodom v posteljo.",
+   "old": 1,
+   "yr": 1975,
+   "ytq": "Miś Uszatek",
+   "q": "Miś Uszatek",
+   "src": "v5",
+   "alani": {
+    "u": "https://www.alaniroots.com/risanke",
+    "l": "omenjena v katalogu"
+   },
+   "en": {
+    "t": "Little Uszatek Bear",
+    "o": "Miś Uszatek, 1975",
+    "y": "A Polish stop-motion series about a teddy bear with a floppy ear; every episode ends with going to bed."
+   }
   }
  ],
  "review": [
@@ -5066,16 +5148,6 @@
    "en": {
     "kje": "RTV SLO, ages 3+",
     "zakaj": "source: Alani catalogue, RTV Živ žav"
-   }
-  },
-  {
-   "t": "Medved Bojan",
-   "o": "",
-   "kje": "brez dialogov",
-   "zakaj": "vir: katalog Alani",
-   "en": {
-    "kje": "no dialogue",
-    "zakaj": "source: Alani catalogue"
    }
   },
   {
@@ -5095,16 +5167,6 @@
    "zakaj": "vir: katalog Alani",
    "en": {
     "kje": "a classic about nature and the forest",
-    "zakaj": "source: Alani catalogue"
-   }
-  },
-  {
-   "t": "Medvedek Uhec",
-   "o": "",
-   "kje": "",
-   "zakaj": "vir: katalog Alani",
-   "en": {
-    "kje": "",
     "zakaj": "source: Alani catalogue"
    }
   },
@@ -5277,6 +5339,7 @@
   "Tuji TV kanali": "Foreign TV channels"
  },
  "changesEn": [
+  "Unrated cartoons and providers without cartoons are hidden; added Bojan the Bear and Little Uszatek Bear.",
   "English version, cleaner layout, grammar fixes, filters reset on load, back-to-top button."
  ]
 }

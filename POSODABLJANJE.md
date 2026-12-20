@@ -1,0 +1,43 @@
+# Dnevna posodobitev podatkov
+
+Navodila za samodejno dnevno posodobitev `data.json`.
+
+## Kaj se prikaže
+
+- Na strani so samo **ocenjene risanke** (seznam `cartoons`).
+- Risanke v seznamu `review` so najdene, a še neocenjene; na strani se ne prikažejo.
+- Ponudnik (`platforms`), ki nima nobene risanke, se na strani ne prikaže.
+
+## Naloga
+
+1. Za vsako risanko v `review` poišči zanesljive podatke:
+   - izvirni naslov, leto in studio;
+   - ali ima dialoge;
+   - tempo;
+   - kje se predvaja v Sloveniji;
+   - obstoječe ocene, npr. na Alani (alaniroots.com: nizka / zmerna / visoka stimulacija) ali Common Sense Media.
+2. Če je podatkov dovolj za pošteno oceno, risanko premakni iz `review` v `cartoons`. Uporabi enaka polja kot obstoječi vnosi:
+   - `t`, `o`, `e`, `a`, `p`, `r`, `lang`, `y`, `w`, `old`, `yr`, `ytq`, `q`, `sl`;
+   - `src` nastavi na `"v5"`;
+   - `alani` in `s` sta viri, oblike `{n, u}`;
+   - `en` je angleški prevod polj `t`, `o`, `y` in `w`.
+3. Za ponudnike brez risank, trenutno RTV 365 – Čist hudo (`rtvch`), poišči risanke, ki jih ponudnik zares predvaja, in jih dodaj v `p` obstoječih ali novih risank.
+4. Lahko dodaš tudi nove risanke s ponudbe RTV 365 (Živ žav), VOYO, OTO in iz kataloga Alani, ki jih še ni.
+
+## Ocena dražljajev `r` (7 števil, 1 = mirno … 5 = zelo intenzivno)
+
+Vrstni red: zvočni učinki, glasba, količina govora, vizualna nasičenost, kontrasti in bliskanje, dinamičnost, napetost.
+
+- Če Alani risanko označi kot nizko stimulacijo, so vrednosti večinoma 1–2.
+- Pri zmerni stimulaciji so vrednosti večinoma 2–3.
+- Pri visoki stimulaciji so vrednosti 4–5 pri dinamiki, zvoku in vizualni nasičenosti.
+
+## Pravila
+
+- **Ničesar si ne izmišljuj.** Če podatka ne najdeš, risanka ostane v `review`.
+- Ne trdi, da je risanka na ponudniku, če tega nisi preveril.
+- Slovenska besedila naj bodo slovnično pravilna, v vikanju, kratka.
+- Na začetek seznamov `changes` in `changesEn` dodaj kratek opis sprememb, nastavi `updated` na današnji datum.
+- Spremembe naredi samo, če si kaj zares dopolnil. Sicer ne objavljaj ničesar.
+- Pred objavo preveri, da je `data.json` veljaven JSON in da vsaka risanka v `p` uporablja ključe, ki obstajajo v `platforms`.
+- Objavi z `git commit` in `git push origin main`. GitHub Pages se objavi sam.

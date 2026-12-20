@@ -324,7 +324,7 @@ sl:{title:"Kaj naj gleda otrok?",doc:"Kaj naj gleda otrok",
  sAlani:"Alani (alaniroots.com)",sCSM:"Vsebina in starost",sProv:"Ocena ponudnika",sOffer:"Ponudba",
  sEdit:"🔬 Ocena dražljajev in primernost pred spanjem: uredniška presoja po <a href=\"#kako\">merilih spodaj</a>, ne strokovna ocena",
  sOrig:o=>`✍️ Izvor vnosa: ${o}; podatki niso preverjeni vsak posebej`,
- ORIG:{v1:"prvi izbor",v2:"razširjen izbor, december 2026",v3:"razširjen izbor, december 2026",v4:"po ponudbi RTV 365, VOYO in katalogu Alani, december 2026"},
+ ORIG:{v1:"prvi izbor",v2:"razširjen izbor, december 2026",v3:"razširjen izbor, december 2026",v4:"po ponudbi RTV 365, VOYO in katalogu Alani, december 2026",v5:"dopolnjeno po katalogu Alani in Slovenskem filmskem arhivu, december 2026"},
  ALANI:{"stran risanke":"stran risanke","omenjena v katalogu":"omenjena v katalogu","v katalogu označena kot visoka stimulacija":"v katalogu označena kot zelo stimulativna"},
  DIM:[["Zvočni učinki","Bumi, piski, sirene, eksplozije in drugi nenadni zvoki. 1 = redki in mehki, 5 = skoraj neprekinjeni."],["Glasba in hrup v ozadju","Ali glasba teče ves čas in kako glasna je pod govorom. 1 = tišina ali mirna glasba, 5 = stalna glasna podlaga."],["Količina govora","Koliko besed na minuto mora otrok predelati. 1 = brez besed, 5 = neprekinjeno govorjenje ali kričanje v zaslon."],["Vizualna nasičenost","Količina barv, predmetov in gibanja hkrati v kadru. 1 = preprosto, mehke barve, 5 = polno, neonsko."],["Kontrasti in bliskanje","Ostri prehodi med svetlim in temnim, utripanje, svetlobni učinki. 1 = mehko, 5 = pogosti bliski."],["Dinamičnost animacije","Hitrost rezov in gibanja kamere. 1 = dolgi mirni kadri, 5 = rez vsakih nekaj sekund, nenehna akcija."],["Napetost in nasilje","Strašni liki, spopadi, nevarnost. 1 = brez, 5 = pogosti spopadi ali strah."]],
  CR:[["slo","🇸🇮 Slovenščina"],["ads","📢 Brez oglasov"],["kid","🔒 Otroški profil in nadzor"],["auto","⏭️ Brez samodejnega predvajanja"],["price","💰 Cena"],["calm","🌿 Mirnost ponudbe"]],
@@ -370,7 +370,7 @@ en:{title:"What should my child watch?",doc:"What should my child watch",
  sAlani:"Alani (alaniroots.com)",sCSM:"Content and age",sProv:"Provider rating",sOffer:"Availability",
  sEdit:"🔬 Stimulation rating and bedtime suitability: editorial judgement based on the <a href=\"#kako\">criteria below</a>, not an expert assessment",
  sOrig:o=>`✍️ Entry origin: ${o}; data not verified individually`,
- ORIG:{v1:"first selection",v2:"extended selection, December 2026",v3:"extended selection, December 2026",v4:"from the RTV 365, VOYO and Alani catalogues, December 2026"},
+ ORIG:{v1:"first selection",v2:"extended selection, December 2026",v3:"extended selection, December 2026",v4:"from the RTV 365, VOYO and Alani catalogues, December 2026",v5:"added from the Alani catalogue and Slovenian Film Archive, December 2026"},
  ALANI:{"stran risanke":"cartoon page","omenjena v katalogu":"mentioned in the catalogue","v katalogu označena kot visoka stimulacija":"marked as highly stimulating in the catalogue"},
  DIM:[["Sound effects","Bangs, beeps, sirens, explosions and other sudden sounds. 1 = rare and soft, 5 = almost constant."],["Background music and noise","Whether music plays all the time and how loud it is under speech. 1 = silence or calm music, 5 = constant loud soundtrack."],["Amount of speech","How many words per minute the child has to process. 1 = no words, 5 = non-stop talking or shouting at the screen."],["Visual busyness","How many colours, objects and movements are in the frame at once. 1 = simple, soft colours, 5 = packed, neon."],["Contrast and flashing","Sharp light–dark transitions, blinking, light effects. 1 = soft, 5 = frequent flashes."],["Animation pace","Speed of cuts and camera movement. 1 = long calm shots, 5 = a cut every few seconds, constant action."],["Tension and violence","Scary characters, fights, danger. 1 = none, 5 = frequent fights or fear."]],
  CR:[["slo","🇸🇮 Slovenian language"],["ads","📢 No ads"],["kid","🔒 Kids' profile and controls"],["auto","⏭️ No autoplay"],["price","💰 Price"],["calm","🌿 Calmness of the offer"]],
@@ -409,6 +409,7 @@ for(const [k,p] of Object.entries(P)){
  p.sc={...p.rate.k,calm:cm==null?null:Math.round(cm*10)/10};p.list=Lc;
  const v=Object.values(p.sc).filter(x=>x!=null);p.score=v.length?Math.round(v.reduce((a,b)=>a+b,0)/v.length*10)/10:null;
 }
+for(const k of Object.keys(P))if(!P[k].list.length)delete P[k];
 const PS=Object.keys(P).sort((a,b)=>(P[b].score||0)-(P[a].score||0));
 const GO=["RTV Slovenija","Pro Plus","Pretočne platforme","Splet","Tuji TV kanali"],GR=[...new Set(Object.values(P).map(p=>p.g))].sort((x,y)=>(GO.indexOf(x)+99)%99-(GO.indexOf(y)+99)%99);
 const PG=GR.flatMap(g=>Object.keys(P).filter(k=>P[k].g==g).sort((a,b)=>(P[b].score||0)-(P[a].score||0)));
@@ -434,7 +435,7 @@ function renderStatic(){
  const ch=(J.changes||[])[0],chE=(J.changesEn||[])[0];
  $("upd").textContent=t("upd")+": "+(LG=="en"?J.updated:J.updated.split("-").reverse().map(Number).join(". "));
  $("upd").title=(LG=="en"?chE:ch)||"";
- const rv=J.review||[];
+ const rv=[];
  if(rv.length){$("rev").hidden=false;$("revl").innerHTML=rv.map(x=>{const kje=LG=="en"&&x.en?x.en.kje:x.kje,z=LG=="en"&&x.en?x.en.zakaj:x.zakaj;return `<li><b>${esc(x.t)}</b>${kje?" — "+esc(kje):""}. <span style="color:var(--mute)">${esc(z)}</span></li>`}).join("")}
 }
 function rows(){
