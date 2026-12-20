@@ -40,7 +40,17 @@ def parse(html, ch):
 
 # Otroški kanali s sporedom na tv-spored.siol.net (Nickelodeon, Cartoonito, Duck TV in Kanal OTO ga tam nimajo)
 SIOL = {"minimax": "Minimax", "jimjam": "JimJam", "babytv": "BabyTV", "cartoon": "Cartoon Network", "boomerang": "Boomerang", "disney": "Disney Channel"}
-SIOL_ROW = re.compile(r'<a href="/kanal/([a-z0-9_-]+)/oddaja/[^"]+/(\d+)/datum/\d{8}"[^>]*>\s*<div[^>]*>\s*(\d{1,2})[.:](\d\d)\s*</div>.*?title="([^"]*)"', re.S)
+SIOL_ROW = re.compile(r'<a href="(/kanal/([a-z0-9_-]+)/oddaja/[^"]+/(\d+)/datum/\d{8})"[^>]*>\s*<div[^>]*>\s*(\d{1,2})[.:](\d\d)\s*</div>.*?title="([^"]*)"', re.S)
+OPISI = "tools/spored_opisi.json"  # predpomnilnik opisov oddaj s siol.net (ime -> opis), da jih ne beremo vsakič znova
+
+def siol_desc(path):
+    req = urllib.request.Request("https://tv-spored.siol.net" + path, headers={"User-Agent": "Mozilla/5.0 (risanke spored)"})
+    p = urllib.request.urlopen(req, timeout=30).read().decode("utf-8", "replace")
+    for pat in (r'<meta[^>]+property="og:description"[^>]+content="([^"]*)"', r'<meta[^>]+name="description"[^>]+content="([^"]*)"'):
+        m = re.search(pat, p)
+        if m and len(m.group(1)) > 40:
+            return html.unescape(m.group(1)).strip()
+    return ""
 
 def fetch_siol(ch, day):
     req = urllib.request.Request(f"https://tv-spored.siol.net/kanal/{ch}/datum/{day:%Y%m%d}", headers={"User-Agent": "Mozilla/5.0 (risanke spored)"})
@@ -49,7 +59,7 @@ def fetch_siol(ch, day):
 def parse_siol(page, ch, day, lo, hi):
     seen, rows, prev = set(), [], None
     base = datetime.combine(day, datetime.min.time(), TZ)
-    for k, pid, h, mi, title in SIOL_ROW.findall(page):
+    for path, k, pid, h, mi, title in SIOL_ROW.findall(page):
         if k != ch or pid in seen:
             continue
         seen.add(pid)
@@ -57,15 +67,15 @@ def parse_siol(page, ch, day, lo, hi):
         if prev and st < prev - timedelta(hours=3):
             st += timedelta(days=1)
         prev = st
-        rows.append((st, html.unescape(title)))
+        rows.append((st, html.unescape(title), path))
     out = []
-    for i, (st, t) in enumerate(rows):
+    for i, (st, t, path) in enumerate(rows):
         end = rows[i + 1][0] if i + 1 < len(rows) else st + timedelta(minutes=10)
         if end < lo or st > hi:
             continue
         m = re.match(r"(.*?)\s*\((S\d+\s*E\d+|E\d+)\)\s*$", t)
         name = (m.group(1) if m else t).strip()
-        out.append({"ch": SIOL[ch], "start": st.isoformat(), "end": end.isoformat(), "name": name, "ep": "", "title": t, "desc": ""})
+        out.append({"ch": SIOL[ch], "start": st.isoformat(), "end": end.isoformat(), "name": name, "ep": "", "title": t, "desc": "", "path": path})
     return out
 
 def main():
@@ -90,6 +100,23 @@ def main():
             except Exception as e:
                 print("napaka", ch, d, e, file=sys.stderr)
         print(SIOL[ch], n, "oddaj")
+    # opisi oddaj (enkrat na naslov, shranjeni v predpomnilnik)
+    try:
+        cache = json.load(open(OPISI, encoding="utf-8"))
+    except Exception:
+        cache = {}
+    new = 0
+    for x in items:
+        p = x.pop("path", None)
+        if p and x["name"] not in cache and new < 150:
+            try:
+                cache[x["name"]] = siol_desc(p); new += 1
+            except Exception as e:
+                print("opis napaka", x["name"], e, file=sys.stderr); cache[x["name"]] = ""
+        if not x["desc"]:
+            x["desc"] = cache.get(x["name"], "")[:300]
+    json.dump(cache, open(OPISI, "w", encoding="utf-8"), ensure_ascii=False, indent=1, sort_keys=True)
+    print("novih opisov", new)
     seen = set(); items = [x for x in items if (x["ch"], x["start"]) not in seen and not seen.add((x["ch"], x["start"]))]
     items.sort(key=lambda x: x["start"])
     json.dump({"source": "https://www.rtvslo.si/tv/spored", "source2": "https://tv-spored.siol.net", "date": now.date().isoformat(), "items": items},

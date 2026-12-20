@@ -24,7 +24,7 @@ jobs:
         run: python3 tools/spored.py
       - name: Shrani spremembe
         run: |
-          git add spored.json
+          git add spored.json tools/spored_opisi.json
           if git diff --cached --quiet; then echo "Ni sprememb."; exit 0; fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
