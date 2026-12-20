@@ -49,3 +49,4 @@ Vrstni red: zvočni učinki, glasba, količina govora, vizualna nasičenost, kon
 - Gumb ponudnika pri risanki vodi (po vrsti): `pu[k]` → vir v `s` na strani risanke (Živ žav `/predvajaj/` ali `/oddaja/`, VOYO `/serija/`) → iskanje te risanke na platformi (Netflix, Disney+, YouTube) ali Google `site:` iskanje.
 - Ko najdeš preverjeno stran risanke na platformi, jo dodaj kot `"pu": {"<ključ ponudnika>": "<URL>"}`. Če ima risanka pri ponudniku drug naslov (npr. Bluey = Brina na RTV), dodaj `"pq": {"rtv": "Brina"}`.
 - URL-jev ne ugibaj: dodaj samo tiste, ki jih najdeš v iskanju ali na strani ponudnika.
+- Jezik po ponudnikih: `lang` je privzeti jezik risanke; če je pri posameznem ponudniku drugačen (npr. na VOYO sinhronizirano, na YouTubu v izvirniku), dodaj `"pl": {"voyo": "sinh", "yt": "tuje"}`. Vrednosti: slo, sinh, brez, tuje, preveri. Samo s preverjenim virom.

@@ -1,7 +1,7 @@
 {
  "updated": "2026-12-20",
  "changes": [
-  "Heidi je na VOYO sinhronizirana v slovenščino; Mumini (Mumindol) so tudi na RTV Živ žav.",
+  "Jezik je zdaj ločen po ponudnikih: Heidi je na VOYO sinhronizirana v slovenščino; Mumini (Mumindol) so tudi na RTV Živ žav.",
   "Povezave na ponudnike zdaj vodijo neposredno do risanke (ali do iskanja te risanke na platformi).",
   "Dodane risanke z Živ žava: Cmokci, Samo in Julija, Reaktivčki, Polž na potepu na kitovem repu; Bluey je na RTV kot Brina.",
   "Neocenjene risanke in ponudniki brez risank so skriti; dodana Medved Bojan in Medvedek Uhec; gumb Deli in hitri filter Za nocoj; Oktonavti na VOYO, Ovčka Shaun na Netflixu.",
@@ -2001,7 +2001,7 @@
     1,
     2
    ],
-   "lang": "sinh",
+   "lang": "preveri",
    "y": "Deklica v švicarskih Alpah: narava, dedek, prijateljstvo. Počasna in topla.",
    "old": 1,
    "yr": 1974,
@@ -2020,6 +2020,9 @@
     "o": "Heidi, 1974 / 2015",
     "y": "A girl in the Swiss Alps: nature, her grandfather and friendship. Slow and warm.",
     "w": "Stories about leaving home and a friend's illness can make children sad."
+   },
+   "pl": {
+    "voyo": "sinh"
    }
   },
   {
@@ -5506,7 +5509,7 @@
   "Tuji TV kanali": "Foreign TV channels"
  },
  "changesEn": [
-  "Heidi is dubbed into Slovenian on VOYO; Moomins (Mumindol) are also on RTV Živ žav.",
+  "Language is now shown per provider: Heidi is dubbed into Slovenian on VOYO; Moomins (Mumindol) are also on RTV Živ žav.",
   "Provider links now lead straight to the cartoon (or to a search for it on that platform).",
   "Added Živ žav cartoons: Cmokci, Sam & Julia, Go Jetters, The Snail and the Whale; Bluey airs on RTV as Brina.",
   "Unrated cartoons and providers without cartoons are hidden; added Bojan the Bear and Little Uszatek Bear; Share button and For tonight filter; Octonauts on VOYO, Shaun the Sheep on Netflix.",
