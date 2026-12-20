@@ -1,0 +1,15 @@
+name: Spored (preizkus)
+on: workflow_dispatch
+jobs:
+  dbg:
+    runs-on: ubuntu-latest
+    steps:
+      - run: |
+          D=$(TZ=Europe/Ljubljana date +%F)
+          curl -sSL -A "Mozilla/5.0" "https://www.rtvslo.si/tv/spored/tvs1/$D" -o s.html; wc -c s.html
+          grep -o '<[^>]*class="[^"]*\(time\|ura\|title\|naslov\|show\|item\|row\)[^"]*"[^>]*>' s.html | sort | uniq -c | sort -rn | head -40
+          python3 - <<'P'
+          import re;s=open("s.html",encoding="utf-8").read()
+          i=s.find("Živ žav");print("zz at",i);print(s[max(0,i-1500):i+1500])
+          for m in re.finditer(r'api\.rtvslo\.si[^"\' ]*',s):print(m.group(0))
+          P
