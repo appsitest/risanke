@@ -663,7 +663,7 @@ renderStatic();draw();
  window.air=()=>{const el=$("air");if(!SP||!SP.items){el.innerHTML="";return}
   const now=Date.now(),today=day(now),it=SP.items.filter(x=>Date.parse(x.end)>now);
   if(!it.length){el.innerHTML="";return}
-  const cur=it.filter(x=>Date.parse(x.start)<=now),rest=it.filter(x=>Date.parse(x.start)>now),head=cur.length?cur:rest.slice(0,1),more=cur.length?rest:rest.slice(1);
+  const cur=it.filter(x=>Date.parse(x.start)<=now),rest=it.filter(x=>Date.parse(x.start)>now),head=cur.length?cur:rest.slice(0,1),more=(cur.length?rest:rest.slice(1)).slice(0,30);
   el.innerHTML=`<div class="air"><h3>📺 ${cur.length?t("airNow")+` <span class="live">${t("airLive")}</span>`:t("airNext")}</h3>${head.map(x=>row(x,today)).join("")}${more.length?`<details><summary>${t("airMore")(more.length)}</summary>${more.map(x=>row(x,today)).join("")}</details>`:""}<p class="src">${t("airSrc")}</p></div>`};
  $("air").addEventListener("click",e=>{const b=e.target.closest("button.it");if(!b)return;const d=D.find(x=>x.slug==b.dataset.s);if(!d)return;
   $("q").value=L(d,"t");draw();setTimeout(()=>{const c=document.getElementById("r-"+d.slug);c?.classList.add("hl","open");c?.scrollIntoView({block:"center",behavior:"smooth"})},60)});

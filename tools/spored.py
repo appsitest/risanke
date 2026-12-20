@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Prebere javni TV spored RTV SLO (TV SLO 1 in 2) za danes in jutri ter v spored.json zapiše risanke.
+"""Prebere javni TV spored RTV SLO (TV SLO 1 in 2) in Kanala OTO (tv-spored.siol.net) za danes in jutri ter v spored.json zapiše risanke.
 Teče v GitHub Actions (.github/workflows/spored.yml)."""
 import html, json, re, sys, urllib.request
 from datetime import datetime, timedelta
@@ -38,6 +38,45 @@ def parse(html, ch):
         out.append({"ch": CH[ch], "start": st.isoformat(), "end": end.isoformat(), "name": name, "ep": ep, "title": t, "desc": ds[:300]})
     return out
 
+OTO_A = re.compile(r'<a[^>]+href="/kanal/oto/oddaja/[^"/]+/(\d+)/datum/(\d{8})"[^>]*>(.*?)</a>', re.S)
+TIME = re.compile(r"\b([01]?\d|2[0-3])[:.]([0-5]\d)\b")
+
+def text(h):
+    return re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", h))).strip()
+
+def parse_oto(page, day):
+    """Kanal OTO je otroški program: vse oddaje štejemo za risanke. Ura je v povezavi ali tik pred njo."""
+    seen, rows, prev = set(), [], None
+    base = datetime.combine(day, datetime.min.time(), TZ)
+    for m in OTO_A.finditer(page):
+        pid, inner = m.group(1), m.group(3)
+        if pid in seen:
+            continue
+        tm = TIME.search(text(inner)) or (TIME.findall(text(page[max(0, m.start() - 400):m.start()])) or [None])[-1]
+        if tm is None:
+            continue
+        h, mi = (int(tm.group(1)), int(tm.group(2))) if hasattr(tm, "group") else (int(tm[0]), int(tm[1]))
+        title = TIME.sub("", text(inner), count=1).strip(" -–|")
+        if not title:
+            continue
+        seen.add(pid)
+        st = base + timedelta(hours=h, minutes=mi)
+        if prev and st < prev - timedelta(hours=3):
+            st += timedelta(days=1)  # oddaje po polnoči
+        prev = st
+        rows.append((st, title))
+    out = []
+    for i, (st, t) in enumerate(rows):
+        end = rows[i + 1][0] if i + 1 < len(rows) else st + timedelta(minutes=15)
+        name = t.split(":")[0].split(",")[0].strip()
+        ep = re.sub(r",?\s*(risanka|risana serija|animirana serija)\b.*$", "", t[len(name):].lstrip(":, "), flags=re.I).strip(" ,")
+        out.append({"ch": "Kanal OTO", "start": st.isoformat(), "end": end.isoformat(), "name": name, "ep": ep, "title": t, "desc": ""})
+    return out
+
+def fetch_oto(day):
+    req = urllib.request.Request(f"https://tv-spored.siol.net/kanal/oto/datum/{day:%Y%m%d}", headers={"User-Agent": "Mozilla/5.0 (risanke spored)"})
+    return urllib.request.urlopen(req, timeout=30).read().decode("utf-8", "replace")
+
 def main():
     now = datetime.now(TZ)
     items, ok = [], 0
@@ -47,10 +86,15 @@ def main():
                 items += parse(fetch(ch, d.isoformat()), ch); ok += 1
             except Exception as e:
                 print("napaka", ch, d, e, file=sys.stderr)
+        try:
+            o = parse_oto(fetch_oto(d), d); items += o; ok += 1
+            print("OTO", d, len(o), "oddaj")
+        except Exception as e:
+            print("napaka OTO", d, e, file=sys.stderr)
     if not ok:
         sys.exit("spored ni dosegljiv")
     items.sort(key=lambda x: x["start"])
-    json.dump({"source": "https://www.rtvslo.si/tv/spored", "date": now.date().isoformat(), "items": items},
+    json.dump({"source": "https://www.rtvslo.si/tv/spored", "sourceOto": "https://tv-spored.siol.net/kanal/oto", "date": now.date().isoformat(), "items": items},
               open("spored.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     print(len(items), "risank v sporedu")
 
