@@ -22,3 +22,11 @@ Vsak push na GitHub se samodejno prenese na GitLab (`.github/workflows/gitlab-mi
 - (neobvezno) **Variable** `GITLAB_HOST`, če ne uporabljaš `gitlab.com`
 
 Brez teh nastavitev se korak preskoči z opozorilom.
+
+## Glasba skupaj (`glasba/`)
+
+Ločena aplikacija: en telefon odpre sobo in izbira glasbo, drugi se pridružijo s kodo QR in jo hkrati predvajajo. Nima strežnika niti gradnje.
+
+- `app.js` — sobe, ura, seznam in prikaz; `players.js` — predvajalniki za datoteke, YouTube in Spotify
+- Telefoni se povežejo neposredno (WebRTC). Najdejo se prek javnega posrednika PeerJS; lastnega nastaviš z `?posrednik=gostitelj:vrata`.
+- `vendor/` — [PeerJS](https://peerjs.com) 1.5.5 in [qrcode-generator](https://github.com/kazuhikoarase/qrcode-generator) 2.0.4, oba z licenco MIT

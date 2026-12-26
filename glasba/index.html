@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="sl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Glasba skupaj</title>
+<meta name="description" content="Poveži telefone, da vsi hkrati predvajajo isto glasbo. Brez namestitve in prijave.">
+<meta name="theme-color" content="#f4c430">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🔊</text></svg>">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <section id="start">
+    <h1>Glasba skupaj</h1>
+    <p class="lead">En telefon izbere glasbo, vsi drugi jo hkrati predvajajo.</p>
+    <form id="join" novalidate>
+      <label for="codein">Koda sobe</label>
+      <div class="row">
+        <input id="codein" maxlength="6" autocomplete="off" autocapitalize="characters" spellcheck="false" aria-describedby="joinerr">
+        <button class="main">Pridruži se</button>
+      </div>
+      <p id="joinerr" class="err" role="alert"></p>
+    </form>
+    <div class="newroom">
+      <p>Imaš glasbo ti?</p>
+      <button id="host" class="main" type="button">Odpri sobo</button>
+    </div>
+  </section>
+
+  <section id="room" hidden>
+    <p id="status" class="msg" role="status" hidden></p>
+
+    <div class="invite host-only">
+      <div id="qr" role="img" aria-label="Koda QR za pridružitev"></div>
+      <div>
+        <p>Koda sobe</p>
+        <p id="code" class="code"></p>
+        <p id="count"></p>
+        <button id="share" type="button">Deli povezavo</button>
+      </div>
+    </div>
+    <p class="guest-only">Soba <b id="roomcode"></b></p>
+
+    <div class="now">
+      <h2 id="title"></h2>
+      <p class="meta"><span id="source"></span> <span id="sync"></span></p>
+      <p id="notice" class="msg" role="alert" hidden></p>
+      <button id="tap" class="main wide" type="button" hidden>Vklopi zvok</button>
+      <p id="tapvideo" class="msg" hidden>Telefon ne dovoli samodejnega predvajanja. Tapni predvajalnik spodaj.</p>
+      <div id="yt" hidden></div>
+      <div id="sp" hidden></div>
+      <p id="spnote" class="hint" hidden>Spotify v brskalniku na telefonu večinoma predvaja le 30 sekund skladbe. Za celo jo <a id="spfind" target="_blank" rel="noopener">poišči na YouTubu</a> in dodaj njeno povezavo.</p>
+      <div class="host-only">
+        <input id="bar" type="range" min="0" max="1" step="0.1" value="0" aria-label="Položaj v skladbi">
+        <p class="times"><span id="time">0:00</span><span id="dur"></span></p>
+        <div class="controls">
+          <button id="prev" type="button">Nazaj</button>
+          <button id="play" class="main" type="button">Predvajaj</button>
+          <button id="next" type="button">Naprej</button>
+        </div>
+      </div>
+      <button id="mute" type="button" aria-pressed="false">Utišaj ta telefon</button>
+    </div>
+
+    <div class="host-only">
+      <h3>Dodaj glasbo</h3>
+      <form id="add" novalidate>
+        <label for="link">Povezava iz YouTuba ali Spotifyja</label>
+        <div class="row">
+          <input id="link" inputmode="url" autocomplete="off" placeholder="https://youtu.be/…" aria-describedby="adderr">
+          <button>Dodaj</button>
+        </div>
+        <p id="adderr" class="err" role="alert"></p>
+      </form>
+      <label class="filebtn"><input id="file" type="file" accept="audio/*,.mp3,.m4a,.aac,.wav,.ogg,.flac" multiple>Izberi datoteke s telefona</label>
+      <p class="hint">Datoteke so najbolje usklajene. Dodajaj le glasbo, ki jo smeš deliti.</p>
+      <h3>Na vrsti</h3>
+      <ol id="queue"></ol>
+    </div>
+
+    <details>
+      <summary>Ta telefon prehiteva ali zamuja?</summary>
+      <label for="offset">Popravek <output id="offval"></output></label>
+      <input id="offset" type="range" min="-500" max="500" step="10">
+      <p class="hint">Če zamuja, npr. zaradi zvočnika Bluetooth, premakni desno. Če prehiteva, premakni levo.</p>
+    </details>
+    <p class="hint">Zaslon naj ostane prižgan in stran odprta, sicer telefon ustavi glasbo.</p>
+  </section>
+</main>
+<script src="vendor/peerjs.min.js"></script>
+<script type="module" src="app.js"></script>
+</body>
+</html>
