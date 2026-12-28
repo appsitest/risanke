@@ -12,7 +12,7 @@ h2{font-size:26px;line-height:1.15;letter-spacing:-.01em}
 h3{font-size:19px;margin:28px 0 8px}
 a{color:inherit}
 button,input{font:inherit;color:inherit}
-button,.filebtn{min-height:48px;padding:10px 18px;border:2px solid var(--line);border-radius:10px;background:transparent;font-weight:700;cursor:pointer}
+button,.filebtn,.btn{min-height:48px;padding:10px 18px;border:2px solid var(--line);border-radius:10px;background:transparent;font-weight:700;cursor:pointer}
 button:disabled{opacity:.4;cursor:default}
 button.main{background:var(--main);border-color:var(--main);color:var(--on)}
 .wide{width:100%;min-height:64px;font-size:20px;margin-top:14px}
@@ -61,3 +61,7 @@ label{display:block;font-weight:600;margin-bottom:6px}
 .x{flex:none;width:48px;font-size:22px;padding:0}
 details{margin-top:28px}
 summary{font-weight:700;cursor:pointer;padding:10px 0}
+.btn{display:grid;place-items:center;text-align:center;text-decoration:none}
+#ytopen{margin-top:10px}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:8px}.pair>*{padding-inline:8px}
+#add{margin-top:18px}

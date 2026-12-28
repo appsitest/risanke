@@ -7,7 +7,7 @@
 <meta name="description" content="Poveži telefone, da vsi hkrati predvajajo isto glasbo. Brez namestitve in prijave.">
 <meta name="theme-color" content="#f4c430">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🔊</text></svg>">
-<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="style.css?v=2">
 </head>
 <body>
 <main>
@@ -49,6 +49,7 @@
       <button id="tap" class="main wide" type="button" hidden>Vklopi zvok</button>
       <p id="tapvideo" class="msg" hidden>Telefon ne dovoli samodejnega predvajanja. Tapni predvajalnik spodaj.</p>
       <div id="yt" hidden></div>
+      <a id="ytopen" class="btn" href="https://www.youtube.com/" target="_blank" rel="noopener" hidden>Odpri v aplikaciji YouTube</a>
       <div id="sp" hidden></div>
       <p id="spnote" class="hint" hidden>Spotify v brskalniku na telefonu večinoma predvaja le 30 sekund skladbe. Za celo jo <a id="spfind" target="_blank" rel="noopener">poišči na YouTubu</a> in dodaj njeno povezavo.</p>
       <div class="host-only">
@@ -65,8 +66,13 @@
 
     <div class="host-only">
       <h3>Dodaj glasbo</h3>
+      <div class="pair">
+        <a class="btn yt" href="https://www.youtube.com/" target="_blank" rel="noopener">1. Odpri YouTube</a>
+        <button id="paste" class="main" type="button">2. Prilepi skladbo</button>
+      </div>
+      <p class="hint">V YouTubu izberi video, tapni Deli in Kopiraj povezavo, nato se vrni sem.</p>
       <form id="add" novalidate>
-        <label for="link">Povezava iz YouTuba ali Spotifyja</label>
+        <label for="link">Ali vpiši povezavo iz YouTuba ali Spotifyja</label>
         <div class="row">
           <input id="link" inputmode="url" autocomplete="off" placeholder="https://youtu.be/…" aria-describedby="adderr">
           <button>Dodaj</button>
@@ -89,6 +95,6 @@
   </section>
 </main>
 <script src="vendor/peerjs.min.js"></script>
-<script type="module" src="app.js"></script>
+<script type="module" src="app.js?v=2"></script>
 </body>
 </html>

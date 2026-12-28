@@ -1,5 +1,6 @@
 import qrcode from './vendor/qrcode.mjs';
 import { FilePlayer, YouTubePlayer, SpotifyPlayer } from './players.js';
+import { Relay, roomKeys } from './relay.js';
 
 const $ = (id) => document.getElementById(id);
 const now = () => performance.now();
@@ -7,8 +8,11 @@ const PREFIX = 'glasba-skupaj-';
 const ABC = 'ABCDEFGHJKMNPQRSTUVWXYZ23456789'; // brez znakov, ki se zamenjujejo
 const START_DELAY = 700; // ms, da ukaz pride do vseh pred začetkom
 
-// Posrednik samo poveže telefone med sabo. ?posrednik=gostitelj:vrata uporabi lastnega.
-const broker = new URLSearchParams(location.search).get('posrednik');
+// Telefoni se povežejo po dveh poteh hkrati: neposredno (PeerJS) in prek posrednikov (MQTT).
+// Ukazi gredo po obeh, datoteke samo neposredno. ?posrednik= in ?mqtt= uporabita lastna strežnika.
+const query = new URLSearchParams(location.search);
+const broker = query.get('posrednik');
+const RELAYS = query.get('mqtt')?.split(',') || ['wss://broker.emqx.io:8084/mqtt', 'wss://broker.hivemq.com:8884/mqtt', 'wss://test.mosquitto.org:8081/mqtt'];
 const peerOptions = () => {
   if (!broker) return {};
   const [host, port] = broker.split(':');
@@ -19,7 +23,7 @@ const players = { file: new FilePlayer(), yt: new YouTubePlayer($('yt')), sp: ne
 const NAMES = { file: 'Datoteka', yt: 'YouTube', sp: 'Spotify' };
 
 // Skupno stanje; pošilja ga vodilni telefon. at = čas (ms) na uri vodilnega, ko je položaj pos.
-let state = { v: 0, queue: [], id: null, playing: false, pos: 0, from: 0, at: 0 };
+let state = { s: Math.random().toString(36).slice(2), v: 0, queue: [], id: null, playing: false, pos: 0, from: 0, at: 0 };
 let role = null, code = '', peer = null, muted = false, loadedId = null, ready = false;
 let offsetMs = +(localStorage.getItem('glasba-zamik') || 0);
 
@@ -73,7 +77,7 @@ async function loadCurrent() {
   render();
   try { await players[tr.kind].load(tr, getFile); } catch (e) {
     console.warn(e);
-    error = tr.kind === 'file' ? 'Te datoteke telefon ne zna odpreti.' : e.message + '.';
+    error = tr.kind === 'file' && e.name !== 'Error' ? 'Te datoteke telefon ne zna odpreti.' : e.message + '.';
   }
   if (loadedId !== tr.id) return;
   ready = !error;
@@ -87,11 +91,15 @@ async function loadCurrent() {
 
 /* ---------- vodilni ---------- */
 
-const guests = new Map(); // peer id → {conn, seen, readyId}
+const guests = new Map(); // oznaka telefona → {seen, readyId}
+const conns = new Set(); // neposredne povezave
 const files = new Map(); // id → File (vodilni) ali Promise<ArrayBuffer> (ostali)
 let hostReady = false, starting = null;
 
-const broadcast = (m) => { for (const g of guests.values()) if (g.conn.open) g.conn.send(m); };
+const broadcast = (m) => {
+  for (const c of conns) if (c.open) c.send(m);
+  for (const x of relays) x.send('/g', m);
+};
 function push() {
   state.v++;
   broadcast({ t: 'state', state });
@@ -191,70 +199,106 @@ function onGuest(conn) {
     });
     return;
   }
-  const g = { conn, seen: now(), readyId: null };
-  conn.on('open', () => { guests.set(conn.peer, g); conn.send({ t: 'state', state }); render(); });
-  conn.on('data', (m) => {
-    g.seen = now();
-    if (m?.t === 'ping') conn.send({ t: 'pong', t0: m.t0, th: now() });
-    if (m?.t === 'ready') { g.readyId = m.id; startIfReady(); }
-  });
-  conn.on('close', () => { if (guests.get(conn.peer) === g) guests.delete(conn.peer); startIfReady(); render(); });
+  conn.on('open', () => { conns.add(conn); conn.send({ t: 'state', state }); });
+  conn.on('data', (m) => fromGuest(m, (x) => conn.send(x)));
+  conn.on('close', () => conns.delete(conn));
+}
+function fromGuest(m, reply) {
+  if (typeof m?.g !== 'string') return;
+  let g = guests.get(m.g);
+  if (!g) { guests.set(m.g, (g = { readyId: null })); render(); }
+  g.seen = now();
+  if (m.t === 'ping') reply({ t: 'pong', t0: m.t0, th: now(), s: state.s, v: state.v });
+  if (m.t === 'hello') reply({ t: 'state', state });
+  if (m.t === 'ready') { g.readyId = m.id; startIfReady(); }
 }
 
-function openRoom(attempt = 0) {
+function openRoom() {
   peer = new Peer(PREFIX + code, peerOptions());
-  peer.on('open', () => status(''));
+  peer.on('open', hostStatus);
   peer.on('connection', onGuest);
   peer.on('disconnected', () => setTimeout(() => { if (!peer.destroyed && peer.disconnected) peer.reconnect(); }, 2000));
   peer.on('error', (e) => {
     if (e.type === 'peer-unavailable' || e.type === 'webrtc') return;
-    status('Povezujem sobo …');
-    if (e.type === 'unavailable-id' && attempt >= 4) { code = newCode(); showCode(); }
-    if (peer.destroyed || e.type === 'unavailable-id') {
-      peer.destroy();
-      setTimeout(() => openRoom(attempt + 1), 2500);
-    }
+    if (peer.destroyed || e.type === 'unavailable-id') { peer.destroy(); setTimeout(openRoom, 5000); }
   });
+}
+function hostStatus() {
+  const ok = peer?.open || relays.some((x) => x.open);
+  status(ok ? '' : now() - enteredAt < 10000 ? 'Povezujem sobo …' : 'Do interneta ali posrednikov ne pridem. Poskusi z drugim omrežjem.');
 }
 const newCode = () => Array.from(crypto.getRandomValues(new Uint8Array(6)), (x) => ABC[x % ABC.length]).join('');
 
 /* ---------- ostali telefoni ---------- */
 
-let conn = null, lastPong = 0, fileConn = null, retry = null;
+let relays = [], enteredAt = 0;
+let conn = null, lastPong = 0, heardHost = false, fileConn = null, retry = null;
 const waiting = new Map();
-const send = (m) => { if (conn?.open) conn.send(m); };
+const me = Math.random().toString(36).slice(2, 12);
 
-function connect() {
-  clearTimeout(retry);
-  peer?.destroy();
-  fileConn = null; pings = []; lastPong = now();
-  const me = (peer = new Peer(peerOptions()));
-  peer.on('open', () => {
-    conn = me.connect(PREFIX + code, { reliable: true, label: 'control' });
-    conn.on('open', () => { for (let i = 0; i < 8; i++) setTimeout(ping, i * 120); });
-    conn.on('data', (m) => {
-      if (m.t === 'pong') { lastPong = now(); pong(m.t0, m.th); }
-      if (m.t === 'state') {
-        const changed = m.state.id !== state.id;
-        state = m.state; status('');
-        if (changed) notice('');
-        if (!state.id) { for (const k in players) players[k].stop(); loadedId = null; }
-        if (loadedId === state.id && ready) send({ t: 'ready', id: state.id });
-        tick(); render();
-      }
-    });
-    conn.on('close', () => reconnect());
-  });
-  peer.on('error', (e) => reconnect(e.type === 'peer-unavailable' ? `Sobe ${code} ne najdem. Preveri kodo. Poskušam znova …` : undefined));
+async function openRelays() {
+  const keys = await roomKeys(code);
+  relays = RELAYS.map((url) => (role === 'host'
+    ? new Relay(url, keys, ['/h'], (m, x) => fromGuest(m, (r) => x.send('/g/' + m.g, r)), hostStatus)
+    : new Relay(url, keys, ['/g', '/g/' + me], fromHost, hello)));
 }
-function reconnect(text = 'Povezava je prekinjena. Povezujem znova …') {
-  if (role !== 'guest') return;
-  status(text);
+function send(m) {
+  m.g = me;
+  if (conn?.open) conn.send(m);
+  for (const x of relays) x.send('/h', m);
+}
+function hello() {
+  send({ t: 'hello' });
+  for (let i = 0; i < 6; i++) setTimeout(ping, i * 150);
+}
+function fromHost(m) {
+  if (m?.t === 'pong') {
+    lastPong = now(); pong(m.t0, m.th);
+    if (m.s !== state.s || m.v > state.v) send({ t: 'hello' }); // zamudili smo spremembo
+  }
+  if (m?.t === 'state') {
+    if (m.state.s === state.s && m.state.v <= state.v) return; // ista novica po drugi poti
+    if (m.state.id !== state.id) notice('');
+    state = m.state; heardHost = true; lastPong = now(); status('');
+    if (!state.id) { for (const k in players) players[k].stop(); loadedId = null; }
+    if (loadedId === state.id && ready) send({ t: 'ready', id: state.id });
+    tick(); render();
+  }
+}
+function guestStatus() {
+  if (now() - lastPong < 10000 && heardHost) return status('');
+  if (!heardHost) send({ t: 'hello' });
+  const online = peer?.open || relays.some((x) => x.open);
+  if (now() - enteredAt < 8000) return;
+  status(!online ? 'Do interneta ali posrednikov ne pridem. Poskusi z drugim omrežjem.'
+    : heardHost ? 'Vodilni telefon se ne odziva. Naj ima stran odprto.'
+    : `V sobi ${code} se nihče ne oglasi. Preveri kodo in ali ima vodilni telefon stran odprto.`);
+}
+
+// Neposredna povezava: natančnejša in nujna za datoteke, ni pa pogoj za sodelovanje.
+function connect() {
+  peer?.destroy();
+  fileConn = null;
+  const p = (peer = new Peer(peerOptions()));
+  p.on('open', dial);
+  p.on('disconnected', () => setTimeout(() => { if (!p.destroyed && p.disconnected) p.reconnect(); }, 2000));
+  p.on('error', () => { if (p.destroyed && peer === p) { clearTimeout(retry); retry = setTimeout(connect, 5000); } });
+}
+function dial() {
   clearTimeout(retry);
-  retry = setTimeout(connect, 3000);
+  if (conn?.open && conn.provider === peer) return;
+  conn?.close();
+  if (peer.open) {
+    const c = (conn = peer.connect(PREFIX + code, { reliable: true, label: 'control' }));
+    c.on('open', () => { clearTimeout(retry); hello(); });
+    c.on('data', fromHost);
+    c.on('close', () => { if (conn === c) { clearTimeout(retry); retry = setTimeout(dial, 5000); } });
+  }
+  retry = setTimeout(dial, 25000);
 }
 const ping = () => send({ t: 'ping', t0: now() });
 
+const NO_DIRECT = 'Omrežje ne dovoli prenosa datotek med telefoni. Povežite se na isti Wi-Fi ali predvajajte YouTube';
 function getFile(track) {
   if (role === 'host') {
     const f = files.get(track.id);
@@ -264,14 +308,17 @@ function getFile(track) {
     for (const id of files.keys()) if (id !== state.id) files.delete(id); // varčujemo s pomnilnikom
     const p = new Promise((ok, no) => {
       waiting.set(track.id, ok);
+      if (!peer?.open) return no(new Error(NO_DIRECT));
       if (!fileConn) {
         const c = (fileConn = peer.connect(PREFIX + code, { reliable: true, label: 'files' }));
         c.on('data', (m) => { waiting.get(m.id)?.(m.data); waiting.delete(m.id); });
         const drop = () => { if (fileConn === c) fileConn = null; no(new Error('Prenos je prekinjen')); };
         c.on('close', drop); c.on('error', drop);
       }
-      const ask = () => fileConn.send({ t: 'need', id: track.id });
-      if (fileConn.open) ask(); else fileConn.on('open', ask);
+      const c = fileConn;
+      setTimeout(() => { if (!c.open) { c.close(); if (fileConn === c) fileConn = null; no(new Error(NO_DIRECT)); } }, 15000);
+      const ask = () => c.send({ t: 'need', id: track.id });
+      if (c.open) ask(); else c.on('open', ask);
       setTimeout(() => no(new Error('Prenos traja predolgo')), 120000);
     });
     // Po neuspehu omogočimo nov poskus.
@@ -295,6 +342,7 @@ function render() {
   $('sp').hidden = tr?.kind !== 'sp';
   $('mute').hidden = tr?.kind === 'sp';
   $('spnote').hidden = tr?.kind !== 'sp';
+  $('ytopen').hidden = tr?.kind !== 'yt';
   if (tr?.kind === 'sp') $('spfind').href = 'https://www.youtube.com/results?search_query=' + encodeURIComponent(tr.title);
   if (role !== 'host') return;
   $('count').textContent = 'Povezani telefoni: ' + guests.size;
@@ -348,12 +396,13 @@ async function keepAwake() {
 document.addEventListener('visibilitychange', () => {
   if (document.hidden || !role) return;
   keepAwake();
-  if (role === 'guest') { pings = []; for (let i = 0; i < 5; i++) setTimeout(ping, i * 120); }
+  for (const x of relays) x.check(1000);
+  if (role === 'guest') { pings = []; hello(); }
   players.file.unlock();
 });
 
 function enter(r) {
-  role = r;
+  role = r; enteredAt = now();
   players.file.unlock(); // smo v dotiku uporabnika
   keepAwake();
   document.body.dataset.role = r;
@@ -363,9 +412,10 @@ function enter(r) {
   setInterval(() => {
     if (role === 'guest') {
       ping();
-      if (conn?.open && now() - lastPong > 12000) { lastPong = now(); reconnect(); }
+      guestStatus();
     } else {
-      for (const [id, g] of guests) if (now() - g.seen > 90000) { g.conn.close(); guests.delete(id); render(); }
+      hostStatus();
+      for (const [id, g] of guests) if (now() - g.seen > 30000) { guests.delete(id); render(); }
     }
   }, 2000);
   render();
@@ -376,7 +426,7 @@ $('host').onclick = () => {
   let saved = null;
   try { saved = JSON.parse(sessionStorage.getItem('glasba-soba')); } catch { /* ni shranjeno */ }
   code = saved?.code || newCode();
-  enter('host'); showCode(); status('Povezujem sobo …'); openRoom();
+  enter('host'); showCode(); hostStatus(); openRoom(); openRelays();
   if (saved?.queue?.length) { state.queue = saved.queue; state.id = saved.queue[0].id; push(); }
 };
 $('join').onsubmit = (e) => {
@@ -384,13 +434,24 @@ $('join').onsubmit = (e) => {
   code = $('codein').value.toUpperCase().replace(/[^A-Z0-9]/g, '');
   if (code.length !== 6) { $('joinerr').textContent = 'Koda ima 6 znakov.'; $('codein').focus(); return; }
   history.replaceState(null, '', '#' + code);
-  enter('guest'); $('roomcode').textContent = code; status('Povezujem …'); connect();
+  enter('guest'); $('roomcode').textContent = code; status('Povezujem …'); connect(); openRelays();
 };
 $('add').onsubmit = async (e) => {
   e.preventDefault();
   const err = await addLink($('link').value);
   $('adderr').textContent = err || '';
   if (!err) $('link').value = '';
+};
+$('paste').onclick = async () => {
+  let text = '';
+  try { text = await navigator.clipboard.readText(); } catch { /* brskalnik ne dovoli */ }
+  if (!text) { $('adderr').textContent = 'Odložišča ne morem prebrati. Povezavo prilepi v polje spodaj.'; $('link').focus(); return; }
+  $('adderr').textContent = (await addLink(text)) || '';
+};
+// Odpre pravi YouTube na mestu, kjer je skladba zdaj.
+$('ytopen').onclick = () => {
+  const tr = current();
+  if (tr?.kind === 'yt') $('ytopen').href = `https://www.youtube.com/watch?v=${tr.ref}&t=${Math.floor(rawPos())}s`;
 };
 $('file').onchange = () => {
   for (const f of $('file').files) {
